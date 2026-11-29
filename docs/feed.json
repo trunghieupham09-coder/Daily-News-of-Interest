@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-11-29",
+      "number": 20,
+      "readMinutes": 7,
+      "topics": [
+        {
+          "id": "diamond-water-paradox-marginal-utility",
+          "title": "Nghịch lý kim cương và nước: thứ cứu mạng bạn lại rẻ hơn thứ chỉ để đeo",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "dunning-kruger-metacognition-critique",
+          "title": "Hiệu ứng Dunning–Kruger, và vì sao chính nó cũng đang bị nghi ngờ",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "four-percent-rule-safe-withdrawal-rate",
+          "title": "Quy tắc 4%: cách ước nhanh bạn cần bao nhiêu tiền để thôi phải đi làm",
+          "category": "econ",
+          "kind": "tip"
+        },
+        {
+          "id": "reversal-curse-llm-directional-knowledge",
+          "title": "GPT-4 biết mẹ của Tom Cruise là ai, nhưng hỏi ngược con bà là ai thì thường chịu",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "ice-floats-density-anomaly-lakes",
+          "title": "Tại sao cục đá nổi trong ly trà đá, trong khi đa số chất rắn đều chìm?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "number": 19,
       "readMinutes": 8,
