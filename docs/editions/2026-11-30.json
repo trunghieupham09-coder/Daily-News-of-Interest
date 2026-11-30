@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-30",
+  "number": 21,
+  "intro": "Chào buổi sáng thứ Hai. Hôm nay là ngày của những thứ quen mặt: gương mặt bạn trong gương, đồng tiền mới in chảy về tay ai trước, tòa tháp từng bị cả Paris ghét, lý do công ty của bạn tồn tại, và vì sao robot vẫn chưa gấp nổi chồng quần áo đang chờ bạn ở nhà.",
+  "topics": [
+    {
+      "id": "mere-exposure-effect-familiarity-liking",
+      "category": "psych",
+      "kind": "why",
+      "subcategory": "Ra quyết định",
+      "title": "Tại sao bạn thấy mình trong gương đẹp hơn hẳn trong ảnh bạn bè chụp?",
+      "hook": "Sáng nào bạn cũng soi gương và thấy mình cũng được. Rồi bạn bè gửi một tấm ảnh chụp chung, và bạn giật mình: mặt mình lệch thế này từ bao giờ? Bạn bè thì lại khen tấm đó đẹp. Không ai nói dối cả. Hai bên chỉ đang quen với hai gương mặt khác nhau của cùng một người.",
+      "body": [
+        "Cơ chế ở đây là **hiệu ứng tiếp xúc đơn thuần** (mere exposure effect): chỉ cần gặp một thứ nhiều lần, không cần thêm lời khen hay phần thưởng nào, bạn đã có xu hướng thích nó hơn. Một giải thích phổ biến là não xử lý thứ quen thuộc trơn tru hơn, và cảm giác \"dễ xử lý\" này bị hiểu nhầm thành \"dễ chịu\". Về mặt tiến hóa, thứ đã gặp nhiều lần mà chưa gây hại thường an toàn hơn thứ lạ.",
+        "Nhà tâm lý học Robert Zajonc đặt tên hiệu ứng này năm 1968, sau các thí nghiệm cho người xem những từ vô nghĩa, chữ Hán và ảnh khuôn mặt lạ với số lần khác nhau, từ 0 đến 25 lần. Thứ xuất hiện nhiều hơn được chấm là dễ thương hơn. Năm 1977, nhóm của Theodore Mita chụp ảnh các nữ sinh viên rồi in hai bản, một bản thật và một bản lật như gương. Người được chụp thích bản lật, vì đó là gương mặt họ thấy mỗi sáng. Bạn thân của họ thì thích bản thật.",
+        "Hiệu ứng này có giới hạn rõ. Một phân tích tổng hợp năm 2017 trên tạp chí *Psychological Bulletin*, gộp 268 đường cong từ 81 bài báo, cho thấy độ thích có dạng chữ U ngược: tăng theo số lần gặp, đạt đỉnh, rồi giảm khi bị lặp quá mức vì chán. Nó cũng yếu đi hoặc đảo chiều với thứ bạn vốn ghét ngay từ đầu. Gặp nhiều chỉ khuếch đại cảm giác ban đầu, không biến một bài hát dở thành kiệt tác."
+      ],
+      "example": {
+        "title": "Bài hát quảng cáo dịp cuối năm",
+        "text": "Lần đầu nghe đoạn nhạc quảng cáo một hãng sữa hay một ứng dụng giao hàng, bạn thấy nó hơi nhảm. Đến lần thứ mười, bạn ngân nga theo lúc rửa bát. Đến tháng thứ hai, khi nó phát ở mọi kênh, bạn lại bắt đầu muốn tắt tivi. Đó chính là đường chữ U ngược: các nhãn hàng cần đủ tần suất để quen, nhưng nếu lặp quá dày thì sự quen thuộc chuyển thành khó chịu."
+      },
+      "takeaway": "Lần tới thấy mình xấu trong ảnh, hãy nhớ: bạn không xấu đi, bạn chỉ đang gặp gương mặt thật của mình lần đầu. Bạn bè đã quen với nó từ lâu rồi.",
+      "link": "Nếu sự quen thuộc có thể biến gương mặt lạ thành dễ nhìn, bài số 3 cho thấy nó còn biến một tòa tháp bị cả giới nghệ sĩ Paris chửi thành biểu tượng.",
+      "sources": [
+        { "name": "Zajonc (1968) — Attitudinal effects of mere exposure, Journal of Personality and Social Psychology (PDF)", "url": "https://www.psy.lmu.de/allg2/download/audriemmo/ws1011/mere_exposure_effect.pdf" },
+        { "name": "Montoya và cộng sự (2017) — A re-examination of the mere exposure effect, Psychological Bulletin (PubMed)", "url": "https://www.pubmed.gov/28263645/" },
+        { "name": "Psychology Today — Why your photos don't look like you (2022)", "url": "https://www.psychologytoday.com/us/blog/the-clarity/202209/why-your-photos-dont-look-like-you" }
+      ]
+    },
+    {
+      "id": "cantillon-effect-money-injection-distribution",
+      "category": "econ",
+      "kind": "concept",
+      "subcategory": "Kinh tế vĩ mô & tiền tệ",
+      "title": "Hiệu ứng Cantillon: tiền mới in ra không đến tay mọi người cùng lúc",
+      "hook": "Hãy tưởng tượng một sáng nọ, có người lặng lẽ thả thêm tiền vào nền kinh tế. Những người nhận được trước đi mua nhà, mua cổ phiếu khi giá còn như cũ. Vài tháng sau, khi đồng tiền ấy lan tới quầy bánh mì, tới bảng lương của bạn, thì giá mọi thứ đã nhích lên. Cùng một lượng tiền, nhưng người đứng đầu hàng và người đứng cuối hàng nhận về hai kết cục rất khác.",
+      "body": [
+        "**Hiệu ứng Cantillon** nói rằng khi lượng tiền tăng thêm, giá cả không tăng đều và cùng lúc. Tiền mới đi vào nền kinh tế qua một cửa cụ thể, đến tay một nhóm người trước. Nhóm này tiêu tiền khi giá chưa kịp điều chỉnh, nên được lợi. Khi tiền lan dần ra, giá các thứ họ mua tăng trước, rồi mới tới phần còn lại. Người nhận tiền muộn nhất, thường là người sống bằng lương cố định, phải mua hàng giá mới bằng thu nhập cũ.",
+        "Ý tưởng đến từ Richard Cantillon, một nhà ngân hàng gốc Ireland sống ở Pháp, viết trong cuốn *Tiểu luận về bản chất thương mại* vào khoảng 1730 đến 1734, xuất bản năm 1755. Ông quan sát dòng vàng bạc chảy vào châu Âu và nhận ra ai ở gần nguồn tiền thì hưởng lợi. Thời hiện đại, Ngân hàng Trung ương Anh năm 2012 thừa nhận chương trình nới lỏng định lượng đã đẩy giá tài sản lên, và vì 5% hộ gia đình giàu nhất nắm khoảng 40% tài sản tài chính của các hộ, phần lợi từ giá tài sản tăng dồn nhiều về phía họ.",
+        "Cần phân biệt khái niệm với cách người ta dùng nó. Cantillon mô tả một cơ chế ngắn hạn, không nói in tiền luôn là xấu. Cũng trong báo cáo năm 2012, Ngân hàng Trung ương Anh lập luận rằng nếu không nới lỏng, đa số người dân sẽ còn tệ hơn vì suy thoái và thất nghiệp. Các nghiên cứu của IMF về tác động phân phối của chính sách tiền tệ cũng cho kết quả lẫn lộn: tùy nước, tùy kênh truyền dẫn, tiền rẻ có thể giúp người đi vay và người lao động nhiều hơn người gửi tiết kiệm. Hiệu ứng có thật, còn ai thắng ai thua thì phải xem từng trường hợp."
+      ],
+      "example": {
+        "title": "Đợt bơm tín dụng và giá đất vùng ven",
+        "text": "Giả sử ngân hàng nới room tín dụng và dòng vốn rẻ chảy trước tới các nhà đầu tư bất động sản, những người có sẵn tài sản thế chấp. Họ gom đất vùng ven khi giá còn 20 triệu đồng mỗi mét vuông. Một năm sau, khi tiền lan sang tiêu dùng và lương, giá đã lên 30 triệu. Người làm công ăn lương được tăng lương 7% nhưng mảnh đất mơ ước đã đắt hơn 50% (các con số đều là ước tính). Không ai gian lận, chỉ là thứ tự nhận tiền khác nhau."
+      },
+      "takeaway": "Khi nghe tin \"bơm tiền\", đừng chỉ hỏi bao nhiêu, hãy hỏi tiền đi qua cửa nào và ai đứng gần cửa đó. Câu trả lời thường là người đã có tài sản.",
+      "link": "Tiền chảy qua những cánh cửa có sẵn, còn bài số 4 hỏi một câu còn cơ bản hơn: vì sao những cánh cửa gọi là công ty lại tồn tại.",
+      "sources": [
+        { "name": "Britannica — Richard Cantillon", "url": "https://www.britannica.com/money/Richard-Cantillon" },
+        { "name": "Bank of England — The Distributional Effects of Asset Purchases (2012)", "url": "https://www.bankofengland.co.uk/news/2012/july/the-distributional-effects-of-asset-purchases-paper" },
+        { "name": "IMF Working Paper WP/21/201 — Distributional Effects of Monetary Policy (2021)", "url": "https://imf.org/-/media/Files/Publications/WP/2021/English/wpiea2021201-print-pdf.ashx" }
+      ]
+    },
+    {
+      "id": "eiffel-tower-artists-protest-radio-survival",
+      "category": "society",
+      "kind": "fact",
+      "subcategory": "Lịch sử & văn hóa",
+      "title": "Năm 1887, gần 50 nghệ sĩ lừng danh ký thư đòi dẹp tháp Eiffel, và tháp được giữ lại nhờ radio",
+      "hook": "Ngày nay, người ta xếp hàng hàng giờ để chụp ảnh với tháp Eiffel. Nhưng khi tháp còn chưa xây xong, giới văn nghệ sĩ Paris coi nó như một vết bẩn trên bầu trời thành phố. Có giai thoại kể nhà văn Maupassant hay ăn trưa ở nhà hàng trong tháp vì đó là chỗ duy nhất ở Paris không phải nhìn thấy nó. Câu chuyện ấy chưa chắc có thật, nhưng sự căm ghét thì có thật.",
+      "body": [
+        "Ngày 14/2/1887, nhật báo *Le Temps* đăng trên trang nhất bức thư \"Phản đối tháp của ông Eiffel\", gửi ông Adolphe Alphand, người phụ trách Triển lãm Thế giới 1889. Gần 50 tên tuổi ký tên, trong đó có Guy de Maupassant, kiến trúc sư nhà hát Opéra Charles Garnier và họa sĩ William Bouguereau. Họ gọi tòa tháp là \"vô dụng và quái dị\", đe dọa vẻ đẹp và lịch sử Paris. Eiffel trả lời ngay trong cùng số báo: hãy đợi tháp xây xong rồi hẵng phán xét.",
+        "Điều ít người biết là tòa tháp vốn được xây để tạm thời. Theo trang chính thức của tháp Eiffel, hợp đồng khai thác của Gustave Eiffel chỉ kéo dài 20 năm, tới hết ngày 31/12/1909, sau đó tháp có thể bị tháo dỡ. Eiffel biết vẻ đẹp không đủ để cứu nó, nên ông biến tháp thành phòng thí nghiệm: đo khí tượng, thử nghiệm khí động học, và quan trọng nhất là thử **điện báo vô tuyến** từ năm 1898. Độ cao gần 300 mét biến tháp thành một cột ăng-ten lý tưởng.",
+        "Lực lượng quân đội Pháp, qua đại úy Gustave Ferrié, đặt trạm phát sóng trên tháp, và giá trị chiến lược ấy thuyết phục thành phố gia hạn hợp đồng thêm 70 năm kể từ ngày 1/1/1910. Cần nói cho công bằng: không phải tất cả chỉ là quen dần. Tháp sống sót trước hết vì nó hữu ích, rồi mới tới chuyện người Paris đổi ý. Nhưng sự đổi ý ấy có thật: thứ từng bị gọi là quái dị nay là biểu tượng được in lên mọi món quà lưu niệm."
+      ],
+      "example": {
+        "title": "Những công trình bị ghét lúc mới xây",
+        "text": "Bạn có thể thấy lại câu chuyện này ở nhiều công trình hiện đại: một tòa nhà kính lạ mắt, một cây cầu sơn màu sặc sỡ, một bức tượng giữa quảng trường. Lúc mới khánh thành, mạng xã hội chê là phản cảm. Vài năm sau, chính chỗ đó thành điểm hẹn và nền ảnh cưới. Khi muốn đánh giá một thiết kế lạ, hãy tự hỏi bạn đang ghét nó vì nó dở, hay chỉ vì nó còn mới."
+      },
+      "takeaway": "Muốn giữ một thứ người khác chưa thích, hãy làm cho nó hữu ích trước. Thời gian và sự quen mắt sẽ lo phần còn lại, như đã lo cho tháp Eiffel.",
+      "link": "Sự quen mắt góp phần biến tháp Eiffel thành biểu tượng, đúng như hiệu ứng tiếp xúc đơn thuần ở bài số 1.",
+      "sources": [
+        { "name": "La tour Eiffel (trang chính thức) — Why was the Eiffel Tower kept?", "url": "https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower" },
+        { "name": "La tour Eiffel (trang chính thức) — The artists who protested the Eiffel Tower", "url": "https://www.toureiffel.paris/en/news/130-years/artists-who-protested-eiffel-tower" },
+        { "name": "JSTOR Daily — The Artists Who Hated the Eiffel Tower", "url": "https://daily.jstor.org/the-artists-who-hated-the-eiffel-tower" }
+      ]
+    },
+    {
+      "id": "coase-theory-of-the-firm-transaction-costs",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Thị trường & doanh nghiệp",
+      "title": "Lý thuyết doanh nghiệp của Coase: nếu thị trường hiệu quả, tại sao công ty lại tồn tại?",
+      "hook": "Bạn thử tưởng tượng một công ty không có nhân viên. Mỗi sáng, giám đốc lên mạng thuê một người viết email trong một giờ, một người làm bảng tính trong ba giờ, rồi mặc cả giá với từng người. Nghe thì linh hoạt, nhưng chưa tới trưa ông đã kiệt sức. Một sinh viên người Anh mới ngoài 20 tuổi từng hỏi chính câu này, và câu trả lời của ông được trao giải Nobel.",
+      "body": [
+        "Sách giáo khoa kinh tế ca ngợi thị trường: giá cả tự điều phối hàng triệu người mà không cần ai ra lệnh. Vậy tại sao bên trong mỗi công ty, mọi thứ lại vận hành bằng mệnh lệnh của sếp chứ không bằng giá? Ronald Coase trả lời trong bài báo *Bản chất của doanh nghiệp* năm 1937: vì dùng thị trường không miễn phí. Mỗi lần mua một dịch vụ, bạn phải tìm người bán, so giá, thương lượng, viết hợp đồng và giám sát. Coase gọi chung các chi phí này là **chi phí giao dịch** (transaction costs).",
+        "Doanh nghiệp tồn tại khi làm một việc trong nội bộ rẻ hơn việc mua nó từ bên ngoài. Thay vì ký một nghìn hợp đồng nhỏ, công ty ký một hợp đồng lao động lớn rồi giao việc linh hoạt. Công ty sẽ to dần cho tới khi chi phí quản lý thêm một việc nữa bằng chi phí đi mua nó ngoài thị trường. Coase hình thành ý tưởng sau chuyến đi thăm nhà máy ở Mỹ đầu thập niên 1930. Năm 1991, ông nhận giải Nobel kinh tế, với lời trao giải nhấn mạnh vai trò của chi phí giao dịch và quyền sở hữu.",
+        "Lý thuyết này giải thích vì sao các công ty liên tục cân nhắc \"tự làm hay thuê ngoài\". Nhưng nó cũng có giới hạn. Chính Coase thừa nhận năm 1972 rằng bài báo được \"trích dẫn nhiều nhưng ít được dùng\", vì chi phí giao dịch rất khó đo. Các nhà kinh tế sau như Oliver Williamson bổ sung rằng ranh giới công ty còn phụ thuộc vào niềm tin, tài sản đặc thù và nguy cơ bị đối tác chèn ép. Chi phí giao dịch là câu trả lời tốt, nhưng không phải câu trả lời duy nhất."
+      ],
+      "example": {
+        "title": "Chủ quán cà phê: tự rang hay mua hạt?",
+        "text": "Một quán cà phê nhỏ ở Đà Lạt mua hạt rang sẵn, vì tự rang cần máy, người và thời gian thử công thức. Khi mở tới năm chi nhánh, mỗi tháng tốn thêm nhiều giờ gọi điện, mặc cả và xử lý lô hàng lỗi với nhà cung cấp. Lúc đó, tự rang trong nhà có thể rẻ hơn, dù phải trả lương thêm hai người (ước tính). Quán vừa dịch chuyển ranh giới doanh nghiệp đúng như Coase mô tả."
+      },
+      "takeaway": "Trước khi tự làm hay thuê ngoài một việc, hãy cộng cả thời gian tìm người, mặc cả và kiểm tra, chứ không chỉ so giá niêm yết. Đó là phần chi phí Coase nhìn thấy.",
+      "link": "Nếu AI làm rẻ đi việc tìm kiếm, soạn hợp đồng và kiểm tra công việc, ranh giới công ty sẽ dịch chuyển. Bài số 5 nói về loại việc AI vẫn chưa làm rẻ được.",
+      "sources": [
+        { "name": "NobelPrize.org — Press release: The Prize in Economic Sciences 1991", "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/press-release/" },
+        { "name": "Econlib — Ronald H. Coase (Concise Encyclopedia of Economics)", "url": "https://www.econlib.org/library/Enc/bios/Coase.html" },
+        { "name": "Coase (1937) — The Nature of the Firm, Economica (PDF)", "url": "https://edisciplinas.usp.br/pluginfile.php/1729393/mod_resource/content/1/Ronald%20Coase%20-%20The%20Nature%20of%20the%20Firm.pdf" }
+      ]
+    },
+    {
+      "id": "moravec-paradox-sensorimotor-vs-reasoning",
+      "category": "ai",
+      "kind": "theory",
+      "subcategory": "Cách AI hoạt động",
+      "title": "Nghịch lý Moravec: vì sao AI viết luận văn trơn tru mà robot vẫn gấp quần áo vụng về",
+      "hook": "Chatbot có thể giải đề thi đại học, viết code và tóm tắt một hợp đồng dài trong vài giây. Nhưng nếu bạn đổ một giỏ quần áo vừa giặt lên giường và nhờ một con robot gấp gọn, kết quả thường chậm và lộn xộn hơn một đứa trẻ mười tuổi. Cái khó với người thì dễ với máy, còn cái dễ với người lại khó với máy. Tại sao?",
+      "body": [
+        "**Nghịch lý Moravec** được nhà robot học Hans Moravec ở Đại học Carnegie Mellon cùng Rodney Brooks và Marvin Minsky nêu ra trong thập niên 1980. Trong cuốn *Mind Children* năm 1988, Moravec viết rằng làm cho máy tính đạt trình độ người lớn trong bài kiểm tra trí tuệ hay chơi cờ đam thì tương đối dễ, nhưng cho nó kỹ năng nhận thức và vận động của một đứa trẻ một tuổi thì khó hoặc bất khả thi.",
+        "Lời giải thích của Moravec mang tính tiến hóa. Nhìn, cầm, giữ thăng bằng là những kỹ năng được chọn lọc tự nhiên mài giũa qua hàng trăm triệu năm, nên chúng chạy ngầm và ta thấy chúng dễ. Toán và logic thì mới có vài nghìn năm, nên ta phải gắng sức mới làm được, nhưng với máy lại là những quy tắc gọn gàng. Ngày nay có thêm một lý do: mô hình ngôn ngữ học từ lượng chữ khổng lồ trên mạng, còn robot không có kho dữ liệu chạm và cầm tương đương. Theo Knowable Magazine năm 2025, vải có vô số cách gập, và bàn tay robot còn kém linh hoạt xa so với tay người.",
+        "Nghịch lý này không phải định luật vĩnh viễn. Nó từng đúng với nhận diện hình ảnh, cho tới khi học sâu cộng với dữ liệu lớn giải quyết phần lớn bài toán. Các phòng thí nghiệm robot hiện đang thu thập dữ liệu thao tác và đã có tiến bộ rõ, nhưng MIT Technology Review nhận định robot gia đình đa năng vẫn còn xa. Bài học vẫn giữ nguyên: đừng đánh giá độ khó của một việc với máy bằng độ khó của nó với người."
+      ],
+      "example": {
+        "title": "Việc nào trong ngày của bạn AI sẽ làm trước?",
+        "text": "Một nhân viên văn phòng ở TP.HCM có thể dùng AI để soạn báo cáo, dịch email và tóm tắt cuộc họp ngay từ bây giờ. Nhưng việc của chị giúp việc theo giờ, như lau bếp, gấp đồ và sắp xếp tủ lạnh, lại khó tự động hóa hơn nhiều. Nếu bạn đang lo AI thay thế công việc, hãy xem việc đó dùng chữ và số nhiều hay dùng tay và mắt nhiều."
+      },
+      "takeaway": "Muốn đoán AI sẽ làm được gì trước, hãy hỏi ngược: việc nào con người thấy dễ đến mức không nghĩ đó là kỹ năng? Đó thường là việc cuối cùng máy học được.",
+      "link": "Bài số 4 cho thấy công ty tồn tại để giảm chi phí giao dịch; AI đang giảm phần chi phí làm bằng chữ, còn phần làm bằng tay thì nghịch lý Moravec vẫn giữ.",
+      "sources": [
+        { "name": "Carnegie Mellon Robotics Institute — Mind Children: The Future of Robot and Human Intelligence (Moravec, 1988)", "url": "https://www.ri.cmu.edu/publications/mind-children-the-future-of-robot-and-human-intelligence" },
+        { "name": "Knowable Magazine — Why robots can't fold laundry (2025)", "url": "https://knowablemagazine.org/content/article/technology/2025/why-robots-cant-fold-laundry" },
+        { "name": "MIT Technology Review — Household robots, AI and the data problem (2024)", "url": "https://www.technologyreview.com/2024/04/11/1090718/household-robots-ai-data-robotics/" }
+      ]
+    }
+  ]
+}
