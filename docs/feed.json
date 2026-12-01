@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-01",
+      "number": 22,
+      "readMinutes": 7,
+      "topics": [
+        {
+          "id": "fresh-start-effect-temporal-landmarks",
+          "title": "Tại sao bạn hay hẹn bắt đầu tập thể dục vào thứ Hai hoặc ngày đầu tháng?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "pigouvian-tax-externality-pricing",
+          "title": "Thuế Pigou: thay vì cấm thứ có hại, hãy bắt nó trả đúng giá",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "december-tenth-month-roman-calendar",
+          "title": "December nghĩa là \"tháng thứ mười\", vì năm của người La Mã cổ bắt đầu từ tháng Ba",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "jiaozi-first-paper-money-song",
+          "title": "Tiền giấy đầu tiên ra đời ở Tứ Xuyên thế kỷ 11, vì tiền sắt ở đó quá nặng",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "knowledge-distillation-teacher-student",
+          "title": "Chưng cất tri thức: cách một AI khổng lồ dạy lại cho một AI nhỏ chạy được trên điện thoại",
+          "category": "ai",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "number": 21,
       "readMinutes": 8,

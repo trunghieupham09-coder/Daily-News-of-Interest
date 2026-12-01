@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-01",
+  "number": 22,
+  "intro": "Chào buổi sáng ngày đầu tháng Mười Hai. Hôm nay có lẽ bạn đã tự hứa một điều gì đó \"bắt đầu từ đầu tháng\". Năm bài hôm nay nói về sức mạnh của những quy ước: một ngày được đánh dấu trên lịch, một tờ giấy được coi là tiền, một mức thuế gắn giá cho khói bụi, và cả cách nén một bộ não AI khổng lồ vào chiếc điện thoại.",
+  "topics": [
+    {
+      "id": "fresh-start-effect-temporal-landmarks",
+      "category": "psych",
+      "kind": "why",
+      "subcategory": "Động lực & thói quen",
+      "title": "Tại sao bạn hay hẹn bắt đầu tập thể dục vào thứ Hai hoặc ngày đầu tháng?",
+      "hook": "Chiều thứ Năm, bạn quyết tâm chạy bộ. Nhưng hôm nay đã thứ Năm rồi, thôi để thứ Hai cho tròn. Thứ Hai trôi qua, bạn lại nhắm tới ngày mùng một. Nghe như lười, nhưng các nhà khoa học hành vi lại thấy trong thói quen \"đợi ngày đẹp\" này một công cụ có thật.",
+      "body": [
+        "Hiện tượng này có tên là **hiệu ứng khởi đầu mới** (fresh start effect). Những mốc như đầu tuần, đầu tháng, sinh nhật hay năm mới được gọi là **mốc thời gian** (temporal landmarks). Chúng chia đời bạn thành từng \"chương\" trong đầu. Khi sang chương mới, bạn cảm thấy mình tách khỏi những lần thất hứa của chương cũ: cái tôi lười biếng là của tháng trước, còn cái tôi tháng này thì sạch sổ. Cảm giác đó làm việc bắt đầu một mục tiêu bớt nặng nề.",
+        "Năm 2014, Hengchen Dai, Katherine Milkman và Jason Riis ở Đại học Pennsylvania công bố trên tạp chí *Management Science* ba bằng chứng từ dữ liệu thật. Lượt tìm kiếm Google cho từ \"diet\" (ăn kiêng) tăng sau các mốc thời gian. Số lượt sinh viên vào phòng tập của trường tăng vào đầu học kỳ, đầu tuần, đầu tháng và sau sinh nhật. Trên trang stickK, nơi người dùng đặt cược tiền vào mục tiêu của mình, số cam kết mới cũng tăng vọt ở những mốc này, kể cả với mục tiêu không liên quan tới sức khỏe.",
+        "Cần đọc kết quả này đúng mức. Đây là dữ liệu quan sát, cho thấy mốc thời gian làm người ta **bắt đầu** nhiều hơn, không chứng minh họ **duy trì** lâu hơn. Ngoài ra, hiệu ứng có mặt trái: nếu cứ chờ ngày đẹp, bạn có thể biến nó thành cái cớ trì hoãn, như hẹn thứ Hai mãi không tới. Và vì cảm giác \"sạch sổ\" là tâm lý, một lần vấp ngã giữa tháng dễ khiến bạn bỏ cuộc rồi lại chờ tháng sau."
+      ],
+      "example": {
+        "title": "Tận dụng ngày 1/12 mà không rơi vào bẫy",
+        "text": "Bạn muốn bớt uống trà sữa, giả sử từ 5 ly còn 2 ly mỗi tuần (ước tính). Hôm nay là đầu tháng, cũng là tháng cuối năm: một mốc rất mạnh, hãy dùng ngay. Nhưng đừng chỉ dựa vào mốc lớn. Chọn thêm các mốc nhỏ có sẵn như mỗi sáng thứ Hai để \"khởi động lại\" nếu tuần trước bạn trượt. Như vậy một tuần thất bại không kéo theo cả tháng bỏ cuộc."
+      },
+      "takeaway": "Ngày đầu tháng là cú hích miễn phí, cứ dùng. Nhưng nếu bạn cần đợi tới thứ Hai thì có lẽ bạn đang cần một cái cớ hơn là một khởi đầu.",
+      "link": "Vì sao mốc mạnh nhất lại là ngày 1 tháng 1, khi người La Mã từng đón năm mới vào tháng Ba? Bài số 3 kể chuyện đó.",
+      "sources": [
+        {
+          "name": "Dai, Milkman & Riis (2014) — The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior, Management Science (PDF)",
+          "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf"
+        },
+        {
+          "name": "Knowledge at Wharton — Need a fresh start? Here's when to begin",
+          "url": "https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/"
+        },
+        {
+          "name": "Management Science — trang bài báo (INFORMS)",
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2014.1901"
+        }
+      ]
+    },
+    {
+      "id": "pigouvian-tax-externality-pricing",
+      "category": "econ",
+      "kind": "concept",
+      "subcategory": "Lý thuyết nền",
+      "title": "Thuế Pigou: thay vì cấm thứ có hại, hãy bắt nó trả đúng giá",
+      "hook": "Xe tải chạy qua hẻm nhà bạn lúc nửa đêm, bụi bay và tiếng ồn làm bạn mất ngủ. Chủ xe chẳng mất đồng nào cho giấc ngủ của bạn. Có hai cách xử lý: cấm xe chạy đêm, hoặc bắt chủ xe trả tiền cho phần thiệt hại họ gây ra. Kinh tế học thường chọn cách thứ hai, và lý do không hề hiển nhiên.",
+      "body": [
+        "Giấc ngủ bị mất của bạn là một **ngoại ứng tiêu cực** (negative externality): chi phí mà người làm ra không phải trả, rơi lên đầu người thứ ba. Vì giá thị trường không chứa phần chi phí này, người gây hại làm nhiều hơn mức xã hội mong muốn. **Thuế Pigou** (Pigouvian tax) là khoản thuế đánh vào chính hoạt động gây hại, lý tưởng là bằng đúng mức thiệt hại. Khi đó người gây ô nhiễm tự cân nhắc: giảm được thì giảm, giảm không được thì trả tiền.",
+        "Ý tưởng đến từ nhà kinh tế người Anh Arthur Pigou trong cuốn *The Economics of Welfare* năm 1920. Ví dụ nổi bật là thuế carbon của Thụy Điển, áp dụng từ năm 1991 với mức khoảng 250 krona mỗi tấn CO2 và được nâng dần theo thời gian. Theo số liệu Chính phủ Thụy Điển, từ 1990 đến 2021, GDP thực tăng 92% trong khi phát thải trong nước giảm 33%. Thuế không phải nguyên nhân duy nhất, nhưng nó cho thấy giảm ô nhiễm không bắt buộc phải đánh đổi bằng tăng trưởng.",
+        "Điểm mạnh của thuế so với lệnh cấm là sự linh hoạt: ai giảm rẻ thì giảm nhiều, ai giảm đắt thì trả thuế, nên tổng chi phí giảm ô nhiễm thấp hơn. Nhưng nó có giới hạn rõ. Đo đúng mức thiệt hại rất khó; ước tính chi phí xã hội của một tấn carbon chênh nhau nhiều lần tùy mô hình. Thuế đánh vào xăng, điện cũng có thể đè nặng lên người thu nhập thấp hơn. Năm 1960, Ronald Coase còn phản biện rằng nếu hai bên thương lượng được với nhau, đôi khi không cần nhà nước can thiệp."
+      ],
+      "example": {
+        "title": "Thuế bảo vệ môi trường trong lít xăng của bạn",
+        "text": "Mỗi lần đổ xăng ở Việt Nam, bạn đã trả một khoản thuế bảo vệ môi trường theo Luật Thuế bảo vệ môi trường năm 2010. Về tinh thần, đây là một dạng thuế Pigou: ai chạy nhiều, xả khói nhiều thì góp nhiều. Hãy để ý: mỗi lần Nhà nước tạm giảm khoản thuế này để hạ giá xăng, mục tiêu kiềm chế lạm phát đang được đặt lên trên mục tiêu môi trường."
+      },
+      "takeaway": "Muốn ít đi một thứ, đôi khi đừng cấm, hãy gắn cho nó một cái giá trung thực. Phần khó là đồng ý với nhau cái giá ấy bằng bao nhiêu.",
+      "link": "Cách tốt nhất để áp một khoản thuế khó trốn là nắm quyền phát hành tiền. Bài số 4 kể lúc nhà Tống giành lấy quyền in tiền giấy từ tay thương nhân.",
+      "sources": [
+        {
+          "name": "Britannica — Pigouvian tax",
+          "url": "https://www.britannica.com/topic/Pigouvian-tax"
+        },
+        {
+          "name": "Tax Foundation — Pigouvian Tax",
+          "url": "https://taxfoundation.org/taxedu/glossary/pigouvian-tax/"
+        },
+        {
+          "name": "Government of Sweden — Carbon tax in Sweden: general information (PDF, 2023)",
+          "url": "https://www.government.se/contentassets/419eb2cafa93423c891c09cb9914801b/230323-carbon-tax-sweden---general-info.pdf"
+        },
+        {
+          "name": "Tax Foundation — Looking back on 30 years of carbon taxes in Sweden",
+          "url": "https://taxfoundation.org/research/all/eu/sweden-carbon-tax-revenue-greenhouse-gas-emissions/"
+        }
+      ]
+    },
+    {
+      "id": "december-tenth-month-roman-calendar",
+      "category": "society",
+      "kind": "fact",
+      "subcategory": "Lịch sử & văn hóa",
+      "title": "December nghĩa là \"tháng thứ mười\", vì năm của người La Mã cổ bắt đầu từ tháng Ba",
+      "hook": "Hôm nay là ngày đầu tháng Mười Hai, tiếng Anh gọi là December. Nếu bạn từng học chút tiếng Latin hay để ý \"decimal\" là thập phân, bạn sẽ thấy lạ: \"decem\" nghĩa là mười. Tháng cuối cùng của năm lại mang tên tháng thứ mười. Đó không phải lỗi đánh máy, mà là dấu vết của một cuộc sắp xếp lại kéo dài hàng thế kỷ.",
+      "body": [
+        "Theo Britannica, **lịch La Mã** nguyên thủy dường như chỉ có 10 tháng, tổng cộng 304 ngày, bắt đầu từ tháng Ba (Martius, mang tên thần chiến tranh Mars). Các tháng cuối được đặt theo số thứ tự: September là tháng thứ bảy, October thứ tám, November thứ chín và December thứ mười. Khoảng 61 ngày mùa đông còn lại không thuộc tháng nào cả. Với một xã hội nông nghiệp, mùa đông là lúc ít việc đồng áng, nên không ai cần đếm.",
+        "Truyền thuyết kể rằng vua Numa Pompilius đã thêm tháng Một (Ianuarius) và tháng Hai (Februarius) để lấp khoảng trống. Nhưng năm mới vẫn bắt đầu quanh tháng Ba. Bước ngoặt đến năm 153 trước Công nguyên: quân nổi dậy ở bán đảo Iberia buộc La Mã phải gửi quân sớm, nên Viện Nguyên lão cho các **quan chấp chính** (consul) nhậm chức từ ngày 1/1 thay vì giữa tháng Ba. Năm hành chính dời theo, và khi Julius Caesar cải cách lịch vào năm 46 trước Công nguyên, ngày 1/1 được giữ lại.",
+        "Cần thận trọng với phần truyền thuyết: các nhà sử học hiện đại không chắc có một vua Romulus hay Numa thật sự đặt ra lịch, và lịch 10 tháng có thể là kết quả tiến hóa dần. Nhưng phần ngôn ngữ thì rõ: tên tháng giữ nguyên trong khi vị trí của chúng dịch đi hai bậc. Đến nay, hơn hai nghìn năm sau, cả thế giới vẫn đón năm mới theo lịch trình của một chiến dịch quân sự cổ."
+      ],
+      "example": {
+        "title": "Tháng Chạp và tháng Mười Hai",
+        "text": "Người Việt có một mẹo nhỏ để không nhầm: tiếng Việt gọi tháng theo số, nên \"tháng Mười Hai\" đúng là tháng thứ mười hai. Còn \"tháng Chạp\" là tháng cuối của năm âm lịch, thường rơi vào khoảng tháng Một, tháng Hai dương lịch. Cùng là \"tháng cuối năm\", nhưng ba hệ đếm (Latin, số, âm lịch) chỉ ba thời điểm khác nhau."
+      },
+      "takeaway": "Lần tới có ai chúc mừng năm mới, bạn có thể bảo: thật ra mình đang ăn mừng ngày một ông quan La Mã được đi đánh trận sớm.",
+      "link": "Ngày 1/1 chỉ là một quy ước, nhưng như bài số 1 cho thấy, quy ước ấy đủ mạnh để kéo cả triệu người tới phòng tập.",
+      "sources": [
+        {
+          "name": "Britannica — The early Roman calendar",
+          "url": "https://www.britannica.com/science/calendar/The-early-Roman-calendar"
+        },
+        {
+          "name": "Britannica — Roman republican calendar",
+          "url": "https://www.britannica.com/science/Roman-republican-calendar"
+        },
+        {
+          "name": "Encyclopaedia Romana (Đại học Chicago) — Roman consuls and the calendar",
+          "url": "https://penelope.uchicago.edu/encyclopaedia_romana/calendar/consuls.html"
+        }
+      ]
+    },
+    {
+      "id": "jiaozi-first-paper-money-song",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Lịch sử kinh tế",
+      "title": "Tiền giấy đầu tiên ra đời ở Tứ Xuyên thế kỷ 11, vì tiền sắt ở đó quá nặng",
+      "hook": "Thử tưởng tượng mua một xấp vải mà phải vác theo cả sọt tiền xu bằng sắt. Với thương nhân Tứ Xuyên thời nhà Tống, đó là chuyện hằng ngày. Tiền nặng tới mức họ nghĩ ra một mẹo: gửi tiền ở một chỗ, cầm về tờ biên nhận. Rồi một ngày, chính tờ biên nhận bắt đầu được dùng để mua bán.",
+      "body": [
+        "Tứ Xuyên thời Tống dùng tiền sắt thay vì tiền đồng như phần lớn đất nước. Sắt rẻ nên mỗi đồng có giá trị thấp, muốn trả khoản lớn phải mang rất nhiều. Thương nhân ở Thành Đô mở cửa hàng nhận gửi tiền và phát ra **giao tử** (jiaozi), một tờ biên nhận đổi được thành tiền khi cần. Vì ai cũng tin đổi được, người ta trao tay tờ giấy thay cho tiền sắt. Một tờ biên nhận lặng lẽ trở thành tiền.",
+        "Theo nghiên cứu của nhà sử học Niv Horesh, khoảng năm 1005 chính quyền địa phương giới hạn quyền phát hành cho 16 hiệu buôn lớn. Nhưng các hiệu buôn nhận ra mình có thể in nhiều giấy hơn lượng tiền sắt thật sự đang giữ. Khoảng năm 1020, giao tử mất giá và một số hiệu buôn không chịu đổi. Năm 1023, triều Tống nắm độc quyền in giao tử, lập cơ quan chuyên trách và yêu cầu dự trữ kim loại thường trực. Guinness công nhận đây là tiền giấy đầu tiên trên thế giới.",
+        "Bài học lặp lại ngay sau đó. Khi cần tiền cho chiến tranh, nhà nước cũng in quá tay. Đến năm 1105, giao tử Tứ Xuyên lại mất giá nặng và bị thay bằng loại phiếu khác. Câu chuyện cho thấy tiền giấy chạy bằng **niềm tin vào khả năng đổi**, và niềm tin ấy dễ bị chính người phát hành tiêu hao, dù là tư nhân hay nhà nước. Lưu ý rằng các nguồn còn chênh nhau vài năm về mốc thời gian cụ thể."
+      ],
+      "example": {
+        "title": "Ví điện tử là giao tử thời hiện đại",
+        "text": "Khi bạn nạp 500 nghìn vào một ví điện tử, bạn đưa tiền thật cho một công ty và nhận về một con số trên màn hình. Bạn dùng con số đó để trả tiền xe, tiền cơm vì tin nó đổi lại được thành tiền ngân hàng. Đó chính là logic của giao tử. Và cũng vì lý do mà nhà Tống từng gặp, các quy định hiện nay thường bắt ví điện tử phải giữ tiền của khách tại ngân hàng, không được tự ý dùng."
+      },
+      "takeaway": "Tiền giấy là một lời hứa có in hoa văn. Lần tới thấy ai đó hứa \"đổi lúc nào cũng được\", hãy hỏi họ đang giữ bao nhiêu trong két.",
+      "link": "Thay một thứ nặng nề bằng một bản rút gọn nhẹ hơn mà vẫn dùng được là ý tưởng cốt lõi của kỹ thuật nén AI ở bài số 5.",
+      "sources": [
+        {
+          "name": "Horesh (2012) — nghiên cứu về giao tử và tiền giấy thời Tống, tạp chí Provincial China (PDF)",
+          "url": "https://epress.lib.uts.edu.au/journals/index.php/provincial_china/article/view/2844/pdf"
+        },
+        {
+          "name": "Wikipedia — Jiaozi (currency)",
+          "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+        },
+        {
+          "name": "Guinness World Records — First paper money",
+          "url": "https://www.guinnessworldrecords.com/world-records/first-paper-money/"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-distillation-teacher-student",
+      "category": "ai",
+      "kind": "concept",
+      "subcategory": "Cách AI hoạt động",
+      "title": "Chưng cất tri thức: cách một AI khổng lồ dạy lại cho một AI nhỏ chạy được trên điện thoại",
+      "hook": "Bạn hỏi thầy giáo một bài trắc nghiệm. Một thầy chỉ nói \"đáp án là B\". Một thầy khác nói \"B gần chắc chắn đúng, C cũng hơi giống, còn A và D thì không liên quan\". Bạn sẽ học được nhiều hơn từ thầy thứ hai. Các kỹ sư AI dùng đúng trực giác này để thu nhỏ những mô hình nặng hàng trăm gigabyte.",
+      "body": [
+        "**Chưng cất tri thức** (knowledge distillation) là cách huấn luyện một mô hình nhỏ, gọi là học trò, bắt chước một mô hình lớn, gọi là thầy. Thay vì chỉ học đáp án đúng, học trò học cả cách thầy phân bổ xác suất cho mọi đáp án, gọi là **nhãn mềm** (soft targets). Những xác suất nhỏ ấy chứa thông tin quý: thầy thấy chữ số 2 trông hơi giống số 3, chẳng hạn. Nhờ vậy học trò học nhanh hơn và cần ít dữ liệu hơn so với học từ đầu.",
+        "Ý tưởng được Geoffrey Hinton, Oriol Vinyals và Jeff Dean ở Google trình bày năm 2015. Trong một thí nghiệm, mô hình chỉ được học 3% dữ liệu nhưng dùng nhãn mềm đạt độ chính xác 57%, so với 44,5% khi chỉ dùng nhãn đúng sai. Năm 2019, nhóm Hugging Face tạo ra DistilBERT: nhỏ hơn 40%, nhanh hơn 60% so với mô hình gốc BERT, mà vẫn giữ khoảng 97% khả năng hiểu ngôn ngữ trên bộ đánh giá GLUE.",
+        "Kỹ thuật này giải thích vì sao bạn thấy ngày càng nhiều mô hình \"mini\", \"flash\" hay \"nano\" rẻ và nhanh. Nhưng nó có giới hạn. Học trò hiếm khi giỏi hơn thầy, và phần bị mất thường nằm ở những câu hỏi hiếm gặp, nơi mô hình nhỏ dễ sai một cách tự tin. Ngoài ra, chưng cất từ mô hình của người khác còn là vùng xám pháp lý, vì điều khoản sử dụng của nhiều nhà cung cấp AI hạn chế việc dùng đầu ra để huấn luyện mô hình cạnh tranh."
+      ],
+      "example": {
+        "title": "Chọn bản \"mini\" hay bản đầy đủ khi dùng AI",
+        "text": "Bạn cần AI phân loại 2.000 email khách hàng thành khen, chê, hỏi giá. Việc này đơn giản và lặp lại, nên bản mô hình nhỏ đã chưng cất thường làm đủ tốt với chi phí chỉ bằng một phần nhỏ (ước tính, tùy nhà cung cấp). Nhưng nếu bạn cần soạn hợp đồng hay phân tích một ca khó, hãy dùng bản lớn: đó là đúng loại câu hỏi hiếm mà học trò dễ hụt hơi."
+      },
+      "takeaway": "Mô hình nhỏ là bản tóm tắt của mô hình lớn. Việc quen thì giao bản tóm tắt, việc lạ thì hỏi thẳng ông thầy.",
+      "link": "Nén một thứ cồng kềnh thành bản gọn nhẹ mà vẫn dùng được: thương nhân Tứ Xuyên ở bài số 4 đã làm điều này với tiền sắt từ một nghìn năm trước.",
+      "sources": [
+        {
+          "name": "Hinton, Vinyals & Dean (2015) — Distilling the Knowledge in a Neural Network (arXiv)",
+          "url": "https://arxiv.org/abs/1503.02531"
+        },
+        {
+          "name": "Sanh và cộng sự (2019) — DistilBERT, a distilled version of BERT (arXiv)",
+          "url": "https://arxiv.org/abs/1910.01108"
+        },
+        {
+          "name": "Google Research — Distilling the Knowledge in a Neural Network",
+          "url": "https://research.google/pubs/distilling-the-knowledge-in-a-neural-network/"
+        }
+      ]
+    }
+  ]
+}
