@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-02",
+      "number": 23,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "ford-five-dollar-day-efficiency-wage",
+          "title": "Năm 1914, Henry Ford tăng gấp đôi lương công nhân, và lợi nhuận cũng tăng gấp đôi",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "hawthorne-effect-observation-critique",
+          "title": "Hiệu ứng Hawthorne: bạn làm tốt hơn khi bị nhìn, hay đó là một huyền thoại?",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "giffen-goods-income-effect-rice",
+          "title": "Hàng Giffen: khi gạo rẻ đi, người nghèo lại mua ít gạo hơn",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "ai-ask-clarifying-questions-first",
+          "title": "Cách khiến AI hỏi lại bạn trước khi làm, thay vì đoán bừa",
+          "category": "ai",
+          "kind": "tip"
+        },
+        {
+          "id": "first-night-effect-hemisphere-vigilance",
+          "title": "Tại sao đêm đầu ngủ ở khách sạn bạn hay trằn trọc, dù giường êm hơn ở nhà?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "number": 22,
       "readMinutes": 7,

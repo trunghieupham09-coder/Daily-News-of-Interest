@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-02",
+  "number": 23,
+  "intro": "Chào buổi sáng thứ Tư. Hôm nay là năm câu chuyện về những lúc con người làm ngược với điều ta đoán: ông chủ tự nguyện trả lương gấp đôi, công nhân làm khác đi chỉ vì có người nhìn, người nghèo mua ít gạo hơn khi gạo rẻ đi, và nửa bộ não bạn thức canh khi ngủ ở chỗ lạ. Thêm một mẹo để AI thôi đoán bừa ý bạn.",
+  "topics": [
+    {
+      "id": "ford-five-dollar-day-efficiency-wage",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Lịch sử kinh tế",
+      "title": "Năm 1914, Henry Ford tăng gấp đôi lương công nhân, và lợi nhuận cũng tăng gấp đôi",
+      "hook": "Thử tưởng tượng giám đốc công ty bạn đột nhiên tuyên bố: từ tháng sau, lương cơ bản của mọi người nhân đôi. Bạn sẽ nghĩ ông ấy hoặc rất tốt bụng, hoặc sắp phá sản. Ngày 5/1/1914, Henry Ford làm đúng như vậy. Ông không phá sản, và các nhà kinh tế vẫn còn mổ xẻ quyết định đó tới tận hôm nay.",
+      "body": [
+        "Bối cảnh: dây chuyền lắp ráp của Ford rất năng suất nhưng công việc lặp lại, mệt mỏi. Công nhân bỏ việc liên tục. Năm 1913, Ford tuyển hơn 50.000 người chỉ để giữ một lực lượng lao động trung bình khoảng 13.600 người, tức **tỷ lệ nghỉ việc** (labor turnover) khoảng 370%. Mỗi người mới phải được tuyển và đào tạo lại, dây chuyền thì chỉ chạy nhanh bằng khâu chậm nhất. Ford quyết định nâng mức thu nhập từ khoảng 2,3 đô lên 5 đô mỗi ngày.",
+        "Kinh tế học gọi ý tưởng này là **lương hiệu quả** (efficiency wage): trả cao hơn mặt bằng thị trường để công nhân quý chỗ làm, bớt bỏ việc, bớt lơ là, và để thu hút người giỏi hơn. Năm 1987, hai nhà kinh tế Daniel Raff và Lawrence Summers phân tích dữ liệu của chính Ford và kết luận trường hợp này khớp với lý thuyết: năng suất và lợi nhuận tăng đáng kể sau khi áp dụng mức 5 đô. Theo NPR, lợi nhuận của Ford tăng gấp đôi trong chưa đầy hai năm.",
+        "Nhưng câu chuyện không đẹp hoàn toàn. Bảo tàng The Henry Ford lưu ý 5 đô không hẳn là tăng lương mà phần lớn là chia lợi nhuận có điều kiện: muốn nhận đủ, công nhân phải đáp ứng tiêu chuẩn của công ty, kể cả về lối sống ở nhà, do một bộ phận riêng đi kiểm tra. Một số nhà sử học kinh tế cũng phản biện rằng giảm nghỉ việc chưa chắc là động cơ chính. Và Ford khi đó có biên lợi nhuận cực lớn; một quán ăn biên mỏng không thể sao chép y nguyên."
+      ],
+      "example": {
+        "title": "Quán cà phê giữ nhân viên pha chế",
+        "text": "Một quán cà phê trả nhân viên pha chế 25.000 đồng/giờ, mỗi tháng mất 2 người và tốn khoảng 1 tuần đào tạo cho mỗi người mới, đồ uống bị pha hỏng trong thời gian đó (số liệu ước tính). Nếu tăng lên 30.000 đồng/giờ mà giữ được người, chủ quán có thể tiết kiệm cả chi phí đào tạo lẫn khách bỏ đi vì ly cà phê dở. Phép tính phải làm là so tiền lương tăng thêm với chi phí của mỗi lần thay người."
+      },
+      "takeaway": "Lương không chỉ là chi phí mà còn là công cụ giữ người. Trước khi chê một công ty trả cao là phung phí, hãy hỏi họ đã tiết kiệm được bao nhiêu lần tuyển lại.",
+      "link": "Cùng thời kỳ đó, một nhà máy khác ở Chicago lại phát hiện năng suất thay đổi vì một lý do kỳ lạ hơn tiền: có người đang quan sát. Bài số 2 kể chuyện đó.",
+      "sources": [
+        {
+          "name": "Raff & Summers (1987) — Did Henry Ford Pay Efficiency Wages?, NBER Working Paper 2101",
+          "url": "https://www.nber.org/papers/w2101"
+        },
+        {
+          "name": "The Henry Ford — Ford's Five-Dollar Day",
+          "url": "https://www.thehenryford.org/explore/blog/fords-five-dollar-day/"
+        },
+        {
+          "name": "NPR — The Middle Class Took Off 100 Years Ago... Thanks To Henry Ford?",
+          "url": "https://www.npr.org/2014/01/27/267145552/the-middle-class-took-off-100-years-ago-thanks-to-henry-ford"
+        }
+      ]
+    },
+    {
+      "id": "hawthorne-effect-observation-critique",
+      "category": "psych",
+      "kind": "theory",
+      "subcategory": "Tâm lý xã hội",
+      "title": "Hiệu ứng Hawthorne: bạn làm tốt hơn khi bị nhìn, hay đó là một huyền thoại?",
+      "hook": "Tuần sếp ngồi cùng phòng, cả nhóm bỗng đi làm đúng giờ, ít lướt điện thoại hẳn. Tuần sếp đi công tác, mọi thứ trở lại như cũ. Có một cái tên rất nổi tiếng cho chuyện này, gắn với một nhà máy thiết bị điện thoại ở ngoại ô Chicago gần trăm năm trước. Điều thú vị là chính câu chuyện gốc lại có vấn đề.",
+      "body": [
+        "**Hiệu ứng Hawthorne** (Hawthorne effect) là giả thuyết rằng con người thay đổi hành vi khi biết mình đang bị quan sát hoặc đang tham gia một nghiên cứu. Cơ chế được đề xuất khá dễ hiểu: khi có người chú ý, bạn muốn trông tốt hơn trong mắt họ, nên cố gắng hơn, cẩn thận hơn. Hệ quả là trong nhiều thí nghiệm, nhóm được theo dõi tiến bộ không phải vì biện pháp được thử, mà vì được theo dõi.",
+        "Cái tên đến từ nhà máy Hawthorne của hãng Western Electric. Từ năm 1924, các nhà nghiên cứu thử thay đổi độ sáng đèn để xem năng suất có đổi không. Câu chuyện trong sách giáo khoa kể rằng tăng đèn thì năng suất tăng, giảm đèn năng suất cũng tăng, cả ở nhóm đối chứng. Kết luận rút ra: thứ làm công nhân hăng hái là sự chú ý, không phải ánh sáng. Thuật ngữ này được đặt ra vào những năm 1950, khá lâu sau thí nghiệm.",
+        "Năm 2009, Steven Levitt và John List tìm lại dữ liệu gốc của các thí nghiệm ánh sáng, vốn bị coi là đã thất lạc, và phân tích thống kê lần đầu tiên. Họ thấy các mẫu hình nổi tiếng kia không khớp với dữ liệu; nhiều thay đổi năng suất trùng với nhịp các ngày trong tuần hơn là với ánh đèn. Họ chỉ tìm thấy dấu hiệu yếu của hiệu ứng. Một tổng quan hệ thống năm 2014 của McCambridge và cộng sự trên 19 nghiên cứu cũng kết luận: có bằng chứng về tác động của việc bị nghiên cứu, nhưng điều kiện và độ lớn của nó gần như chưa xác định được."
+      ],
+      "example": {
+        "title": "Camera trong cửa hàng và báo cáo cuối tuần",
+        "text": "Một chuỗi cửa hàng tiện lợi lắp camera và thấy tuần đầu nhân viên dọn kệ chăm hơn. Đừng vội kết luận camera tăng năng suất lâu dài. Có thể đó là phản ứng nhất thời với điều mới, cũng có thể tuần đó trùng đợt khuyến mãi. Cách kiểm tra đơn giản: so sánh với một cửa hàng chưa lắp camera trong cùng thời gian, và theo dõi thêm vài tuần xem mức tăng có còn không."
+      },
+      "takeaway": "Khi thấy kết quả đẹp ngay sau một thay đổi, hãy hỏi: nó tốt lên vì thay đổi, hay vì mọi người biết mình đang được để ý? Và đôi khi, vì hôm đó là thứ Hai.",
+      "link": "Bị quan sát không chỉ đổi cách bạn làm việc mà còn đổi cả cách bạn ngủ: các phòng thí nghiệm giấc ngủ thường phải bỏ dữ liệu đêm đầu. Bài số 5 giải thích vì sao.",
+      "sources": [
+        {
+          "name": "Levitt & List — Was there Really a Hawthorne Effect at the Hawthorne Plant?, NBER Working Paper 15016",
+          "url": "https://www.nber.org/papers/w15016"
+        },
+        {
+          "name": "Harvard Business School Baker Library — The Hawthorne Studies: Illumination studies",
+          "url": "https://www.library.hbs.edu/hc/hawthorne/03.html"
+        },
+        {
+          "name": "McCambridge, Witton & Elbourne (2014) — Systematic review of the Hawthorne effect, Journal of Clinical Epidemiology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24275499/"
+        }
+      ]
+    },
+    {
+      "id": "giffen-goods-income-effect-rice",
+      "category": "econ",
+      "kind": "concept",
+      "subcategory": "Kinh tế vi mô & định giá",
+      "title": "Hàng Giffen: khi gạo rẻ đi, người nghèo lại mua ít gạo hơn",
+      "hook": "Luật cầu bạn học ở lớp 10 rất đơn giản: giá giảm thì người ta mua nhiều hơn. Rau rẻ thì mua thêm, thịt giảm giá thì làm thêm món. Nhưng năm 2006, các nhà kinh tế phát cho những hộ nghèo ở Hồ Nam, Trung Quốc phiếu giảm giá gạo, và họ lại mua ít gạo đi. Không ai nhầm phiếu cả.",
+      "body": [
+        "**Hàng Giffen** (Giffen good) là loại hàng mà khi giá giảm, người ta mua ít đi, và khi giá tăng, người ta mua nhiều hơn. Muốn hiểu, hãy tách tác động của giá thành hai phần. Phần thứ nhất là **hiệu ứng thay thế**: hàng rẻ đi thì hấp dẫn hơn so với hàng khác. Phần thứ hai là **hiệu ứng thu nhập**: hàng bạn tiêu nhiều mà rẻ đi thì bạn giàu lên một chút. Với một gia đình rất nghèo, gạo chiếm phần lớn ngân sách; gạo rẻ đi thì tiền thừa ra đủ để đổi bớt gạo lấy thức ăn ngon hơn, nên tổng lượng gạo lại giảm.",
+        "Ý tưởng này được gắn với nhà thống kê Robert Giffen thế kỷ 19, nhưng suốt hơn trăm năm chủ yếu là ví dụ trên giấy. Năm 2008, Robert Jensen và Nolan Miller công bố trên American Economic Review một thí nghiệm thực địa: các hộ nghèo được chọn ngẫu nhiên nhận phiếu giảm giá lương thực chính trong 5 tháng. Ở Hồ Nam, họ tìm thấy bằng chứng mạnh về hành vi Giffen với gạo; ở Cam Túc, với bột mì, bằng chứng yếu hơn. Khi thôi trợ giá, hành vi đảo lại.",
+        "Điều kiện để hiện tượng này xảy ra rất hẹp. Người mua phải đủ nghèo để gạo chiếm phần lớn chi tiêu, nhưng không nghèo tới mức đói, vì người thực sự đói sẽ dùng tiền thừa mua thêm gạo. Vì vậy với đa số người đọc, luật cầu vẫn đúng. Bài học chính sách thì đáng lưu ý: trợ giá lương thực có thể không làm người nghèo ăn đủ chất hơn như mong đợi."
+      ],
+      "example": {
+        "title": "Bữa cơm của một gia đình thu nhập thấp",
+        "text": "Giả sử một gia đình có 1,5 triệu đồng mỗi tháng cho ăn uống, trong đó 1 triệu cho gạo, phần còn lại cho chút rau và cá (số liệu ước tính). Nếu gạo giảm giá 20%, họ dư 200.000 đồng. Thay vì mua thêm gạo, họ có thể mua thêm cá, thịt và vì no hơn nhờ món ăn kèm, lượng gạo nấu mỗi bữa giảm đi. Gạo rẻ đi, nhưng bao gạo trong nhà lại vơi chậm hơn."
+      },
+      "takeaway": "Giá giảm không phải lúc nào cũng làm người ta mua nhiều hơn. Khi thấy một trợ cấp không có tác dụng như dự kiến, hãy hỏi người nhận đang dùng phần tiền thừa ra vào việc gì.",
+      "link": "Thu nhập thay đổi thì giỏ hàng thay đổi: đó cũng là một cách giải thích hay được nhắc trong chuyện Henry Ford, khi công nhân lương cao mua nổi chính chiếc xe họ lắp ráp. Xem bài số 1.",
+      "sources": [
+        {
+          "name": "Jensen & Miller — Giffen Behavior and Subsistence Consumption, NBER Working Paper 13243 (PDF)",
+          "url": "https://www.nber.org/system/files/working_papers/w13243/w13243.pdf"
+        },
+        {
+          "name": "IDEAS/RePEc — Giffen Behavior and Subsistence Consumption, American Economic Review 98(4), 2008",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v98y2008i4p1553-77.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-ask-clarifying-questions-first",
+      "category": "ai",
+      "kind": "tip",
+      "subcategory": "Mẹo dùng AI",
+      "title": "Cách khiến AI hỏi lại bạn trước khi làm, thay vì đoán bừa",
+      "hook": "Bạn nhờ AI viết bài đăng tuyển nhân viên. Mười giây sau, nó trả về một bài hoàn chỉnh cho vị trí, mức lương và giọng văn mà bạn chưa hề nói. Bạn sửa, nó viết lại, bạn sửa tiếp. Sau năm lượt, bạn nhận ra nếu ngay từ đầu nó hỏi bạn ba câu thì đã xong từ lâu.",
+      "body": [
+        "Mô hình ngôn ngữ được huấn luyện để trả lời, nên khi yêu cầu mơ hồ, nó thường tự chọn một cách hiểu rồi làm luôn. Nhóm Kuhn, Gal và Farquhar ở Đại học Oxford, trong nghiên cứu **CLAM**, ghi nhận các mô hình hiếm khi hỏi lại người dùng với câu hỏi mơ hồ mà thường đưa ra câu trả lời sai. Họ cũng cho thấy khi mô hình được hướng dẫn nhận diện chỗ mơ hồ rồi hỏi lại, độ chính xác cải thiện. Hướng dẫn viết prompt của Anthropic cũng gợi ý: hãy coi AI như một đồng nghiệp giỏi nhưng chưa biết gì về bối cảnh của bạn.",
+        "Các bước: một, nêu mục tiêu ngắn gọn. Hai, thêm câu: \"Trước khi làm, hãy hỏi tôi tối đa 5 câu để làm rõ những gì bạn cần biết. Đừng viết gì cho tới khi tôi trả lời.\" Ba, trả lời từng câu hỏi, có thể ngắn. Bốn, yêu cầu nó tóm tắt lại những gì đã hiểu trước khi bắt đầu. Bước tóm tắt giúp bạn bắt lỗi hiểu nhầm khi sửa còn rẻ.",
+        "Lỗi thường gặp thứ nhất là để AI hỏi quá nhiều; giới hạn số câu hỏi để nó buộc phải ưu tiên điều quan trọng. Lỗi thứ hai là dùng mẹo này cho việc đơn giản như dịch một câu hay đổi định dạng; khi đó hỏi lại chỉ tốn thời gian. Lỗi thứ ba là trả lời hời hợt: câu hỏi tốt mà câu trả lời \"tùy bạn\" thì AI vẫn phải đoán. Mẹo này đáng giá nhất với việc có nhiều lựa chọn ngầm như viết, lập kế hoạch hay phân tích."
+      ],
+      "example": {
+        "title": "Lên kế hoạch du lịch Đà Lạt",
+        "text": "Thay vì gõ \"lập lịch trình Đà Lạt 3 ngày\", bạn thêm câu \"hãy hỏi tôi 5 câu trước\". AI có thể hỏi: đi mấy người, ngân sách khoảng bao nhiêu, thích săn mây hay cà phê, có trẻ nhỏ không, đi xe máy hay ô tô. Bạn trả lời trong một phút, và lịch trình nhận được khớp với gia đình bạn thay vì với một du khách trung bình tưởng tượng."
+      },
+      "takeaway": "Muốn AI làm đúng ý, hãy cho nó quyền hỏi trước. Một phút trả lời câu hỏi rẻ hơn nhiều so với năm lượt sửa một bản nháp sai hướng.",
+      "link": "Đoán sai ý người khác không chỉ là lỗi của máy: các nhà kinh tế cũng từng tin chắc gạo rẻ thì người nghèo mua nhiều hơn. Xem bài số 3.",
+      "sources": [
+        {
+          "name": "Kuhn, Gal & Farquhar — CLAM: Selective Clarification for Ambiguous Questions with Generative Language Models (arXiv)",
+          "url": "https://arxiv.org/abs/2212.07769v2"
+        },
+        {
+          "name": "Clarify When Necessary: Resolving Ambiguity Through Interaction with LMs (arXiv 2311.09469)",
+          "url": "https://ar5iv.labs.arxiv.org/html/2311.09469"
+        },
+        {
+          "name": "Anthropic — Prompting best practices: Be clear and direct",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct"
+        }
+      ]
+    },
+    {
+      "id": "first-night-effect-hemisphere-vigilance",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Khoa học & sức khỏe",
+      "title": "Tại sao đêm đầu ngủ ở khách sạn bạn hay trằn trọc, dù giường êm hơn ở nhà?",
+      "hook": "Phòng khách sạn có nệm dày, chăn trắng, điều hòa êm ru. Vậy mà 2 giờ sáng bạn vẫn mở mắt nhìn trần nhà, nghe rõ tiếng thang máy cuối hành lang. Đêm thứ hai thì ngủ say như chết. Hóa ra không phải do giường, mà do một phần não bạn đang làm ca trực đêm.",
+      "body": [
+        "Hiện tượng ngủ kém trong đêm đầu ở chỗ lạ được giới nghiên cứu giấc ngủ gọi là **hiệu ứng đêm đầu** (first-night effect). Nó quen thuộc tới mức nhiều phòng thí nghiệm giấc ngủ bỏ dữ liệu đêm đầu tiên của người tham gia. Câu hỏi là vì sao. Năm 2016, nhóm của Masako Tamaki và Yuka Sasaki ở Đại học Brown công bố trên tạp chí Current Biology một lời giải thích: trong đêm đầu, hai bán cầu não không ngủ sâu như nhau.",
+        "Họ đo sóng não của các sinh viên tình nguyện trong hai đêm. Ở đêm đầu, trong giai đoạn ngủ sóng chậm, một mạng lưới ở bán cầu não trái hoạt động mạnh hơn bên phải, tức là ngủ nông hơn. Khi phát những âm thanh bất thường, bán cầu trái phản ứng mạnh hơn và người ngủ thức dậy nhanh hơn. Sang đêm thứ hai, sự chênh lệch này biến mất. Nhóm tác giả gọi đây là cơ chế **canh đêm** (night watch), giống cách cá heo và một số loài chim ngủ bằng một nửa bộ não để cảnh giác với nguy hiểm.",
+        "Cần lưu ý giới hạn. Nhóm chỉ đo chu kỳ ngủ sóng chậm đầu tiên, nên chưa rõ bán cầu trái có canh suốt đêm hay hai bên thay phiên. Mẫu là sinh viên trẻ ngủ trong phòng thí nghiệm, một môi trường lạ hơn khách sạn. Các nhà nghiên cứu cũng chưa biết vì sao lại là bên trái. Dù vậy, lời giải thích hợp lý về mặt tiến hóa: ở chỗ lạ, tỉnh dậy nhanh khi có tiếng động từng là lợi thế sống còn."
+      ],
+      "example": {
+        "title": "Chuyến công tác hai ngày",
+        "text": "Bạn bay ra Hà Nội họp lúc 8 giờ sáng ngày đầu tiên. Nếu có thể, hãy đến từ tối hôm trước để đêm đầu khó ngủ không rơi đúng vào đêm trước buổi họp quan trọng. Nếu hay đi công tác một tuyến, ở cùng một khách sạn có thể giúp não bớt coi đó là chỗ lạ. Mang theo vật quen như gối hay áo ngủ là cách nhiều người dùng, dù chưa có nghiên cứu khẳng định chắc chắn hiệu quả."
+      },
+      "takeaway": "Đêm đầu ở chỗ lạ ngủ kém không phải do bạn khó tính, mà do nửa bộ não đang trực gác. Đừng xếp việc quan trọng nhất vào sáng hôm sau đêm đó.",
+      "link": "Môi trường lạ và cảm giác bị theo dõi làm đổi hành vi, kể cả khi bạn không cố ý. Bài số 2 bàn về một phiên bản khác của chuyện này ở nơi làm việc.",
+      "sources": [
+        {
+          "name": "Tamaki, Bang, Watanabe & Sasaki (2016) — Night Watch in One Brain Hemisphere during Sleep Associated with the First-Night Effect in Humans, Current Biology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27112296/"
+        },
+        {
+          "name": "NPR — Half Your Brain Stands Guard When Sleeping In A New Place",
+          "url": "https://www.npr.org/sections/health-shots/2016/04/21/474691141/half-your-brain-stands-guard-when-sleeping-in-a-new-place"
+        },
+        {
+          "name": "Brown University — Study reveals why we sleep poorly in a new place",
+          "url": "https://www.brown.edu/news/2016-04-21/sleep"
+        }
+      ]
+    }
+  ]
+}
