@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-04",
+      "number": 24,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "self-tickle-sensory-attenuation-forward-model",
+          "title": "Tại sao bạn không thể tự cù lét chính mình, dù cố đến mấy?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "schelling-focal-point-tacit-coordination",
+          "title": "Điểm Schelling: cách hai người tìm thấy nhau mà không cần hẹn trước",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "ben-franklin-effect-favor-liking",
+          "title": "Tại sao nhờ ai đó giúp một việc nhỏ lại khiến họ quý bạn hơn?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "negative-interest-rates-ecb-2014-lower-bound",
+          "title": "Năm 2014, ngân hàng trung ương châu Âu bắt các ngân hàng trả tiền để được gửi tiền",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "ai-quiz-me-retrieval-practice",
+          "title": "Cách nhờ AI hỏi bài bạn, thay vì để nó tóm tắt hộ",
+          "category": "ai",
+          "kind": "tip"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "number": 23,
       "readMinutes": 8,
