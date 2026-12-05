@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-05",
+      "number": 25,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "baumol-cost-disease-service-prices",
+          "title": "Tại sao tiền cắt tóc cứ tăng dù cái kéo chẳng nhanh hơn?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "bystander-effect-diffusion-responsibility-cctv",
+          "title": "Hiệu ứng người ngoài cuộc: càng đông người chứng kiến càng ít ai giúp, hay ngược lại?",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "equity-home-bias-domestic-overweight",
+          "title": "Thiên lệch sân nhà: khi nhà đầu tư nước nào cũng thấy cổ phiếu nước mình an toàn nhất",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "honey-shelf-life-water-activity",
+          "title": "Mật ong trong lăng mộ Ai Cập cổ vẫn chưa hỏng sau hàng nghìn năm",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "prompt-injection-data-vs-instruction",
+          "title": "Tiêm lệnh (prompt injection): khi một dòng chữ ẩn ra lệnh cho trợ lý AI của bạn",
+          "category": "ai",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "number": 24,
       "readMinutes": 8,
