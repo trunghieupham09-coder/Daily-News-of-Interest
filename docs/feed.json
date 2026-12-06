@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-06",
+      "number": 26,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "fine-is-a-price-daycare-crowding-out",
+          "title": "Nhà trẻ ở Haifa phạt phụ huynh đón con muộn, và số người đến muộn tăng gần gấp đôi",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "overjustification-effect-rewards-intrinsic",
+          "title": "Hiệu ứng biện minh thừa: khi phần thưởng khiến bạn chán chính việc mình từng thích",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "piece-rate-pay-safelite-incentive-selection",
+          "title": "Tại sao trả lương theo sản phẩm giúp thợ lắp kính Safelite làm nhiều hơn 44%?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "finger-wrinkles-water-nerve-vasoconstriction",
+          "title": "Tại sao ngón tay nhăn nheo khi ngâm nước lâu?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "ai-prompt-context-new-employee-brief",
+          "title": "Cách giao việc cho AI như giao cho một nhân viên mới rất giỏi nhưng chưa biết gì về bạn",
+          "category": "ai",
+          "kind": "tip"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "number": 25,
       "readMinutes": 8,
