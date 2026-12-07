@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-07",
+      "number": 27,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "john-law-mississippi-bubble-paper-money",
+          "title": "Chữ \"triệu phú\" ra đời ở Paris năm 1719, nhờ một tay cờ bạc người Scotland và một công ty ở Mississippi",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "automation-bias-commission-omission-errors",
+          "title": "Thiên kiến tự động hóa: vì sao bạn rẽ theo GPS dù mắt thấy con đường đã hết",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "jevons-paradox-efficiency-rebound",
+          "title": "Nghịch lý Jevons: vì sao máy móc càng tiết kiệm, ta càng tiêu tốn nhiều hơn",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "alphago-improved-human-go-novelty",
+          "title": "Sau khi thua AlphaGo, kỳ thủ cờ vây chuyên nghiệp chơi hay hơn hẳn sau 66 năm giậm chân",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "onion-tears-lachrymatory-factor-synthase",
+          "title": "Tại sao thái hành lại làm bạn chảy nước mắt, còn tỏi thì không?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "number": 26,
       "readMinutes": 8,
