@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-08",
+      "number": 28,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "principal-agent-problem-realtor-own-home",
+          "title": "Vấn đề người đại diện: vì sao môi giới bán nhà mình chậm hơn bán nhà bạn",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "endowment-effect-wta-wtp-mugs",
+          "title": "Tại sao bạn đòi bán chiếc cốc với giá gấp đôi số tiền bạn chịu bỏ ra để mua nó?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "credit-card-minimum-payment-trap",
+          "title": "Cách thoát bẫy “thanh toán tối thiểu” của thẻ tín dụng trong ba bước",
+          "category": "econ",
+          "kind": "tip"
+        },
+        {
+          "id": "llm-quantization-4bit-qlora",
+          "title": "Nén mô hình AI còn một phần tư bộ nhớ, nó vẫn giữ gần như nguyên độ thông minh",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "contagious-yawning-social-bond-brain-cooling",
+          "title": "Tại sao bạn ngáp theo người khác, và dễ ngáp theo người thân hơn người lạ?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "number": 27,
       "readMinutes": 8,
