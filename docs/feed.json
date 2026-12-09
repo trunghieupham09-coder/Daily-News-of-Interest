@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-09",
+      "number": 29,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "rockets-and-feathers-asymmetric-price-pass-through",
+          "title": "Tại sao giá tăng thì nhanh như tên lửa, còn giảm thì chậm như lông vũ?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "hindsight-bias-creeping-determinism",
+          "title": "Thiên kiến nhìn lại: vì sao chuyện gì xảy ra rồi cũng thấy “biết ngay mà”",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "okuns-law-unemployment-output-gap",
+          "title": "Định luật Okun: vì sao mỗi điểm thất nghiệp lại “ăn” mất vài điểm tăng trưởng",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "benchmark-contamination-gsm1k-overfitting",
+          "title": "Có AI giỏi toán một phần vì đã thấy đề: đổi sang đề mới, điểm rơi tới 8%",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "perihelion-january-seasons-axial-tilt",
+          "title": "Trái Đất ở gần Mặt Trời nhất vào đầu tháng 1, đúng giữa mùa đông của bạn",
+          "category": "society",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "number": 28,
       "readMinutes": 8,
