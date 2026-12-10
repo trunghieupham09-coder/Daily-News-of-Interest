@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-10",
+      "number": 30,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "kodak-digital-camera-innovators-dilemma",
+          "title": "Kodak phát minh ra máy ảnh số năm 1975, rồi phá sản vì chính nó",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "curse-of-knowledge-tappers-listeners",
+          "title": "Lời nguyền tri thức: vì sao người giỏi nhất lại hay giải thích khó hiểu nhất",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "disposition-effect-sell-winners-hold-losers",
+          "title": "Tại sao nhà đầu tư chốt lời quá sớm nhưng lại “gồng lỗ” quá lâu?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "emergent-abilities-mirage-metric-choice",
+          "title": "Giả thuyết “ảo ảnh đột sinh”: AI không bỗng dưng thông minh, thước đo mới đột ngột",
+          "category": "ai",
+          "kind": "theory"
+        },
+        {
+          "id": "antibiotics-common-cold-virus-resistance",
+          "title": "Tại sao kháng sinh không chữa được cảm lạnh, dù uống vào bạn vẫn thấy đỡ?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "number": 29,
       "readMinutes": 8,
