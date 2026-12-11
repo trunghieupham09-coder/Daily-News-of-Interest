@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-11",
+  "number": 31,
+  "intro": "Chào buổi sáng thứ Sáu. Hôm nay là ngày của những thứ nhỏ quyết định chuyện lớn: một ô tích sẵn, một tấm thẻ hội viên, một ô kính vỡ, và 250 trang văn bản đủ làm hỏng một AI. Riêng bài về thuế nhắc bạn rằng món quà nào cũng có người trả, kể cả ly cà phê sáng nay.",
+  "topics": [
+    {
+      "id": "default-effect-opt-out-organ-donation",
+      "category": "psych",
+      "kind": "why",
+      "subcategory": "Ra quyết định",
+      "title": "Tại sao gần như mọi người Áo đăng ký hiến tạng, còn ở Đức láng giềng chỉ khoảng 12%?",
+      "hook": "Lần gần nhất bạn mua vé máy bay online, có thể đã có một ô “mua bảo hiểm du lịch” được tích sẵn. Bạn bấm “Tiếp tục” mà không nhìn kỹ, và thế là thành người có bảo hiểm. Nghe như chuyện vặt. Nhưng cũng chính cơ chế đó quyết định ai được ghép tạng ở châu Âu.",
+      "body": [
+        "Lựa chọn **mặc định** (default) là điều xảy ra nếu bạn không làm gì. Nó mạnh vì ba lực đẩy cùng chiều. Thứ nhất, đổi lựa chọn tốn công: tìm mẫu đơn, điền, ký. Thứ hai, ta có **thiên lệch hiện trạng** (status quo bias), tức xu hướng chần chừ trước quyết định khó, nhất là quyết định gợi tới cái chết. Thứ ba, mặc định được đọc như một lời khuyên ngầm: nhà nước hay công ty đã chọn sẵn thế này, chắc là hợp lý. Ba lực đó khiến những người có quan điểm giống nhau lại để lại kết quả rất khác nhau, tùy ô nào được đánh dấu trước.",
+        "Năm 2003, Eric Johnson và Daniel Goldstein so sánh các nước châu Âu trên tạp chí Science. Ở Đức, nơi người dân phải chủ động đăng ký (opt-in), chỉ khoảng 12% làm việc đó. Ở Áo, nơi ai cũng được coi là người hiến trừ khi xin rút (opt-out), tỷ lệ là 99,98%. Hai nước gần gũi về văn hóa, khác nhau chủ yếu ở ô mặc định. Hiệu ứng lặp lại ở chỗ khác: khi một công ty Mỹ chuyển sang tự động ghi danh nhân viên mới vào quỹ hưu trí 401(k), tỷ lệ tham gia tăng vọt, theo nghiên cứu của Brigitte Madrian và Dennis Shea năm 2001.",
+        "Nhưng đăng ký không bằng hiến thật. Ở nhiều nước opt-out, bác sĩ vẫn hỏi ý gia đình, và người thân có thể từ chối. Khi xứ Wales chuyển sang opt-out năm 2015, một nghiên cứu trước và sau của Đại học Bangor thấy số người hiến sau khi mất gần như đi ngang trong giai đoạn đầu, quanh mức 100 người mỗi giai đoạn so sánh. Một số nghiên cứu khác lại thấy tỷ lệ đồng ý tăng dần theo thời gian. Bài học: mặc định đẩy rất mạnh ở bước ghi danh, còn kết quả cuối cùng phụ thuộc cả hạ tầng y tế lẫn cuộc trò chuyện với gia đình."
+      ],
+      "example": {
+        "title": "Những khoản tự gia hạn trên điện thoại của bạn",
+        "text": "Nhiều gói data và ứng dụng nghe nhạc, xem phim mặc định tự gia hạn mỗi tháng. Giả sử một gói 70 nghìn đồng/tháng mà bạn chỉ thật sự dùng 4 tháng trong năm (số ước tính): quán tính khiến bạn trả 840 nghìn thay vì 280 nghìn. Mở phần cài đặt thanh toán, liệt kê mọi khoản tự gia hạn, tắt những gì bạn không dùng trong 30 ngày qua."
+      },
+      "takeaway": "Ai đặt ô mặc định là người đang quyết định thay bạn. Mỗi quý, dành 10 phút soát lại những lựa chọn bạn chưa từng thật sự chọn.",
+      "link": "Chính lực quán tính này giúp Costco ở bài số 2 giữ được hơn chín phần mười hội viên năm này qua năm khác.",
+      "sources": [
+        { "name": "Columbia Business School — Opt-out is best plan for donors (Johnson & Goldstein)", "url": "https://business.columbia.edu/press-release/cbs-press-releases/opt-out-best-plan-donors" },
+        { "name": "PubMed — Johnson & Goldstein (2004), Defaults and donation decisions, Transplantation", "url": "https://pubmed.ncbi.nlm.nih.gov/15614141/" },
+        { "name": "NBER — Madrian & Shea, The Power of Suggestion: Inertia in 401(k) Participation", "url": "https://www.nber.org/papers/w7682" },
+        { "name": "Bangor University — Short-term impact of introducing a soft opt-out organ donation system in Wales", "url": "https://research.bangor.ac.uk/en/publications/short-term-impact-of-introducing-a-soft-opt-out-organ-donation-sy/" }
+      ]
+    },
+    {
+      "id": "costco-membership-two-part-tariff",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Thị trường & doanh nghiệp",
+      "title": "Phí hội viên của Costco tương đương hơn nửa lợi nhuận hoạt động của cả tập đoàn",
+      "hook": "Bạn bước vào Costco, phải trình thẻ mới được vào, rồi thấy một can dầu ăn rẻ hơn hẳn siêu thị bên ngoài. Cảm giác như được ưu đãi. Thực ra bạn đã trả tiền cho cái rẻ ấy từ trước, lúc quẹt thẻ đóng 65 đô la phí năm.",
+      "body": [
+        "Costco dùng mô hình **giá hai phần** (two-part tariff): một khoản phí cố định để có quyền mua, cộng giá từng món hàng. Thay vì kiếm lời trên mỗi hộp sữa, họ kiếm trên tấm thẻ. Phí hội viên gần như là lãi và đến đều mỗi năm, còn giá hàng thấp giữ khách quay lại để tấm thẻ trở nên đáng tiền. Đó là một vòng lặp: giá thấp khiến khách gia hạn, tiền gia hạn cho phép giữ giá thấp. Theo nhiều bài phân tích kinh doanh, Costco tự đặt trần biên lãi khoảng 14% cho hàng hiệu và 15% cho nhãn riêng Kirkland, dù quy định này không có trong báo cáo công khai nào.",
+        "Báo cáo thường niên 10-K năm tài chính 2024 nộp cho Ủy ban Chứng khoán Mỹ ghi phí hội viên đạt 4,83 tỷ đô la, trong khi lợi nhuận hoạt động toàn công ty là 9,29 tỷ. Tức là phí thẻ tương đương khoảng 52% lợi nhuận hoạt động, trên doanh thu hơn 250 tỷ đô la. Tỷ lệ gia hạn ở Mỹ và Canada là 92,9%, toàn cầu 90,5%. Từ ngày 1/9/2024, thẻ cơ bản tăng từ 60 lên 65 đô la, thẻ Executive từ 120 lên 130 đô la.",
+        "Không nên hiểu là Costco bán lỗ: hàng hóa vẫn có lãi gộp, chỉ mỏng, và phải gánh lương, kho bãi, vận chuyển. So phí thẻ với lợi nhuận hoạt động chỉ là một cách nhìn, vì phí thẻ chưa trừ chi phí nào. Mô hình cũng có điều kiện. Nó cần khách mua nhiều và đều; người mua lặt vặt sẽ thấy 65 đô la không đáng, và Costco chấp nhận bỏ qua họ. Nó cũng cần quy mô cực lớn để ép giá nhà cung cấp, thứ một cửa hàng nhỏ không có."
+      ],
+      "example": {
+        "title": "Thẻ tháng ở tiệm giặt sấy",
+        "text": "Một tiệm giặt sấy bán thẻ tháng 200 nghìn đồng, giảm 30% mỗi lần giặt (số ước tính). Mỗi lần giặt 50 nghìn. Khách giặt 8 lần một tháng tiết kiệm 120 nghìn, chưa bù được phí. Phải giặt từ 14 lần trở lên mới có lời. Trước khi mua thẻ hội viên nào, lấy phí chia cho số lần bạn thật sự dùng tháng trước, không phải số lần bạn định dùng."
+      },
+      "takeaway": "Ở Costco, thứ được bán thật sự là tấm thẻ; hàng trong kho chỉ là lý do để bạn gia hạn. Mua thẻ hội viên nào cũng tính theo số lần đã dùng, đừng theo số lần định dùng.",
+      "link": "Tỷ lệ gia hạn trên 90% dựa một phần vào sức ì của lựa chọn mặc định ở bài số 1.",
+      "sources": [
+        { "name": "SEC — Costco Wholesale Form 10-K, năm tài chính 2024", "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm" },
+        { "name": "The Motley Fool — Costco sales topped $250 billion in fiscal 2024", "url": "https://www.fool.com/investing/2024/12/01/costco-sales-250-billion-fiscal-2024-member-fee" },
+        { "name": "Yahoo Finance — Why Costco refuses to raise prices even if no one will notice", "url": "https://finance.yahoo.com/markets/stocks/articles/business-equivalent-taking-heroin-why-120000693.html" }
+      ]
+    },
+    {
+      "id": "broken-windows-theory-disorder-policing",
+      "category": "society",
+      "kind": "theory",
+      "subcategory": "Đô thị",
+      "title": "Thuyết cửa sổ vỡ: một ô kính bể có kéo cả khu phố xuống cấp?",
+      "hook": "Một góc tường sạch sẽ, chẳng ai vứt rác. Rồi một hôm có túi rác ai đó bỏ lại, và chỉ vài ngày sau chỗ đó thành bãi rác tự phát, kèm tấm biển “Cấm đổ rác” mà không ai đọc. Không ai bàn với ai. Vậy điều gì khiến cả xóm cùng làm một việc?",
+      "body": [
+        "**Thuyết cửa sổ vỡ** (broken windows theory) nói rằng dấu hiệu mất trật tự nhỏ, như kính vỡ không ai sửa, hình vẽ bậy, rác tồn đọng, phát ra một thông điệp: ở đây không ai quan tâm, không ai trông chừng. Thông điệp ấy khiến người tử tế rút khỏi không gian chung, còn người có ý xấu thấy rủi ro bị bắt thấp hơn. Mất trật tự nhỏ vì thế mở đường cho vi phạm lớn hơn, và khu phố trượt vào vòng xoáy đi xuống.",
+        "James Q. Wilson và George Kelling đưa ra thuyết này trên tạp chí The Atlantic tháng 3/1982. Họ dựa vào thí nghiệm năm 1969 của nhà tâm lý học Philip Zimbardo: một chiếc xe bỏ không ở Bronx, New York bị phá chỉ sau khoảng 10 phút, còn chiếc ở Palo Alto, California nằm yên hơn một tuần. Rồi chính Zimbardo đập chiếc xe bằng búa tạ, và người qua đường nhanh chóng xúm vào phá tiếp. Thập niên 1990, cảnh sát New York dưới thời ủy viên William Bratton áp dụng mạnh tinh thần này, xử lý cả vi phạm nhỏ như trốn vé tàu điện.",
+        "Bằng chứng thực tế thì hỗn hợp. Tổng hợp 30 thử nghiệm của Anthony Braga và cộng sự năm 2015 thấy chính sách xử lý mất trật tự giúp giảm tội phạm ở mức khiêm tốn. Hiệu quả rõ khi cảnh sát cùng cộng đồng giải quyết vấn đề, sửa chữa môi trường; còn chiến lược bắt bớ dày đặc các vi phạm nhỏ thì không cho kết quả đáng kể. Thiết kế nghiên cứu càng chặt, hiệu ứng đo được càng nhỏ. Nhà luật học Bernard Harcourt chỉ ra bằng chứng gốc của thuyết có thể có lỗ hổng, và cách áp dụng cứng rắn làm xấu đi quan hệ giữa cảnh sát và người dân."
+      ],
+      "example": {
+        "title": "Góc rác đầu hẻm",
+        "text": "Một tổ dân phố có góc tường hay bị đổ rác. Treo biển phạt gần như vô ích, vì tấm biển không xóa được tín hiệu “chỗ này bị bỏ mặc”. Cách hiệu quả hơn là đổi chính tín hiệu đó: dọn sạch, đặt vài chậu cây, vẽ tranh tường, và có người trong xóm để mắt. Góc tường lúc ấy trông như đang có chủ, và người định vứt rác sẽ ngần ngừ."
+      },
+      "takeaway": "Muốn một chỗ được giữ gìn, hãy làm nó trông như đang có người quan tâm. Góc hẻm, bàn làm việc hay nhóm chat đều thế: sửa ô kính đầu tiên trước khi nó thành lời mời.",
+      "link": "Ô kính vỡ, cũng như ô tích sẵn ở bài số 1, là tín hiệu ngầm cho biết “ở đây người ta thường làm gì”.",
+      "sources": [
+        { "name": "The Atlantic — George L. Kelling & James Q. Wilson (1982), Broken Windows", "url": "https://www.theatlantic.com/magazine/archive/1982/03/broken-windows/304465/" },
+        { "name": "CrimeSolutions (U.S. National Institute of Justice) — Disorder Policing", "url": "https://crimesolutions.ojp.gov/ratedpractices/68" },
+        { "name": "NPR — How A Theory Of Crime And Policing Was Born, And Went Terribly Wrong", "url": "https://www.npr.org/2017/05/29/530192364/how-a-theory-of-crime-and-policing-was-born-and-went-terribly-wrong" }
+      ]
+    },
+    {
+      "id": "ricardian-equivalence-debt-financed-tax-cut",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Kinh tế vĩ mô & tiền tệ",
+      "title": "Cân bằng Ricardo: vì sao giảm thuế bằng tiền đi vay có thể chẳng khiến ai tiêu thêm",
+      "hook": "Chính phủ tuyên bố giảm thuế để người dân rộng tay chi tiêu, và bạn có thêm vài trăm nghìn mỗi tháng. Một người bạn học kinh tế cười: “Đừng vội mừng, khoản này rồi bạn cũng trả lại thôi.” Anh ấy nói có lý. Nhưng bạn có thật sự hành xử như anh ấy nghĩ?",
+      "body": [
+        "**Cân bằng Ricardo** (Ricardian equivalence) cho rằng khi nhà nước giảm thuế hôm nay mà không cắt chi tiêu, phần thiếu hụt phải bù bằng vay nợ. Nợ ấy sẽ được trả bằng thuế cao hơn trong tương lai. Một người tính toán xa sẽ hiểu điều đó và cất khoản tiền được giảm để chờ trả thuế sau, thay vì tiêu. Kết quả: tổng chi tiêu không đổi, gói kích thích không có tác dụng. Theo logic này, vay để giảm thuế hay thu thuế ngay chỉ khác thời điểm, không khác tổng gánh nặng.",
+        "Ý tưởng mang tên David Ricardo, nhà kinh tế thế kỷ 19, dù chính ông nghi ngờ người thật hành xử như vậy. Năm 1974, Robert Barro hồi sinh nó trong bài báo “Are Government Bonds Net Wealth?”, lập luận rằng cha mẹ thương con sẽ để lại thừa kế đủ cho con trả phần thuế tương lai. Thực tế phũ hơn. Khi Mỹ phát tiền hỗ trợ năm 2008, thời điểm nhận tiền được xếp theo hai số cuối mã an sinh xã hội, gần như ngẫu nhiên. Nhóm của Jonathan Parker tận dụng điều đó và thấy các hộ tiêu 12 đến 30% khoản tiền cho hàng tiêu dùng thường xuyên trong ba tháng, và 50 đến 90% nếu tính cả xe cộ.",
+        "Vậy thuyết sai? Không hẳn. Nó cần những giả định khắt khe: người dân nhìn xa, vay mượn dễ dàng, và quan tâm đến gánh thuế của thế hệ sau. Hộ thiếu tiền mặt không vay được nên tiêu ngay; nghiên cứu năm 2008 cũng thấy hộ thu nhập thấp và hộ lớn tuổi phản ứng mạnh hơn. Ngược lại, theo chính logic của thuyết, khi người dân tin chắc thuế sắp tăng, họ sẽ để dành nhiều hơn và hiệu quả kích thích yếu đi. Giá trị lớn nhất của cân bằng Ricardo là buộc mọi gói hỗ trợ trả lời câu hỏi: tiền này rồi ai trả?"
+      ],
+      "example": {
+        "title": "300 nghìn tiền thuế được giảm của bạn",
+        "text": "Giả sử một đợt giảm thuế giúp nhà bạn tiết kiệm 300 nghìn đồng mỗi tháng (số ước tính). Nếu bạn nghĩ “đằng nào cũng tăng lại” và gửi tiết kiệm, bạn đang hành xử đúng như Barro mô tả. Nếu cuối tháng nhà bạn hay hụt tiền và tiêu ngay, bạn giống đa số hộ trong nghiên cứu năm 2008. Cả hai đều hợp lý. Tỷ lệ giữa hai kiểu hộ ấy quyết định gói hỗ trợ có tác dụng tới đâu."
+      },
+      "takeaway": "Giảm thuế bằng tiền đi vay là khoản ứng trước, không phải quà tặng. Còn chính sách nào cũng chỉ hiệu quả khi tính đúng cách người thật tiêu tiền.",
+      "link": "Như ô mặc định ở bài số 1, cân bằng Ricardo nhắc rằng chính sách phải dựa trên con người thật, không phải con người hoàn hảo trong mô hình.",
+      "sources": [
+        { "name": "Harvard DASH — Robert J. Barro (1974), Are Government Bonds Net Wealth?", "url": "https://dash.harvard.edu/bitstream/1/3451399/4/Barro_AreGovernment.pdf" },
+        { "name": "NBER Digest — Consumer Spending and the Economic Stimulus Payments of 2008", "url": "https://www.nber.org/digest/jun11/consumer-spending-and-economic-stimulus-payments-2008" },
+        { "name": "Wikipedia — Ricardian equivalence (nguồn thứ hai)", "url": "https://en.wikipedia.org/wiki/Ricardian_equivalence" }
+      ]
+    },
+    {
+      "id": "llm-data-poisoning-constant-250-documents",
+      "category": "ai",
+      "kind": "fact",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Chỉ 250 tài liệu độc là đủ cài “cửa hậu” vào mô hình AI, dù mô hình to hay nhỏ",
+      "hook": "Bạn nghĩ muốn đầu độc một AI học từ hàng trăm tỷ chữ trên mạng thì phải đổ vào cả một biển rác. Một thí nghiệm năm 2025 cho thấy chỉ cần một xô. Và chiếc xô ấy không cần to thêm khi biển rộng ra.",
+      "body": [
+        "Mô hình ngôn ngữ học từ văn bản thu thập trên Internet, nơi ai cũng có thể đăng bài. **Đầu độc dữ liệu** (data poisoning) là cố ý cài vào đó những tài liệu dạy mô hình một hành vi ẩn. Dạng phổ biến là **cửa hậu** (backdoor): mô hình hành xử bình thường, nhưng khi gặp một cụm từ kích hoạt thì làm điều kẻ tấn công muốn. Trước đây, các nghiên cứu thường giả định kẻ tấn công phải kiểm soát một tỷ lệ phần trăm dữ liệu, nên mô hình càng lớn, dữ liệu càng nhiều thì càng khó đầu độc.",
+        "Tháng 10/2025, Anthropic cùng Viện An ninh AI của Anh và Viện Alan Turing công bố thí nghiệm lớn nhất về chủ đề này. Họ huấn luyện các mô hình từ 600 triệu đến 13 tỷ tham số, cài vào 100, 250 hoặc 500 tài liệu chứa cụm từ <SUDO> kèm chuỗi chữ vô nghĩa. 100 tài liệu chưa đủ, nhưng từ 250 trở lên, cửa hậu hoạt động ổn định ở mọi kích cỡ: gặp <SUDO> là mô hình tuôn ra chữ vô nghĩa. 250 tài liệu chỉ khoảng 420 nghìn token, tương đương 0,00016% dữ liệu huấn luyện. Điều quyết định là số lượng tuyệt đối, không phải tỷ lệ.",
+        "Chính các tác giả nêu giới hạn. Cửa hậu được thử chỉ khiến mô hình nói nhảm, một hành vi ít nguy hiểm; chưa rõ cách này có dùng được để vượt rào an toàn hay cài mã độc hay không, vì các nghiên cứu trước thấy những việc đó khó hơn. Mô hình lớn nhất được thử có 13 tỷ tham số, nhỏ hơn nhiều so với các mô hình hàng đầu. Kẻ tấn công cũng phải đưa được tài liệu vào bộ dữ liệu và sống sót qua các bước huấn luyện sau. Nhóm nghiên cứu công bố để bên phòng thủ chuẩn bị lọc dữ liệu tốt hơn."
+      ],
+      "example": {
+        "title": "Khi bạn hỏi AI về một chủ đề hiếm",
+        "text": "Bạn hỏi trợ lý AI về một loại thực phẩm chức năng ít người biết. Với chủ đề hiếm, trên mạng có thể chỉ vài chục trang nhắc tới nó, nên vài trang viết có chủ đích cũng chiếm phần lớn những gì mô hình từng đọc. Đây không phải kết quả trực tiếp của thí nghiệm trên mà là cùng một logic: chủ đề càng ngách, mỗi tài liệu càng nặng ký. Với câu hỏi hiếm mà quan trọng, hãy bảo AI dẫn nguồn và tự mở nguồn đó ra đọc."
+      },
+      "takeaway": "Mô hình to hơn không có nghĩa là miễn nhiễm: vài trăm trang độc vẫn có thể lọt vào. Với chủ đề hiếm, hãy tin AI như tin một người đọc nhiều nhưng chưa kiểm chứng.",
+      "link": "Giống thuyết cửa sổ vỡ ở bài số 3, vài tín hiệu xấu nhỏ lẻ có thể dạy cả một hệ thống rằng “ở đây làm thế là bình thường”.",
+      "sources": [
+        { "name": "Anthropic — A small number of samples can poison LLMs of any size", "url": "https://www.anthropic.com/research/small-samples-poison" },
+        { "name": "arXiv — Souly et al. (2025), Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples", "url": "https://arxiv.org/abs/2510.07192" },
+        { "name": "UK AI Security Institute — Poisoning attacks on LLMs require a near-constant number of poison samples", "url": "https://www.aisi.gov.uk/research/poisoning-attacks-on-llms-require-a-near-constant-number-of-poison-samples" }
+      ]
+    }
+  ]
+}

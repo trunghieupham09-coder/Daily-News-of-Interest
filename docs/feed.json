@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-11",
+      "number": 31,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "default-effect-opt-out-organ-donation",
+          "title": "Tại sao gần như mọi người Áo đăng ký hiến tạng, còn ở Đức láng giềng chỉ khoảng 12%?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "costco-membership-two-part-tariff",
+          "title": "Phí hội viên của Costco tương đương hơn nửa lợi nhuận hoạt động của cả tập đoàn",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "broken-windows-theory-disorder-policing",
+          "title": "Thuyết cửa sổ vỡ: một ô kính bể có kéo cả khu phố xuống cấp?",
+          "category": "society",
+          "kind": "theory"
+        },
+        {
+          "id": "ricardian-equivalence-debt-financed-tax-cut",
+          "title": "Cân bằng Ricardo: vì sao giảm thuế bằng tiền đi vay có thể chẳng khiến ai tiêu thêm",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "llm-data-poisoning-constant-250-documents",
+          "title": "Chỉ 250 tài liệu độc là đủ cài “cửa hậu” vào mô hình AI, dù mô hình to hay nhỏ",
+          "category": "ai",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "number": 30,
       "readMinutes": 8,
