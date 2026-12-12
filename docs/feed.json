@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-12",
+      "number": 32,
+      "readMinutes": 7,
+      "topics": [
+        {
+          "id": "volcker-shock-disinflation-credibility",
+          "title": "Năm 1980, Mỹ đẩy lãi suất lên gần 20% để giết lạm phát, và chấp nhận một cuộc suy thoái",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "ego-depletion-willpower-replication",
+          "title": "Thuyết cạn kiệt ý chí: ý chí là cơ bắp mỏi dần, hay chỉ là câu chuyện ta tự kể?",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "free-rider-problem-public-goods",
+          "title": "Vấn đề kẻ đi xe không trả tiền: vì sao quỹ lớp luôn thiếu dù ai cũng muốn đi dã ngoại",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "measles-herd-immunity-threshold-r0",
+          "title": "Tại sao bệnh sởi cần khoảng 95% dân số có miễn dịch mới chặn được, còn cúm thì không cần cao vậy?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "transformer-self-attention-mechanism",
+          "title": "Cơ chế attention: cách AI biết chữ “nó” trong câu của bạn đang chỉ ai",
+          "category": "ai",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "number": 31,
       "readMinutes": 8,
