@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-13",
+      "number": 33,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "plaza-accord-coordinated-dollar-devaluation",
+          "title": "Năm 1985, một cuộc họp ở khách sạn làm đô la mất gần nửa giá so với yên",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "barnum-forer-effect-personal-validation",
+          "title": "Tại sao một bản phân tích tính cách “chuẩn từng chữ” lại đúng với gần như mọi người?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "price-elasticity-of-demand-short-long-run",
+          "title": "Độ co giãn của cầu: vì sao xăng tăng giá mà bạn vẫn phải đổ đầy bình",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "diffusion-models-iterative-denoising",
+          "title": "Mô hình khuếch tán: AI vẽ tranh bằng cách xóa nhiễu từng chút một",
+          "category": "ai",
+          "kind": "concept"
+        },
+        {
+          "id": "tacoma-narrows-aeroelastic-flutter-not-resonance",
+          "title": "Tại sao cây cầu Tacoma sập trước một cơn gió chẳng mấy mạnh?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "number": 32,
       "readMinutes": 7,

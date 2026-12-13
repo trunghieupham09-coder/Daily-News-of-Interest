@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-13",
+  "number": 33,
+  "intro": "Chào buổi sáng Chủ nhật. Hôm nay là ngày của những thứ không phản ứng như ta đoán: đô la rơi mà thâm hụt vẫn tăng, xăng lên giá mà bình vẫn phải đổ đầy, cây cầu sập trước một cơn gió chẳng mấy mạnh. Xen giữa là một lá số tử vi đúng với cả lớp, và một AI vẽ tranh từ một màn hình nhiễu.",
+  "topics": [
+    {
+      "id": "plaza-accord-coordinated-dollar-devaluation",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Lịch sử kinh tế",
+      "title": "Năm 1985, một cuộc họp ở khách sạn làm đô la mất gần nửa giá so với yên",
+      "hook": "Thử tưởng tượng bộ trưởng tài chính năm nước lớn nhất thế giới hẹn nhau ở một khách sạn sang trọng tại New York, uống cà phê, rồi ra về với một thỏa thuận cố tình làm đồng tiền mạnh nhất thế giới yếu đi. Nghe như kịch bản phim, nhưng đó là ngày 22/9/1985. Điều bất ngờ hơn: kế hoạch thành công vượt mong đợi, còn vấn đề mà nó định chữa thì gần như không nhúc nhích.",
+      "body": [
+        "Bối cảnh: theo nhà kinh tế Jeffrey Frankel, trong năm năm trước 1985, đồng đô la tăng khoảng 44% so với các đồng tiền lớn khác, phần lớn vì lãi suất Mỹ rất cao sau đợt chống lạm phát của Volcker. Đô la đắt khiến hàng Mỹ khó bán ra nước ngoài, còn hàng Nhật, hàng Đức tràn vào Mỹ. Quốc hội Mỹ bắt đầu dọa dựng hàng rào thuế quan. Để tránh một cuộc chiến thương mại, nhóm G5 (Mỹ, Nhật, Tây Đức, Pháp, Anh) họp ở khách sạn Plaza và đồng ý **can thiệp phối hợp** (coordinated intervention): cùng bán đô la ra thị trường.",
+        "Theo C. Fred Bergsten ở Viện Peterson (PIIE), mục tiêu ngắn hạn là kéo đô la giảm 10 đến 12%, và mục tiêu này đạt đúng hạn với lượng can thiệp ít hơn cam kết. Lý do: khi năm ngân hàng trung ương cùng phát một tín hiệu, giới đầu cơ không muốn đặt cược ngược lại. Về sau, đô la mất khoảng 50% giá trị so với yên và mác Đức. Đến tháng 2/1987, nhóm nước lớn phải ký tiếp Hiệp định Louvre ở Paris để chặn đà rơi.",
+        "Nhưng thâm hụt thương mại của Mỹ vẫn tiếp tục xấu đi khoảng hai năm, một hiện tượng gọi là **đường cong J** (J-curve): giá hàng nhập khẩu tăng ngay, còn lượng hàng người Mỹ mua thì cần thời gian mới giảm. Thâm hụt với Châu Âu thu hẹp, với Nhật thì gần như không đổi. Ở Nhật, ngân hàng trung ương hạ lãi suất chiết khấu từ 5% xuống 2,5% vào đầu 1987 để đỡ cú sốc yên mạnh; nhiều người cho rằng chính tiền rẻ này thổi phồng bong bóng tài sản cuối thập niên 1980, dù một số nhà kinh tế phản bác rằng các lựa chọn chính sách trong nước mới là nguyên nhân chính."
+      ],
+      "example": {
+        "title": "Một chiếc xe Nhật đổi giá thế nào khi yên mạnh lên",
+        "text": "Giả sử một chiếc xe có giá vốn 2,4 triệu yên. Ở tỷ giá 240 yên đổi 1 đô la, nó tương đương 10.000 đô. Khi tỷ giá còn 150 yên, cùng chiếc xe đó thành 16.000 đô nếu hãng giữ nguyên giá yên (ước tính, chỉ là phép chia). Trên thực tế hãng có thể chịu bớt lãi để giữ khách, nên giá bán tại Mỹ tăng chậm hơn tỷ giá. Đó là lý do thay đổi tỷ giá thường ngấm vào giá hàng bạn mua từ từ, chứ không phải sau một đêm."
+      },
+      "takeaway": "Chỉnh tỷ giá giống vặn vòi nước nóng lạnh: vặn thì nhanh, nhưng nước đổi nhiệt chậm, và ai sốt ruột vặn thêm thì thường bị bỏng.",
+      "link": "Vì sao người Mỹ không mua ít hàng nhập ngay khi giá tăng? Bài số 3 giải thích bằng khái niệm độ co giãn của cầu.",
+      "sources": [
+        { "name": "Peterson Institute (PIIE) — C. Fred Bergsten, chương về Plaza Accord", "url": "https://www.piie.com/publications/chapters_preview/7113/14iie7113.pdf" },
+        { "name": "Jeffrey Frankel — The Plaza Accord, 30 Years Later (PIIE 2016)", "url": "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/frankel/files/plazaaccord-piie2016_0.pdf" },
+        { "name": "Brookings Papers 1987 — Krugman & Baldwin, The Persistence of the U.S. Trade Deficit", "url": "https://www.brookings.edu/wp-content/uploads/1987/01/1987a_bpea_krugman_baldwin_bosworth_hooper.pdf" },
+        { "name": "Wikipedia — Plaza Accord (nguồn thứ hai)", "url": "https://en.wikipedia.org/wiki/Plaza_Accord" }
+      ]
+    },
+    {
+      "id": "barnum-forer-effect-personal-validation",
+      "category": "psych",
+      "kind": "why",
+      "subcategory": "Thiên kiến nhận thức",
+      "title": "Tại sao một bản phân tích tính cách “chuẩn từng chữ” lại đúng với gần như mọi người?",
+      "hook": "“Bạn có nhiều tiềm năng chưa khai thác. Bên ngoài bạn tỏ ra tự tin, nhưng đôi khi bên trong lại hoài nghi chính mình.” Nếu bạn vừa gật gù, chúc mừng: bạn giống hệt một lớp sinh viên năm 1948. Họ cũng gật gù, rồi phát hiện cả lớp nhận cùng một tờ giấy, chép từ một cuốn sách tử vi bán ở sạp báo.",
+      "body": [
+        "Cơ chế nằm ở cách câu chữ được viết. Một câu kiểu Barnum thường có ba đặc điểm: mơ hồ, nói cả hai mặt (“đôi khi hướng ngoại, đôi khi dè dặt”), và hơi tâng bốc. Câu như vậy gần như không thể sai, vì nó mô tả điều đúng với đa số người. Phần việc còn lại do chính não bạn làm: khi đọc, bạn lục trí nhớ tìm ví dụ khớp với câu đó và bỏ qua ví dụ không khớp. Cảm giác “đúng quá” thực ra là cảm giác của chính ký ức bạn. Hiện tượng này gọi là **hiệu ứng Barnum** (Barnum effect), hay hiệu ứng Forer.",
+        "Năm 1948, nhà tâm lý học Bertram Forer phát cho sinh viên một “bản phân tích cá nhân” sau bài trắc nghiệm, nhờ họ chấm độ chính xác trên thang 0 đến 5. Điểm trung bình là 4,26, dù ai cũng nhận cùng một văn bản. Kết quả công bố năm 1949. Đến 1956, Paul Meehl đặt tên hiện tượng theo ông bầu gánh xiếc P. T. Barnum, người nổi tiếng với các màn có “chút gì đó cho mọi người”. Thí nghiệm được lặp lại nhiều lần, điểm vẫn quanh mức 4,2. Hiệu ứng mạnh hơn khi người đọc tin bản mô tả viết riêng cho mình và tin người viết là chuyên gia.",
+        "Giới hạn cần nói rõ: hiệu ứng Barnum không chứng minh mọi bài trắc nghiệm tính cách đều vô giá trị. Các thang đo được kiểm định, như mô hình Năm Yếu tố (Big Five), đưa ra nhận định cụ thể và có thể sai, ví dụ bạn hướng ngoại hơn 70% người cùng tuổi. Cái đáng ngờ là những bản mô tả mà nếu đảo ngược câu, bạn vẫn thấy đúng. Mức độ dễ tin cũng khác nhau giữa từng người, nên đây là xu hướng chung chứ không phải định luật."
+      ],
+      "example": {
+        "title": "Phép thử đảo câu cho trắc nghiệm trên mạng",
+        "text": "Lần tới một ứng dụng nói “bạn là người sống tình cảm nhưng biết giữ khoảng cách”, hãy viết câu ngược lại: “bạn là người lý trí nhưng đôi khi dễ mềm lòng”. Nếu bạn thấy cả hai đều đúng, bản mô tả chẳng cho bạn biết gì mới. Áp dụng được cả khi đọc bản nhận xét ứng viên, lời tư vấn đầu tư hay bói bài tarot dịp đầu năm."
+      },
+      "takeaway": "Một lời nhận xét càng khiến bạn thấy “đúng quá”, càng nên tự hỏi: nó có đúng với người ngồi cạnh không?",
+      "link": "Bài số 4 kể về một cỗ máy cũng biến thứ vô nghĩa thành thứ có vẻ ý nghĩa, nhưng làm điều đó một cách có chủ đích.",
+      "sources": [
+        { "name": "Forer (1949) — The fallacy of personal validation, Journal of Abnormal and Social Psychology", "url": "https://doi.org/10.1037/h0059240" },
+        { "name": "California State University, Fullerton — The Barnum Effect (demo lớp tâm lý học)", "url": "https://psych.fullerton.edu/mbirnbaum/psych101/barnum_demo.htm" },
+        { "name": "SAGE Encyclopedia of Social Psychology — Barnum Effect", "url": "https://sk.sagepub.com/ency/edvol/embed/socialpsychology/chpt/barnum-effect" },
+        { "name": "Wikipedia — Barnum effect (nguồn thứ hai)", "url": "https://en.wikipedia.org/wiki/Barnum_effect" }
+      ]
+    },
+    {
+      "id": "price-elasticity-of-demand-short-long-run",
+      "category": "econ",
+      "kind": "concept",
+      "subcategory": "Kinh tế vi mô & định giá",
+      "title": "Độ co giãn của cầu: vì sao xăng tăng giá mà bạn vẫn phải đổ đầy bình",
+      "hook": "Quán trà sữa đầu ngõ tăng giá 5.000 đồng, bạn lập tức chuyển sang quán bên kia đường. Cây xăng tăng giá 2.000 đồng một lít, bạn vẫn lặng lẽ đổ đầy bình, có lẩm bẩm vài câu. Cùng là tăng giá, nhưng một bên mất khách, bên kia gần như không. Sự khác biệt đó có tên, và nó quyết định cả việc nhà nước đánh thuế món gì.",
+      "body": [
+        "**Độ co giãn của cầu theo giá** (price elasticity of demand) đo xem lượng mua thay đổi bao nhiêu phần trăm khi giá thay đổi 1%. Nếu giá tăng 10% mà lượng mua giảm 20%, cầu co giãn mạnh; nếu chỉ giảm 2%, cầu kém co giãn. Bốn yếu tố làm cầu kém co giãn: món đó là nhu cầu thiết yếu, có ít hàng thay thế, chiếm phần nhỏ trong chi tiêu, và người mua có ít thời gian để thích nghi. Trà sữa có hàng chục quán thay thế, còn xăng cho chiếc xe máy sáng mai đi làm thì không.",
+        "Xăng là ví dụ kinh điển. Nghiên cứu của Hughes, Knittel và Sperling công bố qua NBER ước tính ở Mỹ giai đoạn 2001–2006, giá xăng tăng 10% chỉ làm lượng tiêu thụ ngắn hạn giảm khoảng 0,3 đến 0,8%; giai đoạn 1975–1980 con số là 2 đến 3%. Về dài hạn, cầu co giãn hơn vì người ta kịp đổi xe, chuyển nhà, đi xe buýt. Với thuốc lá, các tổng hợp dựa trên báo cáo của WHO cho thấy giá tăng 10% làm tiêu thụ giảm trung bình khoảng 4% ở nước thu nhập cao và 5% ở nước thu nhập thấp và trung bình; người trẻ và người nghèo nhạy với giá hơn.",
+        "Khái niệm này giải thích vì sao doanh nghiệp dám tăng giá món kém co giãn, và vì sao nhà nước thích đánh thuế xăng, rượu, thuốc lá: thuế thu được nhiều mà lượng mua giảm ít. Nhưng có hai giới hạn. Thứ nhất, độ co giãn không cố định: nó thay đổi theo thời gian, theo mức giá và theo nhóm người, nên các nghiên cứu cho ra con số khá khác nhau. Thứ hai, thuế đánh vào món thiết yếu kém co giãn thường đè nặng lên người thu nhập thấp, vì họ không có lựa chọn né tránh."
+      ],
+      "example": {
+        "title": "Bài toán của chủ quán trà sữa và chủ cây xăng",
+        "text": "Một quán trà sữa bán 300 ly mỗi ngày, giá 30.000 đồng. Tăng lên 35.000 đồng (khoảng 17%), nếu mất 25% khách thì doanh thu giảm từ 9 triệu xuống khoảng 7,9 triệu đồng (ước tính). Cây xăng tăng giá 8% mà lượng bán chỉ giảm 1% thì doanh thu vẫn tăng khoảng 7% (ước tính). Trước khi tăng giá bất cứ thứ gì, kể cả giá dịch vụ freelance của bạn, hãy hỏi: khách của mình có dễ đi chỗ khác không?"
+      },
+      "takeaway": "Giá có thể tăng tới đâu không phụ thuộc vào bạn muốn bao nhiêu, mà vào việc khách của bạn khó bỏ đi tới mức nào.",
+      "link": "Độ co giãn ngắn hạn thấp là lý do vì sao đô la rơi mạnh sau Hiệp định Plaza mà thâm hụt thương mại Mỹ vẫn tăng thêm hai năm, như bài số 1 kể.",
+      "sources": [
+        { "name": "NBER — Hughes, Knittel & Sperling, Evidence of a Shift in the Short-Run Price Elasticity of Gasoline Demand", "url": "https://www.nber.org/papers/w12530" },
+        { "name": "Federal Reserve Bank of Dallas — phân tích độ co giãn của cầu xăng", "url": "https://www.dallasfed.org/research/economics/2020/0616.aspx" },
+        { "name": "Campaign for Tobacco-Free Kids — Increase Price, Reduce Consumption (tổng hợp số liệu WHO)", "url": "https://tobaccofreekids.org/what-we-do/global/taxation-price" },
+        { "name": "WHO Regional Office for Africa — Tobacco prices and taxes", "url": "https://afro.who.int/sites/default/files/2017-09/Chapter%2028.%20Tobacco%20prices%20and%20taxes.pdf" }
+      ]
+    },
+    {
+      "id": "diffusion-models-iterative-denoising",
+      "category": "ai",
+      "kind": "concept",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Mô hình khuếch tán: AI vẽ tranh bằng cách xóa nhiễu từng chút một",
+      "hook": "Bạn gõ “một con mèo mặc áo dài đứng trước chợ Bến Thành”, và vài giây sau bức tranh hiện ra. Bạn hình dung AI cầm cọ vẽ từ phác thảo tới tô màu. Thực tế ngược hẳn: nó bắt đầu từ một khung hình toàn hạt lấm tấm như tivi mất sóng, rồi kiên nhẫn lau dần cho tới khi con mèo hiện ra.",
+      "body": [
+        "**Mô hình khuếch tán** (diffusion model) học theo hai chiều. Khi huấn luyện, người ta lấy ảnh thật rồi rắc thêm **nhiễu** (noise) ngẫu nhiên từng bước nhỏ, cho tới khi ảnh chỉ còn là hạt lấm tấm. Mạng nơ-ron được dạy làm việc ngược lại: nhìn một ảnh bị nhiễu và đoán phần nhiễu cần gỡ ra ở bước đó. Khi tạo ảnh mới, mô hình bắt đầu từ nhiễu thuần túy, lặp lại thao tác gỡ nhiễu nhiều lần; câu lệnh của bạn đóng vai la bàn, nghiêng mỗi bước về phía “mèo”, “áo dài”, “chợ”.",
+        "Ý tưởng xuất hiện năm 2015 trong bài báo của Jascha Sohl-Dickstein và cộng sự, lấy cảm hứng từ nhiệt động lực học: phá cấu trúc dữ liệu từ từ, rồi học cách dựng lại. Phải tới năm 2020, Jonathan Ho, Ajay Jain và Pieter Abbeel mới cho thấy cách này tạo ảnh chất lượng cao, với quá trình gồm 1.000 bước. Vì các bước phải chạy lần lượt, tạo ảnh rất chậm; cùng năm đó, phương pháp DDIM rút xuống còn khoảng 50 bước, đổi lại một chút chất lượng. Nhiều công cụ tạo ảnh phổ biến ngày nay xây trên nền tảng này.",
+        "Mô hình khuếch tán giỏi ở cái “trông giống”: ánh sáng, chất liệu, phong cách. Nó kém hơn ở những thứ cần quy tắc chính xác, như đếm đúng số ngón tay, viết đúng chữ trên biển hiệu hay giữ một nhân vật nhất quán qua nhiều ảnh, vì nó học thống kê hình ảnh chứ không học luật của thế giới. Ngoài ra, mỗi ảnh tốn nhiều lượt tính toán hơn một câu trả lời văn bản ngắn, và dữ liệu huấn luyện lấy từ ảnh của con người vẫn đang gây tranh cãi về bản quyền."
+      ],
+      "example": {
+        "title": "Vì sao cùng một câu lệnh lại ra hai bức tranh khác nhau",
+        "text": "Mỗi lần bạn bấm tạo ảnh, mô hình bốc một khung nhiễu ngẫu nhiên khác, giống như mỗi lần lau một tấm kính mờ có vết bẩn khác nhau. Mẹo dùng được ngay: nếu bố cục đã ổn mà chi tiết sai, hãy giữ nguyên “seed” (hạt giống ngẫu nhiên, nhiều công cụ cho chỉnh) và sửa câu lệnh; nếu bố cục sai từ đầu, đừng sửa chữ mãi, hãy bấm tạo lại vài lần để đổi khung nhiễu."
+      },
+      "takeaway": "AI vẽ tranh không phải họa sĩ cầm cọ, mà là người lau kính cực kỳ kiên nhẫn, biết chính xác bạn muốn thấy gì sau lớp bụi.",
+      "link": "Bài số 2 cho thấy não bạn cũng làm việc tương tự với những câu mơ hồ, chỉ là không ai ra lệnh cho nó làm vậy.",
+      "sources": [
+        { "name": "arXiv — Ho, Jain & Abbeel (2020), Denoising Diffusion Probabilistic Models", "url": "https://arxiv.org/abs/2006.11239" },
+        { "name": "arXiv — Sohl-Dickstein et al. (2015), Deep Unsupervised Learning using Nonequilibrium Thermodynamics", "url": "https://arxiv.org/abs/1503.03585" },
+        { "name": "arXiv — Song, Meng & Ermon (2020), Denoising Diffusion Implicit Models (DDIM)", "url": "https://arxiv.org/abs/2010.02502" }
+      ]
+    },
+    {
+      "id": "tacoma-narrows-aeroelastic-flutter-not-resonance",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Khoa học & kỹ thuật",
+      "title": "Tại sao cây cầu Tacoma sập trước một cơn gió chẳng mấy mạnh?",
+      "hook": "Sáng 7/11/1940, nhà báo Leonard Coatsworth lái xe lên cầu Tacoma Narrows ở bang Washington thì mặt cầu bắt đầu vặn xoắn như dải ruy băng. Ông bỏ xe chạy bộ vào bờ, không kịp cứu chú chó Tubby để quên trong xe. Gió hôm đó chỉ khoảng 64 km/h, mức bạn gặp khi bão còn cách xa. Nhiều sách giáo khoa vật lý giải thích vụ sập bằng một từ, và các kỹ sư bảo từ đó sai.",
+      "body": [
+        "Từ quen thuộc là cộng hưởng: lực đẩy đúng nhịp với tần số tự nhiên của vật, như đẩy xích đu đúng lúc. Nhưng cộng hưởng cần một lực lặp lại đều đặn theo nhịp, trong khi gió hôm đó thổi khá ổn định. Cơ chế được giới kỹ thuật chấp nhận rộng rãi là **rung lắc khí đàn hồi** (aeroelastic flutter): khi mặt cầu vặn một chút, góc gió đập vào nó thay đổi, tạo ra lực đẩy nó vặn thêm theo cùng chiều. Mỗi vòng xoắn, cây cầu hút thêm năng lượng từ gió. Đó là một **vòng phản hồi tự kích** (self-excited oscillation), không cần ai “đẩy đúng nhịp”.",
+        "Cây cầu khánh thành ngày 1/7/1940, mỏng và mềm tới mức công nhân đặt biệt danh “Galloping Gertie” (Gertie phi nước kiệu) vì mặt cầu nhấp nhô ngay từ lúc đang thi công. Sau vụ sập, năm 1991 hai kỹ sư Yusuf Billah và Robert Scanlan viết trên tạp chí American Journal of Physics rằng dao động xoắn lúc cầu sập không khớp với lời giải thích cộng hưởng đơn giản mà sách vẫn tả. Khác với cộng hưởng, dao động kiểu này tăng đều khi gió mạnh dần, chứ không chỉ bùng lên ở một tốc độ gió đặc biệt.",
+        "Tranh luận chưa hoàn toàn khép lại: một số nghiên cứu cho rằng các xoáy khí tách ra phía sau mặt cầu ở tốc độ gió thấp cũng góp phần, và mô hình phi tuyến vẫn được dùng để giải thích chi tiết. Nhưng bài học kỹ thuật thì rõ. Theo cơ quan giao thông bang Washington, vụ sập thay đổi cách thiết kế cầu treo: các cầu sau này được thử trong hầm gió, làm cứng hơn và có hình dạng để gió đi qua thay vì vặn nó. Cây cầu thay thế mở cửa năm 1950, được gọi là “Sturdy Gertie”."
+      ],
+      "example": {
+        "title": "Lá cờ trên cột và cây cầu cùng một bài học",
+        "text": "Gió thổi đều mà lá cờ vẫn phấp phới liên tục, không đứng yên một góc: đó là họ hàng gần của hiện tượng làm sập cầu Tacoma, vì chuyển động của vải tự thay đổi cách gió tác động lên nó. Cùng logic, khi bạn thấy kính chắn gió xe máy hay tấm bạt mái hiên rung mạnh hơn hẳn ở một tốc độ gió nhất định, nguyên nhân thường không phải gió “giật”, mà là vật và gió đang tự nuôi dao động của nhau."
+      },
+      "takeaway": "Thứ nguy hiểm nhất không phải lực mạnh nhất, mà là lực nhỏ biết tự khuếch đại. Cây cầu, tin đồn hay một khoản nợ đều sợ vòng phản hồi hơn sợ cú đấm.",
+      "link": "Bài số 3 nói về một kiểu “co giãn” khác, không phải của thép mà của ví tiền bạn trước giá cả.",
+      "sources": [
+        { "name": "Washington State Department of Transportation — Tacoma Narrows Bridge history: Collapse", "url": "https://www.wsdot.wa.gov/TNBHistory/Collapse.htm" },
+        { "name": "APS News — This Month in Physics History: Collapse of the Tacoma Narrows Bridge", "url": "https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge" },
+        { "name": "Physics Today — bài về vụ sập cầu Tacoma Narrows và cách sách giáo khoa giải thích", "url": "https://physicstoday.aip.org/article/68/11/64/414979" }
+      ]
+    }
+  ]
+}
