@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-14",
+      "number": 34,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "penny-negative-seigniorage-production-end",
+          "title": "Mỹ ngừng đúc đồng 1 xu vì mỗi đồng tốn gần 4 xu để làm",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "doorway-effect-event-boundary-forgetting",
+          "title": "Tại sao bước qua cửa phòng là bạn quên mình định lấy gì?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "bundling-price-discrimination-reservation-values",
+          "title": "Tại sao gói combo rẻ hơn mua lẻ mà người bán vẫn lời hơn?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "ai-role-prompting-tone-not-accuracy",
+          "title": "Cách bảo AI “đóng vai” đúng chỗ: hợp với giọng văn, không làm nó giỏi hơn",
+          "category": "ai",
+          "kind": "tip"
+        },
+        {
+          "id": "shifting-baseline-syndrome-generational-amnesia",
+          "title": "Hội chứng mốc dịch chuyển: vì sao mỗi thế hệ nghĩ thiên nhiên mình thấy là bình thường",
+          "category": "society",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "number": 33,
       "readMinutes": 8,
