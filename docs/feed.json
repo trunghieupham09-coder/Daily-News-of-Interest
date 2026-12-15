@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-15",
+      "number": 35,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "msg-chinese-restaurant-syndrome-myth",
+          "title": "Tại sao bột ngọt mang tiếng xấu suốt nửa thế kỷ dù thử nghiệm mù không bắt được nó?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "rent-control-supply-reduction-san-francisco",
+          "title": "Tại sao khống chế giá thuê nhà có thể khiến thuê nhà đắt hơn?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "illusory-truth-effect-repetition-fluency",
+          "title": "Hiệu ứng sự thật ảo tưởng: nghe đủ nhiều lần, câu sai cũng thấy đúng",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "ponzi-1920-reply-coupons-new-money-pays-old",
+          "title": "Năm 1920, Charles Ponzi hứa lãi 50% sau 45 ngày nhờ phiếu tem bưu chính",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "ai-text-detectors-unreliable-false-positives",
+          "title": "Chính OpenAI đã khai tử máy dò văn AI của mình vì nó chỉ bắt được 26%",
+          "category": "ai",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "number": 34,
       "readMinutes": 8,

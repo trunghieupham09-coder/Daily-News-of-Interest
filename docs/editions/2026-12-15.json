@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-15",
+  "number": 35,
+  "intro": "Chào buổi sáng thứ Ba. Hôm nay là ngày của những điều được nhắc đủ nhiều tới mức thành “sự thật”: bột ngọt gây đau đầu, máy dò văn AI luôn đúng, lãi 50% chỉ sau 45 ngày. Xen giữa là một chính sách thuê nhà đầy thiện ý nhưng có tác dụng phụ, và lý do bộ não bạn tin câu nói quen tai hơn câu nói đúng.",
+  "topics": [
+    {
+      "id": "msg-chinese-restaurant-syndrome-myth",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Sức khỏe & lịch sử khoa học",
+      "title": "Tại sao bột ngọt mang tiếng xấu suốt nửa thế kỷ dù thử nghiệm mù không bắt được nó?",
+      "hook": "Bạn gọi bát phở, dặn thêm câu “không bỏ mì chính nhé”, rồi húp nước dùng ninh xương và nước mắm, hai thứ vốn giàu glutamate tự nhiên. Chất bị nghi ngờ vẫn có mặt, chỉ đổi tên. Vậy nỗi sợ bột ngọt đến từ phòng thí nghiệm hay từ một lá thư?",
+      "body": [
+        "Bột ngọt là **monosodium glutamate** (MSG), muối natri của axit glutamic, một axit amin có sẵn trong cà chua chín, phô mai, nước mắm và nước dùng xương. Lưỡi có thụ thể riêng cho glutamate, tạo ra vị umami mà nhà hóa học Nhật Ikeda Kikunae tách ra từ tảo kombu năm 1908. Khi vào ruột, glutamate trong bột ngọt và glutamate trong cà chua được cơ thể xử lý như nhau, nên cơ thể không phân biệt được nguồn gốc.",
+        "Tiếng xấu bắt đầu từ tháng 4 năm 1968, khi bác sĩ Robert Ho Man Kwok viết một lá thư ngắn cho tạp chí New England Journal of Medicine, kể rằng ông bị tê gáy và hồi hộp sau khi ăn ở nhà hàng Trung Hoa. Ông nêu ba nghi phạm: muối, rượu nấu ăn và MSG. Tòa soạn đặt tiêu đề “Chinese-Restaurant Syndrome”, báo chí lan truyền, và vài nghiên cứu sơ sài năm 1968 đến 1969 đổ lỗi cho MSG. Một khảo sát năm 1977 còn thấy người ta quy gần như mọi khó chịu trong 24 giờ sau bữa ăn Trung Hoa cho “hội chứng” này.",
+        "Khi các nhà khoa học làm thử nghiệm **mù đôi có giả dược** (double-blind placebo-controlled), cả người tự nhận nhạy cảm với MSG cũng không phản ứng ổn định khi không biết mình ăn gì. Cơ quan Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) xếp MSG vào nhóm “nhìn chung được công nhận là an toàn”. Giới hạn cần nói rõ: một báo cáo FASEB do FDA đặt hàng ghi nhận vài người nhạy cảm có thể đau đầu nhẹ, đỏ mặt thoáng qua nếu nạp từ 3 gam trở lên khi bụng đói, trong khi một khẩu phần thông thường chứa dưới 0,5 gam. Và MSG vẫn chứa natri, nên người cần ăn nhạt vẫn phải tính nó vào."
+      ],
+      "example": {
+        "title": "Bát canh “không mì chính” nhưng mặn hơn",
+        "text": "Nhiều quán bỏ bột ngọt rồi bù vị bằng muối, nước mắm hoặc hạt nêm. Theo Harvard Health, MSG chứa khoảng 12% natri theo khối lượng, chỉ bằng một phần ba muối ăn (khoảng 39%), nên nếu dùng một chút bột ngọt thay cho một phần muối, tổng natri có thể giảm. Nếu bạn đau đầu sau bữa ăn, nghi phạm hợp lý hơn thường là lượng muối, rượu bia hoặc thiếu nước."
+      },
+      "takeaway": "Lần tới ai đó bảo “mì chính gây đau đầu”, hãy hỏi họ đã thử nghiệm mù chưa. Phở của bạn có glutamate từ xương từ trước khi bột ngọt ra đời.",
+      "link": "Vì sao một nghi vấn trong một lá thư lại thành “sự thật” ai cũng biết? Bài số 3 giải thích cơ chế lặp lại thành tin.",
+      "sources": [
+        {
+          "name": "U.S. FDA — Questions and Answers on Monosodium Glutamate (MSG)",
+          "url": "https://www.fda.gov/food/food-additives-petitions/questions-and-answers-monosodium-glutamate-msg"
+        },
+        {
+          "name": "Science History Institute, Distillations — The Rotten Science Behind the MSG Scare",
+          "url": "https://www.sciencehistory.org/stories/magazine/the-rotten-science-behind-the-msg-scare/"
+        },
+        {
+          "name": "National Geographic — The history of MSG and xenophobia",
+          "url": "https://www.nationalgeographic.com/health/article/msg-monosodium-glutamate-xenophobia-history"
+        },
+        {
+          "name": "Harvard Health Publishing — Monosodium glutamate (MSG): What it is",
+          "url": "https://www.health.harvard.edu/nutrition/monosodium-glutamate-msg-what-it-is-and-why-you-might-consider-avoiding-foods-that-contain-it"
+        }
+      ]
+    },
+    {
+      "id": "rent-control-supply-reduction-san-francisco",
+      "category": "econ",
+      "kind": "why",
+      "subcategory": "Kinh tế vi mô & định giá",
+      "title": "Tại sao khống chế giá thuê nhà có thể khiến thuê nhà đắt hơn?",
+      "hook": "Thử tưởng tượng thành phố ra luật: giá thuê phòng trọ chỉ được tăng tối đa 2% mỗi năm. Người đang thuê thở phào. Ba năm sau, bạn mới ra trường đi tìm phòng và thấy ít chỗ hơn, giá cao hơn. Luật bảo vệ người thuê đã đứng về phía ai?",
+      "body": [
+        "**Kiểm soát giá thuê** (rent control) là một dạng trần giá: nhà nước giới hạn mức tăng giá thuê của một số căn hộ. Cơ chế cung cầu cho thấy hai hệ quả. Với người đang thuê, đây là tấm bảo hiểm chống sốc giá. Với chủ nhà, lợi nhuận từ việc cho thuê bị ép xuống, nên họ có động cơ rút căn hộ khỏi thị trường cho thuê: bán cho người ở, chuyển thành căn hộ sở hữu, hoặc xây lại. Nguồn cung cho thuê co lại trong khi cầu không giảm, nên giá ở phần thị trường không bị kiểm soát bị đẩy lên.",
+        "Bằng chứng rõ nhất đến từ San Francisco. Năm 1994, thành phố mở rộng kiểm soát giá thuê sang các tòa nhà nhỏ xây trước năm 1980. Rebecca Diamond, Tim McQuade và Franklin Qian (Stanford) so sánh các tòa nhà vừa bị áp luật với các tòa gần như giống hệt nhưng không bị áp. Kết quả đăng trên American Economic Review năm 2019: chủ nhà bị áp luật giảm khoảng 15% nguồn cung nhà cho thuê, và nhóm tác giả ước tính điều này góp phần đẩy giá thuê toàn thành phố tăng khoảng 5,1%.",
+        "Nhưng đừng vội kết luận kiểm soát giá thuê là vô ích. Cùng nghiên cứu đó cho thấy người thuê được bảo vệ ít bị buộc rời khỏi thành phố hơn hẳn, đặc biệt người lớn tuổi và người đã ở lâu. Vấn đề là chi phí của tấm bảo hiểm này rơi vào người thuê tương lai, những người không có mặt khi luật được bỏ phiếu. Theo bài tổng quan của Diamond trên Brookings, cách giữ lợi ích mà giảm tác dụng phụ là trợ cấp trực tiếp cho người thuê, kết hợp nới quy định để xây thêm nhà."
+      ],
+      "example": {
+        "title": "Khu trọ gần trường đại học",
+        "text": "Giả sử một khu có 100 phòng trọ, giá bị khóa ở 3 triệu đồng mỗi tháng trong khi giá thị trường lên 4 triệu (số ước tính). Nếu 15 chủ trọ chuyển sang bán nhà hoặc làm homestay theo ngày, 85 người cũ vẫn trả 3 triệu, còn sinh viên năm nhất tranh nhau ít phòng hơn ở các khu không bị khóa giá, và trả nhiều hơn 4 triệu."
+      },
+      "takeaway": "Trước khi ủng hộ một mức trần giá, hãy hỏi: ai được lợi hôm nay, và ai, chưa có mặt ở đây, sẽ trả tiền vào ngày mai?",
+      "link": "Bài số 4 là phiên bản đảo ngược: một lời hứa lợi nhuận quá tốt, cũng do người tới sau trả tiền.",
+      "sources": [
+        {
+          "name": "Diamond, McQuade & Qian (2019), American Economic Review — The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality",
+          "url": "https://www.aeaweb.org/doi/10.1257/aer.20181289"
+        },
+        {
+          "name": "NBER Working Paper 24181 — bản làm việc của nghiên cứu San Francisco",
+          "url": "https://www.nber.org/papers/w24181"
+        },
+        {
+          "name": "Brookings — What does economic evidence tell us about the effects of rent control?",
+          "url": "https://www.brookings.edu/articles/what-does-economic-evidence-tell-us-about-the-effects-of-rent-control/"
+        }
+      ]
+    },
+    {
+      "id": "illusory-truth-effect-repetition-fluency",
+      "category": "psych",
+      "kind": "concept",
+      "subcategory": "Thiên kiến nhận thức",
+      "title": "Hiệu ứng sự thật ảo tưởng: nghe đủ nhiều lần, câu sai cũng thấy đúng",
+      "hook": "Bạn đọc một dòng “uống nước lạnh sau khi ăn gây ung thư” trên nhóm gia đình, cười cho qua. Tuần sau thấy lại ở nhóm bạn học, rồi ở một video ngắn. Lần thứ ba, bạn không còn cười nữa mà bắt đầu thấy “cũng có lý”. Chưa ai đưa bằng chứng mới, vậy điều gì đã thay đổi?",
+      "body": [
+        "**Hiệu ứng sự thật ảo tưởng** (illusory truth effect) là xu hướng đánh giá một câu là đúng hơn chỉ vì đã gặp nó trước đó. Cơ chế nằm ở **sự trôi chảy khi xử lý** (processing fluency): câu đã đọc rồi thì não xử lý nhanh và nhẹ hơn. Cảm giác “dễ hiểu, quen quen” ấy bị não đọc nhầm thành tín hiệu “đúng”. Đây là một lối tắt hợp lý trong đa số trường hợp, vì điều ta nghe nhiều thường đúng, nhưng chính lối tắt đó mở cửa cho tin sai được nhắc lại.",
+        "Năm 1977, Lynn Hasher và cộng sự cho sinh viên đánh giá độ đúng của các câu khẳng định khó kiểm chứng trong nhiều buổi cách nhau. Câu được lặp lại được chấm đúng hơn qua mỗi lần, dù đó là câu đúng hay sai, còn câu mới thì không. Năm 2015, Lisa Fazio và cộng sự đi xa hơn: hiệu ứng vẫn xuất hiện ngay cả khi người tham gia biết đáp án, như câu sai về loài động vật chạy nhanh nhất. Họ gọi hiện tượng này là “bỏ quên kiến thức”: có kiến thức nhưng não không lôi ra dùng khi cảm giác quen thuộc đã có sẵn.",
+        "Giới hạn: lặp lại thường chỉ nhích điểm đánh giá lên một chút, không biến người hoài nghi thành người tin tuyệt đối. Hiệu ứng mạnh nhất với câu mơ hồ, khó kiểm chứng ngay. Mặt tích cực cũng có: lặp lại một thông tin đúng, như cách sơ cứu, cũng giúp nó được tin. Cách phòng vệ được nghiên cứu ủng hộ là chủ động tự hỏi “câu này có đúng không” ngay lần đầu gặp, trước khi cảm giác quen thuộc kịp hình thành."
+      ],
+      "example": {
+        "title": "Quảng cáo nhắc tên sản phẩm ba lần trong 15 giây",
+        "text": "Một clip quảng cáo lặp “giảm cân không cần ăn kiêng” ba lần, rồi bạn thấy nó thêm năm lần trong tuần khi lướt mạng. Bạn không nhớ đã thấy ở đâu, chỉ nhớ câu đó. Đến lúc đứng trước kệ hàng, cảm giác “nghe quen” được não diễn giải thành “chắc là đúng”. Thói quen đối phó: chụp màn hình câu khẳng định đó, tìm một nguồn độc lập trong hai phút, trước khi chia sẻ."
+      },
+      "takeaway": "Cảm giác “nghe quen quen” không phải bằng chứng. Khi thấy mình gật gù với một câu, hãy hỏi: mình biết nó đúng, hay chỉ là đã nghe nó nhiều lần?",
+      "link": "Bài số 1 là ví dụ sống: nỗi sợ bột ngọt được nhắc đi nhắc lại suốt 50 năm. Bài số 4 cho thấy kẻ lừa đảo cũng hiểu sức mạnh của tin đồn được lặp lại.",
+      "sources": [
+        {
+          "name": "Fazio, Brashier, Payne & Marsh (2015), Journal of Experimental Psychology: General — Knowledge does not protect against illusory truth (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26301795/"
+        },
+        {
+          "name": "Hasher, Goldstein & Toppino (1977), Journal of Verbal Learning and Verbal Behavior — tóm tắt từ Hasher Lab, University of Toronto",
+          "url": "https://hasherlab.psych.utoronto.ca/abstracts/hasher_etal_JVLVB_77.htm"
+        },
+        {
+          "name": "Vanderbilt University News (2020) — Repeated statements are more often judged to be true regardless of age or prior knowledge",
+          "url": "https://news.vanderbilt.edu/2020/10/06/study-shows-that-repeated-statements-are-more-often-judged-to-be-true-regardless-of-a-persons-age-or-prior-knowledge/"
+        }
+      ]
+    },
+    {
+      "id": "ponzi-1920-reply-coupons-new-money-pays-old",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Lịch sử kinh tế",
+      "title": "Năm 1920, Charles Ponzi hứa lãi 50% sau 45 ngày nhờ phiếu tem bưu chính",
+      "hook": "Một người nhập cư Ý ở Boston phát hiện ra một kẽ hở thật: phiếu đổi tem quốc tế mua rẻ ở Ý có thể đổi ra tem đắt hơn ở Mỹ. Từ một mẹo chênh lệch giá trị giá vài xu, ông dựng nên một cỗ máy thu khoảng 15 triệu đô trong vài tháng. Phần khó tin: kẽ hở đó có thật.",
+      "body": [
+        "Phiếu đổi tem quốc tế (International Reply Coupon) cho phép người gửi thư trả trước tiền tem cho người nhận ở nước khác. Sau Thế chiến I, đồng lira Ý mất giá mạnh trong khi giá phiếu không điều chỉnh kịp, nên mua phiếu ở Ý rồi đổi ra tem ở Mỹ có thể lời trên giấy. Đây là **kinh doanh chênh lệch giá** (arbitrage) có thật. Nhưng muốn trả lãi 50% sau 45 ngày cho hàng triệu đô, Ponzi cần lượng phiếu khổng lồ, và sau đó phải bán số tem đổi được thành tiền mặt, việc gần như không thể làm ở quy mô lớn.",
+        "Theo Smithsonian, Ponzi thu khoảng 15 triệu đô trong 8 tháng năm 1920. Thanh tra bưu chính sau đó kết luận lượng phiếu bán ra trên toàn thế giới không đủ để chống lưng câu chuyện của ông, và cuộc kiểm toán chỉ tìm thấy lượng phiếu trị giá khoảng 61 đô trong tài sản công ty. Báo Boston Post điều tra, nhà báo tài chính Clarence Barron chỉ ra rằng chính Ponzi không bỏ tiền vào thương vụ mình quảng cáo. Mô hình sụp đổ trong năm đó, và tờ báo giành giải Pulitzer năm 1921.",
+        "Cơ chế cốt lõi là **lấy tiền người sau trả người trước**. Lãi 50% sau 45 ngày nghĩa là quỹ phải phình ra liên tục chỉ để trả lãi, nên người mới phải đổ vào ngày càng nhiều. Khi dòng tiền mới chậm lại hoặc người cũ đồng loạt rút, mô hình sập. Giới hạn của bài học: không phải sản phẩm lãi cao nào cũng là lừa đảo, vì lãi cao có thể đi kèm rủi ro cao thật. Dấu hiệu nhận biết theo Ủy ban Chứng khoán Mỹ (SEC) là lợi nhuận được “cam kết”, đều đặn bất thường và khó rút tiền."
+      ],
+      "example": {
+        "title": "Ứng dụng đầu tư “lãi 1% mỗi ngày”",
+        "text": "Một ứng dụng mời bạn gửi 10 triệu đồng, hứa lãi 1% mỗi ngày (số ước tính, minh họa). Sau một năm, lãi kép biến 10 triệu thành khoảng 378 triệu. Không doanh nghiệp thật nào sinh lời ổn định như vậy, nên tiền trả lãi gần như chắc chắn đến từ người gửi sau. Phép thử đơn giản: hỏi “tiền lãi đến từ hoạt động nào, ai kiểm toán?”, và thử rút một khoản nhỏ."
+      },
+      "takeaway": "Khi lợi nhuận được hứa vừa cao vừa đều như đồng hồ, hãy hỏi tiền đến từ đâu. Nếu câu trả lời là “từ người tới sau”, bạn đang đứng trong hàng đợi chứ không phải trong khoản đầu tư.",
+      "link": "Mô hình Ponzi sống nhờ lời truyền miệng lặp đi lặp lại, đúng cơ chế ở bài số 3.",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — In Ponzi We Trust",
+          "url": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/"
+        },
+        {
+          "name": "Smithsonian National Postal Museum — Ponzi Scheme (U.S. Postal Inspection Service)",
+          "url": "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme"
+        },
+        {
+          "name": "Investor.gov (SEC) — Ponzi Scheme",
+          "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme"
+        }
+      ]
+    },
+    {
+      "id": "ai-text-detectors-unreliable-false-positives",
+      "category": "ai",
+      "kind": "fact",
+      "subcategory": "Giới hạn của AI",
+      "title": "Chính OpenAI đã khai tử máy dò văn AI của mình vì nó chỉ bắt được 26%",
+      "hook": "Bạn viết bài luận tiếng Anh bằng cả ba buổi tối, nộp lên, rồi nhận email: “Hệ thống phát hiện bài có khả năng do AI viết”. Bạn không dùng AI. Nhưng câu văn của bạn đơn giản, đúng ngữ pháp và đều đặn. Hóa ra đó chính là lý do bạn bị nghi.",
+      "body": [
+        "Nhiều công cụ dò văn AI dựa trên **độ bối rối** (perplexity): mức độ một mô hình ngôn ngữ “bất ngờ” trước từng chữ trong văn bản. Văn do AI viết thường chọn từ dễ đoán nhất, nên độ bối rối thấp. Vấn đề là con người cũng có thể viết văn dễ đoán: người viết bằng ngoại ngữ dùng vốn từ hẹp, cấu trúc câu an toàn. Công cụ không thấy “dấu vân tay AI”; nó chỉ thấy văn bản trơn tru và đoán. Thêm nữa, chỉ cần chỉnh sửa vài câu là văn AI đã có thể lọt qua.",
+        "Tháng 1 năm 2023, OpenAI ra mắt bộ phân loại văn bản AI và tự công bố rằng nó chỉ nhận ra đúng 26% văn bản do AI viết, trong khi gắn nhầm nhãn AI cho văn người viết 9% số lần. Ngày 20 tháng 7 năm 2023, công ty gỡ công cụ vì “tỷ lệ chính xác thấp”. Cùng năm, nhóm của James Zou (Stanford) cho 7 công cụ dò phổ biến chấm 91 bài luận TOEFL do người không bản ngữ viết: trung bình 61% bị gắn nhãn là AI viết, trong khi bài của học sinh lớp 8 ở Mỹ gần như không bị nhầm.",
+        "Giới hạn của nhận định: công cụ dò vẫn cải thiện, và trên văn dài, chưa chỉnh sửa, chúng có thể khá chính xác. Hướng đáng tin hơn là **thủy vân** (watermarking): nhà phát triển mô hình cài tín hiệu thống kê vào văn bản ngay khi sinh ra, như SynthID của Google DeepMind. Nhưng thủy vân chỉ có tác dụng với mô hình chịu cài nó. Kết luận an toàn: điểm số của máy dò là một gợi ý để hỏi thêm, không phải bằng chứng để kết tội."
+      ],
+      "example": {
+        "title": "Bị nghi dùng AI khi nộp bài",
+        "text": "Nếu bài của bạn bị máy dò gắn cờ, đừng chỉ phản đối bằng lời. Hãy đưa ra bằng chứng quá trình: lịch sử phiên bản trên Google Docs hoặc Word, bản nháp viết tay, ghi chú tài liệu tham khảo. Với giảng viên, câu hỏi tốt hơn là mời sinh viên giải thích miệng một đoạn trong bài, việc tốn 5 phút nhưng chính xác hơn mọi con số phần trăm."
+      },
+      "takeaway": "Máy dò văn AI giống máy dò nói dối: kết quả nghe khoa học nhưng nhầm đủ nhiều để không nên kết tội ai. Hãy luôn giữ lịch sử phiên bản bài viết của mình.",
+      "link": "Một con số phần trăm từ máy trông chắc chắn giống như một câu nghe quen tai ở bài số 3: cảm giác tin cậy không đồng nghĩa với độ đúng.",
+      "sources": [
+        {
+          "name": "OpenAI — New AI classifier for indicating AI-written text (kèm ghi chú gỡ bỏ ngày 20/7/2023)",
+          "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text"
+        },
+        {
+          "name": "Liang, Yuksekgonul, Mao, Wu & Zou (2023), Patterns — GPT detectors are biased against non-native English writers (arXiv)",
+          "url": "https://arxiv.org/abs/2304.02819"
+        },
+        {
+          "name": "Stanford HAI — AI-Detectors Biased Against Non-Native English Writers",
+          "url": "https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers"
+        }
+      ]
+    }
+  ]
+}
