@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-16",
+      "number": 36,
+      "readMinutes": 7,
+      "topics": [
+        {
+          "id": "air-canada-chatbot-liability-misrepresentation",
+          "title": "Chatbot của Air Canada bịa ra một chính sách hoàn tiền, và hãng bay phải trả bằng tiền thật",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "inverted-yield-curve-recession-signal",
+          "title": "Tại sao lãi suất cho vay 10 năm thấp hơn 3 tháng lại bị coi là điềm báo suy thoái?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "illusion-of-explanatory-depth",
+          "title": "Ảo tưởng hiểu sâu: bạn tưởng biết khóa kéo hoạt động thế nào, cho tới khi phải giải thích",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "path-dependence-qwerty-lock-in",
+          "title": "Phụ thuộc lộ trình: vì sao bạn vẫn gõ bàn phím của thế kỷ 19",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "great-stink-1858-bazalgette-sewers",
+          "title": "Mùa hè 1858, sông Thames bốc mùi tới mức Quốc hội Anh thông qua luật xây cống chỉ trong 18 ngày",
+          "category": "society",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "number": 35,
       "readMinutes": 8,
