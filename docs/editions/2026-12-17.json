@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-17",
+  "number": 37,
+  "intro": "Chào buổi sáng thứ Năm. Hôm nay là ngày của những thứ không giống vẻ ngoài: một mức lãi trông như 18% mà thật ra gần gấp đôi, một người lạ cắt ngang xe bạn, một lời đề nghị chia tiền bị từ chối dù là tiền cho không. Rồi ta gặp chatbot đầu tiên khiến người ta xin được nói chuyện riêng, và một lý do bất ngờ khiến cả lớp học phải đeo kính.",
+  "topics": [
+    {
+      "id": "flat-rate-loan-effective-interest-rate",
+      "category": "econ",
+      "kind": "tip",
+      "subcategory": "Tài chính cá nhân",
+      "title": "Cách nhận ra một khoản vay “lãi phẳng 18%” thật ra đắt gần gấp đôi",
+      "hook": "Bạn đứng ở quầy điện máy, nhân viên chìa tờ giấy: vay 20 triệu, trả góp 12 tháng, lãi chỉ 18% một năm, “thấp hơn thẻ tín dụng nhiều”. Nghe hợp lý. Có điều con số 18% ấy được tính trên một khoản nợ mà tới tháng thứ bảy bạn chỉ còn nợ khoảng một nửa.",
+      "body": [
+        "Mẹo này hiệu quả vì nó chỉ ra chỗ hai cách tính lãi khác nhau. **Lãi phẳng** (flat rate) tính lãi trên toàn bộ số tiền gốc ban đầu suốt kỳ hạn, dù mỗi tháng bạn đã trả bớt gốc. **Lãi theo dư nợ giảm dần** (reducing balance) chỉ tính trên số bạn còn nợ thật. Vì trung bình trong kỳ bạn chỉ giữ khoảng một nửa số tiền vay, nên trả lãi trên toàn bộ gốc nghĩa là lãi thật trên số tiền bạn thực sự dùng cao gần gấp đôi. Các tài liệu so sánh khoản vay ở Singapore, Malaysia, Ấn Độ đều nêu cùng quy tắc: lãi suất thực thường cao gấp khoảng 1,7 đến 1,9 lần lãi phẳng.",
+        "Các bước khi cầm hợp đồng: một, hỏi thẳng “lãi này tính trên dư nợ ban đầu hay dư nợ giảm dần”. Hai, lấy tổng số tiền phải trả trừ đi số tiền vay để ra tổng lãi bằng tiền đồng, con số này không đánh lừa được ai. Ba, nếu là lãi phẳng, nhân đôi để ước lượng nhanh lãi thật. Bốn, cộng mọi khoản phí hồ sơ và bảo hiểm khoản vay vào tổng chi phí, vì chúng cũng là giá của việc vay. Năm, so với lãi suất thực (thường ghi là lãi suất hiệu dụng hoặc APR) của một khoản vay ngân hàng.",
+        "Lỗi thường gặp nhất là so lãi phẳng của bên này với lãi dư nợ giảm dần của bên kia, như so giá theo ký với giá theo lạng. Lỗi thứ hai là tin rằng “nhân đôi” là chính xác: hệ số thật phụ thuộc kỳ hạn và mức lãi, nên đây chỉ là phép ước lượng để quyết định nhanh. Lỗi thứ ba là chỉ nhìn tiền trả mỗi tháng. Kỳ hạn càng dài thì tiền góp mỗi tháng càng nhẹ, nhưng tổng lãi càng phình."
+      ],
+      "example": {
+        "title": "20 triệu, 12 tháng, “lãi 18%”",
+        "text": "Lãi phẳng 18% một năm trên 20 triệu là 3,6 triệu tiền lãi, mỗi tháng bạn trả khoảng 1,97 triệu. Tính ngược lại theo dư nợ giảm dần, dòng tiền đó tương đương mức lãi khoảng 31,7% một năm (tính toán minh họa, chưa gồm phí). Nếu ngân hàng cho vay 20% theo dư nợ giảm dần, tổng lãi chỉ khoảng 2,2 triệu. Chênh lệch khoảng 1,4 triệu, đủ trả gần ba phần tư một tháng góp."
+      },
+      "takeaway": "Đừng hỏi “lãi bao nhiêu phần trăm”. Hãy hỏi “tổng cộng tôi phải trả bao nhiêu tiền”, rồi trừ đi số tiền bạn vay. Câu trả lời ấy không biết nói dối.",
+      "link": "Vì sao người ta sẵn sàng từ chối cả một khoản lợi chỉ vì thấy mình bị đối xử bất công? Bài số 3 kể về trò chơi đo đúng cảm giác ấy.",
+      "sources": [
+        { "name": "MoneySense (Chính phủ Singapore) — Costs of borrowing: Flat rate, monthly rest, and Effective Interest Rate", "url": "https://www.moneysense.gov.sg/costs-of-borrowing-flat-rate-monthly-rest-and-effective-interest-rate" },
+        { "name": "Wikipedia — Flat rate (finance)", "url": "https://en.wikipedia.org/wiki/Flat_rate_(finance)" },
+        { "name": "Kotak Mahindra Bank — Flat Interest Rate vs. Reducing Balance Interest Rate", "url": "https://www.kotak.com/en/stories-in-focus/flat-rate-vs-reducing-balance-method-learn-how-bank-loans-work.html" }
+      ]
+    },
+    {
+      "id": "fundamental-attribution-error-correspondence-bias",
+      "category": "psych",
+      "kind": "why",
+      "subcategory": "Thiên kiến nhận thức",
+      "title": "Tại sao người khác cắt ngang xe là “vô ý thức”, còn bạn cắt ngang là “vì vội”?",
+      "hook": "Một chiếc xe máy vượt ẩu trước mặt bạn ở ngã tư, và trong một giây bạn đã có trọn bản lý lịch của người lái: ích kỷ, thiếu giáo dục, chắc ở nhà cũng thế. Mười phút sau chính bạn lách lên lề vì trễ họp. Lần này bạn không phải người ích kỷ. Bạn chỉ là người có hoàn cảnh.",
+      "body": [
+        "Cơ chế nằm ở thứ bạn nhìn thấy. Khi quan sát người khác, hành vi của họ hiện rõ, còn hoàn cảnh (cuộc gọi khẩn, đứa con ốm, cái hẹn trễ) thì vô hình. Não lấy cái thấy được làm lời giải thích, nên quy hành vi cho tính cách. Nhà tâm lý học Lee Ross năm 1977 gọi đây là **sai lầm quy kết cơ bản** (fundamental attribution error): xu hướng đánh giá quá cao vai trò tính cách và quá thấp vai trò tình huống khi giải thích hành vi người khác. Giới nghiên cứu ngày nay hay gọi chính xác hơn là **thiên kiến tương ứng** (correspondence bias).",
+        "Bằng chứng kinh điển đến từ Edward Jones và Victor Harris (1967). Sinh viên Đại học Duke đọc một bài luận ủng hộ hoặc phản đối Fidel Castro, rồi đoán quan điểm thật của người viết. Mấu chốt: một nhóm được cho biết người viết bị chỉ định phe, không được chọn. Dù biết vậy, người đọc vẫn cho rằng người viết bài ủng hộ Castro thì có thiện cảm với Castro hơn. Nghĩa là ngay cả khi tình huống được nói thẳng ra, ta vẫn trượt về phía “con người họ là thế”.",
+        "Phần phản biện quan trọng: phiên bản “ta tự bào chữa bằng hoàn cảnh, còn đổ cho người khác bằng tính cách”, gọi là bất đối xứng người làm và người quan sát, yếu hơn nhiều so với tiếng tăm. Phân tích tổng hợp 173 nghiên cứu của Bertram Malle (2006) cho thấy hiệu ứng trung bình gần bằng không sau khi hiệu chỉnh thiên lệch công bố; nó chỉ rõ trong vài điều kiện, như khi giải thích chuyện xấu. Ngoài ra các nghiên cứu so sánh văn hóa gợi ý người ở xã hội đề cao tập thể chú ý tới hoàn cảnh nhiều hơn. Vậy nên đây là xu hướng, không phải định luật."
+      ],
+      "example": {
+        "title": "Đồng nghiệp trễ hạn báo cáo",
+        "text": "Đồng nghiệp nộp báo cáo trễ hai ngày, phản xạ đầu tiên là “người này thiếu trách nhiệm”. Trước khi kết luận, thử hỏi một câu tình huống: tuần này họ đang ôm thêm việc gì, có ai giao gấp cho họ không? Nếu câu trả lời là không có gì, nhận định về tính cách mới có cơ sở. Nếu có, vấn đề có thể nằm ở cách phân việc, và sửa quy trình sẽ hiệu quả hơn là sửa người."
+      },
+      "takeaway": "Khi thấy ai đó cư xử tệ, tự hỏi một câu trước khi phán: “Nếu là mình trong đúng hoàn cảnh đó thì sao?” Bạn sẽ bớt giận, và đỡ phải xin lỗi sau.",
+      "link": "Chính việc đọc ý định sau hành vi này giải thích vì sao người ta từ chối tiền cho không ở bài số 3, và vì sao người ta tâm sự với một cái máy ở bài số 4.",
+      "sources": [
+        { "name": "Jones & Harris (1967), The attribution of attitudes, Journal of Experimental Social Psychology (bản PDF)", "url": "https://is.muni.cz/el/phil/jaro2018/PSX_512/um/Jones_Harris_Attribution_error.pdf" },
+        { "name": "Malle (2006), The Actor-Observer Asymmetry in Attribution: A (Surprising) Meta-Analysis, Psychological Bulletin — tài liệu bổ sung APA", "url": "https://supp.apa.org/psycarticles/supplemental/0033-2909.132.6.895/0033-2909.132.6.895_supp.html" },
+        { "name": "Wikipedia — Fundamental attribution error", "url": "https://en.wikipedia.org/wiki/Fundamental_attribution_error" }
+      ]
+    },
+    {
+      "id": "ultimatum-game-fairness-rejection",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Lý thuyết nền",
+      "title": "Trò chơi tối hậu thư: vì sao người ta từ chối cả tiền cho không",
+      "hook": "Một người lạ được giao 100 nghìn và phải chia cho bạn bao nhiêu tùy ý. Bạn chỉ có một quyền: nhận, hoặc từ chối để cả hai cùng trắng tay. Người đó đưa bạn 10 nghìn. Về lý, 10 nghìn vẫn hơn không. Vậy mà rất nhiều người sẽ lắc đầu.",
+      "body": [
+        "Đây là **trò chơi tối hậu thư** (ultimatum game). Theo lý thuyết trò chơi chuẩn, giả định ai cũng chỉ muốn tối đa tiền của mình, người nhận nên chấp nhận mọi số dương, nên người chia chỉ cần đưa mức nhỏ nhất. Đó là dự đoán. Thực tế khác hẳn, và khoảng cách ấy chính là lý do trò chơi nổi tiếng: nó đo được cái giá con người sẵn lòng trả để trừng phạt sự bất công.",
+        "Werner Güth và cộng sự công bố thí nghiệm đầu tiên năm 1982. Từ đó, hàng trăm nghiên cứu cho kết quả khá nhất quán ở các xã hội công nghiệp: người chia thường đưa 40 đến 50%, và lời đề nghị dưới khoảng 20% bị từ chối với xác suất cao. Năm 2003, nhóm Alan Sanfey chụp não người chơi và thấy lời đề nghị bất công kích hoạt **thùy đảo trước** (anterior insula), vùng gắn với cảm xúc tiêu cực như ghê tởm; vùng này hoạt động càng mạnh, khả năng từ chối càng cao.",
+        "Giới hạn đáng chú ý: “công bằng” không phải hằng số. Nhóm Joseph Henrich (2001) chơi trò này ở 15 xã hội quy mô nhỏ và thấy biến thiên lớn. Người Machiguenga ở Peru đưa trung bình chỉ 26% và gần như không ai từ chối, trong khi sinh viên ở các nước công nghiệp đưa quanh 44%. Mức độ hội nhập thị trường và thói quen hợp tác giải thích nhiều phần khác biệt. Ngoài ra, phần lớn thí nghiệm dùng tiền nhỏ, nên chưa chắc kết quả giữ nguyên khi số tiền tương đương vài tháng lương."
+      ],
+      "example": {
+        "title": "Thương lượng chia hoa hồng môi giới",
+        "text": "Bạn giới thiệu khách cho một người bạn kinh doanh, hợp đồng mang về 50 triệu lợi nhuận. Bạn ấy đề nghị trả bạn 2 triệu. Về lý, 2 triệu là tiền thêm. Nhưng rất có thể bạn sẽ thấy bị coi thường và lần sau không giới thiệu nữa. Người chia khôn ngoan hiểu điều này: đưa mức đủ để bên kia thấy công bằng (ước tính 15 đến 20% trong ví dụ này) là giữ được cả mối quan hệ lẫn những hợp đồng sau."
+      },
+      "takeaway": "Khi chia phần, đừng hỏi “mức thấp nhất họ có thể nhận là bao nhiêu”. Hãy hỏi “mức nào khiến họ không thấy bị xúc phạm”. Hai con số đó cách nhau xa hơn bạn tưởng.",
+      "link": "Người nhận từ chối vì đọc thấy ý đồ coi thường phía sau con số. Bài số 2 giải thích vì sao ta đọc ý định người khác nhanh, và hay quá tay.",
+      "sources": [
+        { "name": "Sanfey et al. (2003), The Neural Basis of Economic Decision-Making in the Ultimatum Game, Science — Princeton", "url": "https://nystrom.scholar.princeton.edu/publications/neural-basis-economic-decision-making-ultimatum-game" },
+        { "name": "Henrich et al. (2001), In Search of Homo Economicus: Behavioral Experiments in 15 Small-Scale Societies, American Economic Review — Harvard", "url": "https://coevolution.fas.harvard.edu/publications/search-homo-economicus-behavioral-experiments-15-small" },
+        { "name": "Wikipedia — Ultimatum game", "url": "https://en.wikipedia.org/wiki/Ultimatum_game" }
+      ]
+    },
+    {
+      "id": "eliza-effect-anthropomorphism-chatbots",
+      "category": "ai",
+      "kind": "fact",
+      "subcategory": "AI và con người",
+      "title": "Năm 1966, thư ký của người tạo ra chatbot đầu tiên xin ông ra khỏi phòng để nói chuyện riêng với nó",
+      "hook": "Joseph Weizenbaum ở MIT viết ELIZA, một chương trình đóng vai nhà trị liệu tâm lý. Thư ký của ông đã theo dõi ông viết nó suốt nhiều tháng, biết rõ nó chỉ là mã máy. Vậy mà sau vài câu trao đổi, bà quay sang nhờ ông rời phòng. Cuộc trò chuyện, theo bà, là chuyện riêng tư.",
+      "body": [
+        "ELIZA không hiểu gì cả. Kịch bản nổi tiếng nhất của nó, DOCTOR, mô phỏng một nhà trị liệu theo trường phái Carl Rogers: tìm từ khóa trong câu bạn gõ, rồi trả lại thành câu hỏi. Bạn viết “tôi buồn vì mẹ tôi”, nó đáp “hãy kể thêm về gia đình bạn”. Không có trí nhớ về bạn, không có mô hình thế giới, chỉ có các quy tắc thay chữ. Kiểu trị liệu này vốn dựa vào việc phản chiếu lời người nói, nên vỏ ngoài của sự lắng nghe được dựng lên rất rẻ.",
+        "Phản ứng của người dùng làm chính Weizenbaum bàng hoàng. Trong sách Computer Power and Human Reason (1976), ông viết rằng mình đã không lường trước việc tiếp xúc rất ngắn với một chương trình đơn giản có thể gây ra “lối nghĩ ảo tưởng mạnh mẽ”. Hiện tượng gán sự thấu hiểu và cảm xúc cho một hệ thống chỉ đang khớp mẫu chữ về sau được gọi là **hiệu ứng ELIZA** (ELIZA effect). Weizenbaum dành phần đời còn lại cảnh báo về việc giao cho máy những việc cần sự phán xét của con người.",
+        "Cần giữ đúng mức: chatbot ngày nay khác ELIZA rất xa, chúng xử lý ngữ cảnh dài và trả lời hữu ích thật sự trong nhiều việc. Nhưng bài học của ELIZA không nằm ở độ thông minh của máy, mà ở ngưỡng tin rất thấp của người. Chỉ cần ngôn ngữ trôi chảy và giọng quan tâm, ta đã tự điền phần còn lại. Đây là lý do các tranh luận về chatbot bạn đồng hành hay chatbot trị liệu hiện nay xoay quanh người dùng nhiều không kém xoay quanh mô hình."
+      ],
+      "example": {
+        "title": "Khi bạn kể chuyện riêng với trợ lý AI",
+        "text": "Bạn thấy nhẹ lòng sau khi tâm sự với một chatbot lúc nửa đêm. Điều đó không sai, viết ra cảm xúc vốn đã có ích. Nhưng hãy tách hai việc: cảm giác được lắng nghe, và việc có ai đó thật sự hiểu và chịu trách nhiệm với bạn. Với chuyện sức khỏe tinh thần nghiêm trọng, chatbot có thể là điểm khởi đầu để sắp xếp suy nghĩ, không phải điểm kết thúc thay cho một người thật."
+      },
+      "takeaway": "Một cái máy nói giống người không có nghĩa là nó hiểu như người. ELIZA chứng minh điều đó chỉ bằng vài quy tắc thay chữ, từ năm 1966.",
+      "link": "Ta gán tâm trí cho một cái máy cũng bằng phản xạ ta gán tính cách cho người lạ cắt ngang xe. Bài số 2 nói về phản xạ ấy.",
+      "sources": [
+        { "name": "Smithsonian Magazine — Why the Computer Scientist Behind the World's First Chatbot Dedicated His Life to Publicizing the Threat Posed by AI", "url": "https://www.smithsonianmag.com/history/why-the-computer-scientist-behind-the-worlds-first-chatbot-dedicated-his-life-to-publicizing-the-threat-posed-by-ai-180987971/" },
+        { "name": "IEEE Spectrum — Why People Demanded Privacy to Confide in the World's First Chatbot", "url": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot" },
+        { "name": "99% Invisible — The ELIZA Effect", "url": "https://99percentinvisible.org/episode/the-eliza-effect/" }
+      ]
+    },
+    {
+      "id": "myopia-epidemic-outdoor-light",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Sức khỏe",
+      "title": "Tại sao học sinh Đông Á cận thị hàng loạt, dù thủ phạm có thể không phải sách vở?",
+      "hook": "Thế hệ ông bà bạn hiếm ai đeo kính cận từ nhỏ. Lớp học của con bạn có khi một nửa đã đeo. Lời giải thích quen thuộc là “đọc sách gần, xem điện thoại nhiều”. Nghe rất hợp lý, nhưng các nhà nghiên cứu tìm ra một nghi phạm khác: ánh nắng mà bọn trẻ không được nhận.",
+      "body": [
+        "Cận thị xảy ra khi nhãn cầu phát triển dài quá mức trong tuổi lớn, khiến ảnh của vật ở xa hội tụ trước võng mạc thay vì đúng trên nó. Giả thuyết hàng đầu: ánh sáng mạnh ngoài trời kích thích võng mạc tiết **dopamine**, chất này phát tín hiệu hãm sự kéo dài của nhãn cầu. Ánh nắng ngoài trời, kể cả ngày râm, sáng hơn ánh đèn trong lớp học rất nhiều, nên trẻ ở trong nhà cả ngày thiếu tín hiệu hãm đó. Thí nghiệm trên gà con ủng hộ cơ chế này: chặn dopamine thì tác dụng bảo vệ của ánh sáng mạnh biến mất.",
+        "Về quy mô, bài tổng quan trên Nature năm 2015 cho biết khoảng 60 năm trước chỉ 10 đến 20% dân số Đông Á bị cận, còn nay có tới 90% thanh thiếu niên và người trẻ ở các đô thị Đông Á bị cận. Gen không đổi nhanh như vậy trong hai thế hệ, nên nguyên nhân phải nằm ở môi trường. Bằng chứng mạnh nhất là một thử nghiệm ngẫu nhiên đăng trên JAMA năm 2015: ở Quảng Châu, các trường thêm 40 phút hoạt động ngoài trời mỗi ngày có tỷ lệ học sinh lớp một mắc cận sau ba năm khoảng 30%, so với gần 40% ở nhóm đối chứng.",
+        "Giới hạn cần nói rõ: tác động có thật nhưng khiêm tốn, chính các chuyên gia bình luận rằng không nên thổi phồng. Làm việc nhìn gần nhiều có lẽ vẫn góp phần, và hai yếu tố này đan vào nhau vì trẻ học nhiều thì cũng ở trong nhà nhiều. Bằng chứng về màn hình riêng lẻ còn không nhất quán. Cơ chế dopamine chủ yếu đến từ động vật, chưa được chứng minh đầy đủ ở người. Ngoài trời giúp phòng ngừa, nhưng không chữa được mắt đã cận."
+      ],
+      "example": {
+        "title": "Giờ ra chơi đáng giá hơn bạn nghĩ",
+        "text": "Một đứa trẻ ở thành phố đi học bằng xe, học trong lớp, chiều học thêm, tối làm bài, có khi cả ngày chỉ ở ngoài trời chưa tới 30 phút (ước tính). Cách thay đổi rẻ nhất không phải mua đèn chống cận, mà là đưa cuối tuần ra công viên, cho trẻ đi bộ một đoạn tới trường nếu an toàn, và để giờ ra chơi thật sự diễn ra ngoài sân. Ngày râm vẫn sáng hơn trong nhà rất nhiều."
+      },
+      "takeaway": "Muốn mắt con nhìn xa tốt, hãy cho con ra chỗ nhìn được xa. Ánh nắng là thuốc nhỏ mắt miễn phí duy nhất bạn không cần đơn bác sĩ.",
+      "link": "Giống khoản vay ở bài số 1, thủ phạm hiển nhiên nhất ở đây không phải con số đáng nhìn: thứ quan trọng là thời gian ngoài trời bị mất đi, không phải trang sách được đọc thêm.",
+      "sources": [
+        { "name": "Nature — The myopia boom (Elie Dolgin, 2015)", "url": "https://www.nature.com/articles/519276a" },
+        { "name": "He et al. (2015), Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China, JAMA", "url": "https://jamanetwork.com/journals/jama/article-abstract/2441261" },
+        { "name": "Scientific American — More Time Outside Tied to Less Nearsightedness in Children", "url": "https://www.scientificamerican.com/article/more-time-outside-tied-to-less-nearsightedness-in-children" }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-17",
+      "number": 37,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "flat-rate-loan-effective-interest-rate",
+          "title": "Cách nhận ra một khoản vay “lãi phẳng 18%” thật ra đắt gần gấp đôi",
+          "category": "econ",
+          "kind": "tip"
+        },
+        {
+          "id": "fundamental-attribution-error-correspondence-bias",
+          "title": "Tại sao người khác cắt ngang xe là “vô ý thức”, còn bạn cắt ngang là “vì vội”?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "ultimatum-game-fairness-rejection",
+          "title": "Trò chơi tối hậu thư: vì sao người ta từ chối cả tiền cho không",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "eliza-effect-anthropomorphism-chatbots",
+          "title": "Năm 1966, thư ký của người tạo ra chatbot đầu tiên xin ông ra khỏi phòng để nói chuyện riêng với nó",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "myopia-epidemic-outdoor-light",
+          "title": "Tại sao học sinh Đông Á cận thị hàng loạt, dù thủ phạm có thể không phải sách vở?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "number": 36,
       "readMinutes": 7,
