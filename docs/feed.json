@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-18",
+      "number": 38,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "concert-ticket-underpricing-scalping",
+          "title": "Tại sao vé concert bán hết trong vài phút rồi xuất hiện lại với giá gấp mười?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "projection-bias-future-preferences",
+          "title": "Thiên kiến phóng chiếu: khi bạn mua sắm cho “bạn của tương lai” bằng tâm trạng hôm nay",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "permanent-income-hypothesis-consumption-smoothing",
+          "title": "Giả thuyết thu nhập thường xuyên: vì sao một khoản thưởng tết “không nên” làm bạn tiêu nhiều hơn",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "ai-permission-to-say-i-dont-know",
+          "title": "Cách khiến AI bớt bịa: cho nó quyền nói “tôi không biết”",
+          "category": "ai",
+          "kind": "tip"
+        },
+        {
+          "id": "daylight-saving-time-health-costs",
+          "title": "Tại sao nửa thế giới vặn đồng hồ hai lần mỗi năm, và vì sao nhiều nơi muốn bỏ?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "number": 37,
       "readMinutes": 8,

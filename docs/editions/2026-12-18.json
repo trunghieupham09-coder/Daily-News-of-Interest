@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-18",
+  "number": 38,
+  "intro": "Chào buổi sáng thứ Sáu. Hôm nay là ngày của những lần ta đoán sai về chính mình trong tương lai: người hâm mộ trả gấp mười lần cho một tấm vé, người mua áo khoác lúc trời lạnh rồi đem trả, người nhận thưởng tết mà không biết nên tiêu hay để. Thêm một mẹo để AI bớt bịa, và chuyện nửa thế giới vặn đồng hồ hai lần mỗi năm.",
+  "topics": [
+    {
+      "id": "concert-ticket-underpricing-scalping",
+      "category": "econ",
+      "kind": "why",
+      "subcategory": "Kinh tế vi mô & định giá",
+      "title": "Tại sao vé concert bán hết trong vài phút rồi xuất hiện lại với giá gấp mười?",
+      "hook": "Mười giờ sáng mở bán, mười giờ năm phút hết vé. Mười giờ mười, trên các nhóm chợ vé, đúng tấm vé ấy được rao với giá gấp năm, gấp mười. Bạn đổ lỗi cho phe vé. Nhưng một nhà kinh tế sẽ hỏi câu khó chịu hơn: tại sao ban tổ chức lại để phe vé kiếm được món tiền mà lẽ ra chính họ có thể thu?",
+      "body": [
+        "Cơ chế nằm ở chỗ giá niêm yết thấp hơn **giá cân bằng thị trường** (market-clearing price), mức giá mà ở đó số người muốn mua đúng bằng số ghế. Khi giá thấp hơn mức đó, cầu vượt cung, và vé phải được chia bằng cách khác ngoài tiền: ai bấm nhanh hơn, ai xếp hàng sớm hơn, ai có phần mềm tự động. Khoảng chênh giữa giá niêm yết và mức người hâm mộ sẵn sàng trả là một món lợi nằm trên bàn. **Thị trường thứ cấp** (secondary market), tức chợ bán lại vé, chỉ là nơi món lợi ấy được nhặt lên.",
+        "Nhà kinh tế Alan Krueger của Đại học Princeton, người nghiên cứu ngành âm nhạc nhiều năm, từng khảo sát khán giả để đo mức chênh này, và lập luận rằng vé concert thường được bán thấp hơn mức khán giả sẵn lòng trả. Pascal Courty, trong một bài trên Journal of Economic Perspectives năm 2003, phân tích thị trường bán lại vé bằng cùng logic với định giá vé máy bay: người mua sớm và người mua muộn có mức sẵn lòng trả rất khác nhau. Với tour Eras của Taylor Swift, vé chính thức ở Mỹ niêm yết từ 49 đến 449 đô, còn công ty dữ liệu TicketIQ ước tính giá bán lại trung bình ở Bắc Mỹ lên tới khoảng 3.800 đô vào tháng 7/2023.",
+        "Vậy sao nghệ sĩ không tăng giá? Vì họ bán nhiều thứ hơn một buổi diễn. Giá vé quá cao bị khán giả coi là tham lam, làm tổn hại hình ảnh lâu dài, trong khi một khán phòng đầy người trẻ và nhiệt tình mang lại doanh thu từ áo thun, nhạc số và các tour sau. Giới hạn của lập luận “vé quá rẻ” là nó chỉ đo hiệu quả, không đo công bằng: đẩy giá lên mức cân bằng sẽ hết phe vé, nhưng cũng đẩy người hâm mộ ít tiền ra ngoài. Không có mức giá nào làm hài lòng cả hai mục tiêu."
+      ],
+      "example": {
+        "title": "Một đêm nhạc 5.000 ghế ở Hà Nội",
+        "text": "Giả sử vé niêm yết 1,5 triệu đồng nhưng 20.000 người muốn đi, và khoảng 5.000 người sẵn lòng trả từ 4 triệu trở lên (số ước tính). Nếu 1.000 vé lọt vào tay phe vé và được bán lại thêm 2,5 triệu mỗi vé, khoảng 2,5 tỷ đồng chênh lệch rơi vào túi người trung gian thay vì ban tổ chức hoặc người hâm mộ."
+      },
+      "takeaway": "Lần sau thấy phe vé, hãy nhớ: họ không tạo ra cơn khát, họ chỉ bán nước ở nơi ban tổ chức cố tình để giếng cạn. Muốn bớt phe vé, phải đổi cách bán, không phải đổi khẩu hiệu.",
+      "link": "Vì sao người ta sẵn sàng trả gấp mười cho vé mua lúc đang phấn khích, rồi vài tháng sau lại thấy tiếc? Bài số 2 kể về một thiên kiến đúng như vậy.",
+      "sources": [
+        { "name": "Princeton University — tin về nghiên cứu giá vé concert của Alan Krueger", "url": "https://www.princeton.edu/main/news/archive/S01/18/72I40/" },
+        { "name": "Courty (2003), Some Economics of Ticket Resale, Journal of Economic Perspectives — IDEAS/RePEc", "url": "https://ideas.repec.org/a/aea/jecper/v17y2003i2p85-97.html" },
+        { "name": "Freakonomics Radio — Why Is the Live-Event Ticket Market So Screwed Up?", "url": "https://freakonomics.com/podcast/why-is-the-live-event-ticket-market-so-screwed-up/" },
+        { "name": "Business Insider — The average price of a resale ticket for the Eras Tour was $3,801", "url": "https://businessinsider.in/international/news/the-average-price-of-a-resale-ticket-for-the-eras-tour-was-3801-thats-up-2321-from-taylor-swifts-last-tour-/amp_articleshow/102681499.cms" }
+      ]
+    },
+    {
+      "id": "projection-bias-future-preferences",
+      "category": "psych",
+      "kind": "concept",
+      "subcategory": "Ra quyết định",
+      "title": "Thiên kiến phóng chiếu: khi bạn mua sắm cho “bạn của tương lai” bằng tâm trạng hôm nay",
+      "hook": "Bạn đi siêu thị lúc bụng đói và về nhà với ba gói bim bim, một hộp bánh và một con gà quay, dù kế hoạch chỉ là mua chai nước mắm. Tối hôm đó, no căng, bạn nhìn đống đồ ăn và tự hỏi người vừa đi chợ là ai. Người đó vẫn là bạn, chỉ là đang tin rằng cơn đói sẽ kéo dài mãi.",
+      "body": [
+        "Hiện tượng này có tên là **thiên kiến phóng chiếu** (projection bias): xu hướng nghĩ rằng sở thích của mình trong tương lai sẽ giống sở thích ngay lúc này nhiều hơn thực tế. Lúc đói, ta đánh giá quá cao mức thèm ăn ngày mai. Lúc trời lạnh, ta tưởng mình sẽ luôn cần áo dày. Ta biết trạng thái sẽ thay đổi, nhưng điều chỉnh dự đoán chưa đủ xa khỏi cảm giác hiện tại.",
+        "Khái niệm được ba nhà kinh tế George Loewenstein, Ted O’Donoghue và Matthew Rabin mô hình hóa trong Quarterly Journal of Economics năm 2003. Bằng chứng ngoài đời rất cụ thể. Conlin, O’Donoghue và Vogelsang (American Economic Review, 2007) phân tích đơn đặt hàng đồ mùa đông qua catalog và thấy nhiệt độ ngày đặt hàng giảm khoảng 17 độ C (30 độ F) làm xác suất món hàng bị trả lại tăng gần 4 điểm phần trăm. Busse và cộng sự, với dữ liệu hơn 40 triệu giao dịch xe, thấy nhiệt độ cao bất thường làm doanh số xe mui trần tăng, và sau trận tuyết lớn thì tỷ lệ xe bốn bánh chủ động bán ra cũng tăng.",
+        "Thiên kiến này mạnh nhất với quyết định khó đảo ngược và chịu ảnh hưởng của trạng thái cơ thể hay cảm xúc: mua nhà, mua xe, đăng ký gói tập gym dài hạn. Chính Loewenstein và cộng sự gợi ý một chính sách là **thời gian cân nhắc** (cooling-off period), cho phép hủy hợp đồng trong vài ngày. Giới hạn: không phải lựa chọn nào theo cảm xúc hiện tại cũng sai, và hiệu ứng trung bình trong các nghiên cứu là nhỏ. Nó đáng kể khi cộng dồn trên hàng triệu giao dịch, hơn là quyết định số phận của một lần mua."
+      ],
+      "example": {
+        "title": "Gói tập gym 12 tháng mua ngày đầu năm",
+        "text": "Đầu tháng một, đầy quyết tâm, bạn trả 6 triệu cho gói 12 tháng thay vì 700 nghìn mỗi tháng. Nếu tới tháng thứ tư bạn chỉ còn đi lác đác rồi bỏ, mỗi tháng thực tế đã đi bạn trả 1,5 triệu, gấp đôi giá theo tháng (số ước tính). Người mua gói năm đã dự đoán bằng động lực của ngày một tháng một."
+      },
+      "takeaway": "Trước một khoản chi lớn, hỏi: “Nếu hôm nay mình no, ấm, bình tĩnh, mình còn mua không?” Nếu chưa chắc, ngủ một đêm rồi quyết. Bạn của ngày mai sẽ cảm ơn.",
+      "link": "Kinh tế học cổ điển giả định người ta chi tiêu theo dự đoán dài hạn về thu nhập. Bài số 3 kể về lý thuyết đó và chỗ nó vấp phải chính những thiên kiến như thế này.",
+      "sources": [
+        { "name": "Loewenstein, O’Donoghue & Rabin (2003), Projection Bias in Predicting Future Utility — bản PDF của tác giả (CMU)", "url": "https://www.cmu.edu/dietrich/sds/docs/loewenstein/projectionbias.pdf" },
+        { "name": "Busse, Pope, Pope & Silva-Risso, Projection Bias in the Car and Housing Markets — NBER Working Paper 18212", "url": "https://www.nber.org/papers/W18212" },
+        { "name": "Freakonomics — Should You Ignore the Weather When Buying a New House or Car?", "url": "https://freakonomics.com/2012/07/should-you-ignore-the-weather-when-buying-a-new-house-or-car/" },
+        { "name": "Association for Psychological Science — The Seduction of a Sunny Day: How Weather Biases Car Buying Behavior", "url": "https://www.psychologicalscience.org/news/motr/the-seduction-of-a-sunny-day-how-weather-biases-car-buying-behavior.html" }
+      ]
+    },
+    {
+      "id": "permanent-income-hypothesis-consumption-smoothing",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Kinh tế vĩ mô & tiền tệ",
+      "title": "Giả thuyết thu nhập thường xuyên: vì sao một khoản thưởng tết “không nên” làm bạn tiêu nhiều hơn",
+      "hook": "Hai đồng nghiệp cùng nhận thưởng tết 30 triệu. Người thứ nhất đổi ngay điện thoại mới. Người thứ hai tiêu như mọi tháng và gửi phần lớn vào tiết kiệm. Theo một lý thuyết từng mang về giải Nobel, chỉ một trong hai người đang hành xử “đúng sách”, nhưng dữ liệu cho thấy phần đông chúng ta giống người còn lại.",
+      "body": [
+        "Năm 1957, Milton Friedman đề xuất **giả thuyết thu nhập thường xuyên** (permanent income hypothesis). Ý tưởng: thu nhập gồm hai phần, phần thường xuyên mà bạn kỳ vọng nhận đều đặn trong dài hạn, và phần tạm thời như thưởng, trúng số, một tháng làm thêm. Người ta quyết định chi tiêu chủ yếu dựa trên phần thường xuyên. Khoản tạm thời nên được dàn đều ra nhiều năm, gọi là **làm phẳng tiêu dùng** (consumption smoothing), nên chi tiêu tháng này chỉ nhích lên rất ít.",
+        "Lý thuyết này ra đời để thách thức quan điểm của Keynes rằng chi tiêu bám sát thu nhập hiện tại. Nó giải thích tốt vì sao người có thu nhập dao động, như nông dân hay người bán hàng tự do, vẫn giữ mức sống ổn định. Nhưng kiểm định thực tế cho kết quả lẫn lộn. Ở bang Alaska, mỗi năm người dân nhận một khoản cổ tức từ quỹ dầu mỏ, số tiền biết trước và đều đặn. Theo lý thuyết, chi tiêu không nên tăng vọt lúc nhận. Lorenz Kueng (Quarterly Journal of Economics, 2018) lại thấy trung bình khoảng 25% khoản tiền được tiêu cho hàng hóa không bền và dịch vụ ngay trong quý nhận.",
+        "Vì sao lý thuyết trật? Lý do thường được nêu là nhiều người không vay được để làm phẳng chi tiêu, và lý do tâm lý như coi tiền thưởng là “tiền chơi”. Điều bất ngờ trong nghiên cứu của Kueng là mức tiêu ngay lại cao nhất ở nhóm thu nhập cao, có nhiều tiền mặt, không phải nhóm thiếu tiền. Với họ, tối ưu hóa từng đồng không đáng công. Dù vậy, giả thuyết vẫn là nền móng: nó giải thích vì sao chính phủ phát tiền một lần thường kích cầu yếu hơn kỳ vọng, và vì sao giảm thuế tạm thời kém tác dụng hơn giảm thuế vĩnh viễn."
+      ],
+      "example": {
+        "title": "Thưởng tết 30 triệu, chia cho 12 tháng",
+        "text": "Nếu bạn coi 30 triệu là thu nhập tạm thời và dàn đều ra một năm, chi tiêu mỗi tháng chỉ nên tăng thêm khoảng 2,5 triệu, không phải 30 triệu trong tháng giêng (tính minh họa). Phần còn lại có thể vào quỹ dự phòng. Ngược lại, nếu đó là tăng lương 2,5 triệu mỗi tháng kéo dài, tăng chi tiêu tương ứng là hợp lý hơn."
+      },
+      "takeaway": "Trước khi tiêu khoản tiền bất ngờ, hỏi: “Đây là tiền sẽ đến đều, hay chỉ đến một lần?” Tiền đến một lần thì đừng để nó nâng mức sống của bạn lên vĩnh viễn.",
+      "link": "Vì sao người ta khó cưỡng lại việc tiêu ngay khi đang hào hứng với khoản tiền mới? Bài số 2 về thiên kiến phóng chiếu là một phần câu trả lời.",
+      "sources": [
+        { "name": "NBER — Friedman (1957), A Theory of the Consumption Function: The Permanent Income Hypothesis", "url": "https://www.nber.org/books-and-chapters/theory-consumption-function/permanent-income-hypothesis" },
+        { "name": "Kueng (2018), Excess Sensitivity of High-Income Consumers, Quarterly Journal of Economics — IDEAS/RePEc", "url": "https://ideas.repec.org/a/oup/qjecon/v133y2018i4p1693-1751..html" },
+        { "name": "Wikipedia — Permanent income hypothesis (nguồn thứ hai)", "url": "https://en.wikipedia.org/wiki/Permanent_income_hypothesis" }
+      ]
+    },
+    {
+      "id": "ai-permission-to-say-i-dont-know",
+      "category": "ai",
+      "kind": "tip",
+      "subcategory": "Mẹo dùng AI",
+      "title": "Cách khiến AI bớt bịa: cho nó quyền nói “tôi không biết”",
+      "hook": "Bạn hỏi chatbot về quy định thuế mới cho hộ kinh doanh, và nó trả lời trôi chảy, có cả số điều khoản. Bạn tra lại thì điều khoản ấy nói chuyện khác hẳn. Chatbot không cố lừa bạn. Nó chỉ giống một học sinh được dặn rằng để giấy trắng thì chắc chắn bị điểm không.",
+      "body": [
+        "Mẹo này hiệu quả vì nó xử lý đúng động cơ gây ra chuyện bịa. Mô hình ngôn ngữ được huấn luyện để đưa ra câu trả lời hữu ích, và trong nhiều bài đánh giá, đoán bừa có cơ may được điểm còn nói “không biết” thì chắc chắn không. Kết quả là xu hướng trả lời tự tin cả khi thiếu thông tin. Tài liệu hướng dẫn chính thức của Anthropic về giảm **ảo giác** (hallucination), tức nội dung sai được trình bày như thật, xếp “cho phép mô hình thừa nhận không chắc chắn” vào nhóm chiến lược cơ bản đầu tiên, và cho biết cách này có thể giảm mạnh thông tin sai.",
+        "Các bước: một, viết rõ trong yêu cầu một câu như “Nếu bạn không chắc hoặc không đủ thông tin, hãy nói thẳng là không biết, đừng đoán”. Hai, yêu cầu tách hai phần: điều nó chắc chắn và điều nó đang suy luận. Ba, với tài liệu bạn đưa vào, yêu cầu mỗi khẳng định phải kèm trích dẫn nguyên văn, và rút lại khẳng định nào không tìm được trích dẫn. Bốn, khi nó nói “không biết”, đừng ép lại kiểu “cứ đoán đi”, vì bạn vừa mở lại cánh cửa bạn muốn đóng.",
+        "Lỗi thường gặp thứ nhất là nghĩ rằng câu lệnh này loại bỏ hoàn toàn chuyện bịa. Chính tài liệu của Anthropic nói các kỹ thuật này giảm đáng kể chứ không xóa hẳn, nên thông tin quan trọng như pháp luật, thuốc, số liệu tài chính vẫn phải kiểm tra lại. Lỗi thứ hai là đi quá đà: dặn “chỉ trả lời khi chắc chắn 100%” có thể khiến AI từ chối cả những câu nó trả lời được, mất đi phần hữu ích. Hãy chấp nhận một chút “không biết” để đổi lấy ít câu sai hơn."
+      ],
+      "example": {
+        "title": "Hỏi về hợp đồng thuê nhà",
+        "text": "Thay vì gõ “Hợp đồng này có điều khoản phạt khi trả nhà sớm không?”, hãy gõ: “Đọc hợp đồng dưới đây. Trích nguyên văn mọi câu về việc trả nhà trước hạn. Nếu không có câu nào, hãy nói là không tìm thấy, đừng suy ra từ thông lệ.” Bạn sẽ nhận được hoặc một câu trích có thể kiểm tra, hoặc một lời thừa nhận trung thực."
+      },
+      "takeaway": "Một trợ lý không bao giờ nói “tôi không biết” không phải trợ lý giỏi, mà là trợ lý chưa được phép thành thật. Hãy cho nó phép đó bằng một câu.",
+      "link": "Bài số 2 cho thấy con người cũng tự tin quá mức về dự đoán của chính mình. Khác biệt là với AI, bạn có thể sửa bằng một dòng lệnh.",
+      "sources": [
+        { "name": "Anthropic — Reduce hallucinations (Claude Docs)", "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations" },
+        { "name": "Anthropic — Minimizing hallucinations (bản tài liệu trước)", "url": "https://docs.anthropic.com/claude/docs/claude-is-hallucinating" }
+      ]
+    },
+    {
+      "id": "daylight-saving-time-health-costs",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Sức khỏe & xã hội",
+      "title": "Tại sao nửa thế giới vặn đồng hồ hai lần mỗi năm, và vì sao nhiều nơi muốn bỏ?",
+      "hook": "Bạn hẹn họp trực tuyến với đối tác ở Mỹ lúc 8 giờ tối như mọi tuần, và lần này bạn ngồi một mình suốt một tiếng. Không ai cho leo cây cả. Chỉ là cuối tuần trước cả nước Mỹ đã đồng loạt vặn đồng hồ, còn Việt Nam thì không.",
+      "body": [
+        "**Giờ mùa hè** (daylight saving time) là việc vặn đồng hồ sớm lên một giờ vào mùa xuân và lùi lại vào mùa thu. Cơ chế rất đơn giản: Mặt Trời không đổi, chỉ con số trên đồng hồ đổi, nên mọi lịch sinh hoạt bị đẩy sớm một giờ so với ánh sáng. Ở vĩ độ cao, ngày hè rất dài, nên dời lịch giúp buổi tối có thêm ánh sáng, từng được kỳ vọng tiết kiệm điện thắp sáng. Ở gần xích đạo như Việt Nam, độ dài ngày ít thay đổi theo mùa nên lợi ích này gần như không có.",
+        "Vấn đề nằm ở **nhịp sinh học** (circadian rhythm): đồng hồ trong cơ thể chạy theo ánh sáng, không theo luật. Mất một giờ ngủ vào mùa xuân tạo ra một cú “lệch múi giờ” cho cả nước. Một nghiên cứu trên dữ liệu bang Michigan (Sandhu và cộng sự, 2014) thấy số ca nhồi máu cơ tim vào thứ Hai ngay sau khi vặn đồng hồ mùa xuân cao hơn khoảng 24% so với các thứ Hai khác. Fritz và cộng sự (Current Biology, 2020), dùng dữ liệu tai nạn ở Mỹ suốt hai thập kỷ, ước tính nguy cơ tai nạn giao thông chết người tăng khoảng 6% trong tuần sau đợt vặn đồng hồ mùa xuân.",
+        "Vì thế Nghị viện châu Âu năm 2019 đã bỏ phiếu 410 thuận, 192 chống để chấm dứt việc đổi giờ theo mùa, nhưng đề xuất vẫn chưa thành luật vì các nước chưa thống nhất nên giữ giờ hè hay giờ đông vĩnh viễn. Cũng cần thận trọng: các nghiên cứu trên chỉ cho thấy mối liên hệ, không chứng minh nhân quả, và tác động mỗi năm nhỏ so với tổng số ca bệnh hay tai nạn. Nghiên cứu năm 2014 còn thấy mùa thu, khi được ngủ thêm một giờ, số ca nhồi máu cơ tim vào thứ Ba giảm khoảng 21%."
+      ],
+      "example": {
+        "title": "Lệch giờ với khách hàng ở Mỹ và châu Âu",
+        "text": "Từ tháng 3 tới tháng 11, New York chậm hơn Hà Nội 11 giờ, còn phần còn lại của năm là 12 giờ. Với châu Âu, khoảng cách cũng co giãn một giờ, nhưng hai bên đổi giờ vào những tuần khác nhau. Một cuộc họp cố định 8 giờ tối giờ Việt Nam có thể rơi vào 8 giờ hoặc 9 giờ sáng bên kia, tùy tuần."
+      },
+      "takeaway": "Nếu làm việc với đối tác nước ngoài, hãy đặt lịch họp theo múi giờ của thành phố, không theo con số chênh lệch cố định. Đồng hồ của họ đổi, còn của bạn thì không.",
+      "link": "Giống bài số 2, đây cũng là chuyện cơ thể hôm nay quyết định thay bạn của ngày mai, chỉ khác là lần này cả một quốc gia cùng bị lệch.",
+      "sources": [
+        { "name": "American College of Cardiology — Daylight Saving Impacts the Timing of Heart Attacks (2014)", "url": "https://www.acc.org/about-acc/press-releases/2014/03/29/09/16/sandhu-daylight-saving" },
+        { "name": "Sandhu et al. (2014), Open Heart — PMC", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4189320" },
+        { "name": "CU Boulder Today — Spring forward: Daylight saving time brings surge in deadly crashes (2020)", "url": "https://www.colorado.edu/today/2020/01/30/spring-forward-daylight-saving-time-brings-surge-deadly-crashes" },
+        { "name": "European Parliament — Parliament backs proposal to end switch between summer and winter time in 2021", "url": "https://www.europarl.europa.eu/news/en/press-room/20190321IPR32107/parliament-backs-proposal-to-end-switch-between-summer-and-winter-time-in-2021" }
+      ]
+    }
+  ]
+}
