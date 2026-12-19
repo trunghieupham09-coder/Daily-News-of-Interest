@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-19",
+      "number": 39,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "yen-carry-trade-unwind-2024",
+          "title": "Tại sao Nhật Bản tăng lãi suất thêm 0,15 điểm mà chứng khoán thế giới chao đảo?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "scarcity-bandwidth-tax-cognition",
+          "title": "Lý thuyết khan hiếm: vì sao thiếu tiền làm bạn tạm “kém thông minh” hơn",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "gift-card-breakage-float",
+          "title": "Người Mỹ đang ôm 23 tỷ đô thẻ quà tặng chưa tiêu, và cửa hàng rất mừng",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "christmas-december-25-calculation-hypothesis",
+          "title": "Tại sao Giáng sinh là ngày 25/12, khi Kinh Thánh không hề nói Chúa Giê-su sinh ngày nào?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "test-time-compute-reasoning-models",
+          "title": "Tính toán lúc suy luận: vì sao cho AI “nghĩ lâu hơn” lại hiệu quả như nuôi nó to hơn",
+          "category": "ai",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "number": 38,
       "readMinutes": 8,

@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-19",
+  "number": 39,
+  "intro": "Chào buổi sáng thứ Bảy. Hôm nay là ngày của những thứ “mượn” mà ta ít để ý: giới đầu tư mượn yên Nhật gần như miễn phí, quán cà phê mượn tiền của bạn qua tấm thẻ quà tặng, còn cái nghèo thì mượn luôn một phần trí não. Thêm chuyện vì sao Giáng sinh rơi vào 25/12, và vì sao AI “nghĩ lâu” lại giỏi hơn.",
+  "topics": [
+    {
+      "id": "yen-carry-trade-unwind-2024",
+      "category": "econ",
+      "kind": "why",
+      "subcategory": "Kinh tế vĩ mô & tiền tệ",
+      "title": "Tại sao Nhật Bản tăng lãi suất thêm 0,15 điểm mà chứng khoán thế giới chao đảo?",
+      "hook": "Ngày 31/7/2024, Ngân hàng Trung ương Nhật Bản nâng lãi suất lên 0,25%, mức mà ở Việt Nam còn không đủ để ngân hàng in tờ sao kê. Năm ngày sau, chỉ số Nikkei mất 12,4% trong một phiên, tệ nhất kể từ năm 1987. Một con số nhỏ như vậy đã chạm vào thứ gì mà to đến thế?",
+      "body": [
+        "Thứ bị chạm vào là **giao dịch chênh lệch lãi suất** (carry trade): vay một đồng tiền có lãi suất thấp để đầu tư vào tài sản có lợi suất cao hơn ở nơi khác. Suốt nhiều năm, lãi suất ở Nhật quanh mức 0 trong khi trái phiếu Mỹ trả khoảng 5%. Nhà đầu tư vay yên gần như miễn phí, đổi sang đô la, mua trái phiếu hoặc cổ phiếu Mỹ, và ăn phần chênh lệch. Đồng yên càng yếu, họ càng lời, vì khoản nợ tính bằng yên co lại khi quy ra đô.",
+        "Rủi ro nằm ở chiều ngược lại. Khi yên mạnh lên, khoản nợ phình ra, và nếu nhà đầu tư dùng đòn bẩy, họ bị **gọi ký quỹ** (margin call): phải nộp thêm tiền hoặc bán bớt tài sản. Bán tài sản để lấy đô rồi mua yên trả nợ lại đẩy yên tăng tiếp, tạo vòng xoáy. Đầu tháng 8/2024, đồng yên lên giá mạnh so với đô la, cùng lúc số liệu việc làm Mỹ yếu làm dấy lên lo ngại suy thoái. Ngân hàng Thanh toán Quốc tế (BIS), trong bản tin số 90, kết luận các giao dịch chênh lệch lãi suất vay bằng yên là nhóm chịu thiệt nặng nhất, và đòn bẩy cùng thị trường tháng 8 vốn mỏng thanh khoản đã khuếch đại cú sốc.",
+        "Cần thận trọng với câu chuyện “một mình Nhật gây ra”. Nhiều nhà phân tích cho rằng việc tăng lãi suất không bất ngờ, và tin việc làm Mỹ cùng định giá cổ phiếu công nghệ cao cũng góp phần. Nikkei hồi lại hơn 10% ngay phiên hôm sau, và BIS lưu ý chỉ một phần các vị thế đã được đóng, nghĩa là rủi ro chưa biến mất. Bài học chung là cơ chế: khi một chiến lược phổ biến tới mức ai cũng làm, lối thoát trở nên chật chội, và một cú hích nhỏ đủ làm mọi người chen nhau ra cửa."
+      ],
+      "example": {
+        "title": "Vay đô lãi thấp, gửi tiết kiệm bằng đồng",
+        "text": "Giả sử một doanh nghiệp vay 1 triệu USD với lãi 3%/năm, đổi sang tiền đồng gửi tiết kiệm 7%/năm. Chênh lệch 4% nghe rất ngọt, tương đương khoảng 40.000 USD mỗi năm (số ước tính). Nhưng nếu trong năm đó tiền đồng mất giá 5% so với đô, khoản nợ quy ra đồng tăng 5%, nuốt hết phần lời và còn lỗ thêm. Lãi suất là phần bạn nhìn thấy, tỷ giá là phần cắn bạn."
+      },
+      "takeaway": "Khi nghe ai đó “vay chỗ rẻ, gửi chỗ đắt”, hãy hỏi ngay: khoản vay tính bằng đồng tiền gì, và nếu tỷ giá đi ngược 5% thì sao? Bữa trưa miễn phí luôn kèm hóa đơn tỷ giá.",
+      "link": "Bài số 3 kể về một kiểu vay rẻ hơn nữa: các chuỗi cà phê vay tiền khách hàng với lãi suất bằng 0, qua tấm thẻ quà tặng.",
+      "sources": [
+        { "name": "BIS Bulletin No 90 — The market turbulence and carry trade unwind of August 2024", "url": "https://www.bis.org/publ/bisbull90.htm" },
+        { "name": "BIS Quarterly Review, September 2024 — Carry off, carry on", "url": "https://www.bis.org/publ/qtrpdf/r_qt2409a.htm" },
+        { "name": "The Standard (Reuters) — Tokyo's Nikkei dives 12.4pc, suffers record points loss after US data fans recession fears", "url": "https://www.thestandard.com.hk/finance/article/219095/Tokyos-Nikkei-dives-124pc-suffers-record-points-loss-after-US-data-fans-recession-fears" },
+        { "name": "Bloomberg — What Are Carry Trades? Why Are They Going So Wrong?", "url": "https://www.bloomberg.com/news/articles/2024-05-29/what-s-a-carry-trade-definition-how-it-works-and-key-risks" }
+      ]
+    },
+    {
+      "id": "scarcity-bandwidth-tax-cognition",
+      "category": "psych",
+      "kind": "theory",
+      "subcategory": "Ra quyết định",
+      "title": "Lý thuyết khan hiếm: vì sao thiếu tiền làm bạn tạm “kém thông minh” hơn",
+      "hook": "Cuối tháng, còn ba ngày nữa mới có lương, bạn quên cuộc hẹn, đọc một email ba lần mà không hiểu, rồi lỡ tay đặt ship một món chẳng cần. Đầu tháng, cũng con người ấy, bạn lại sắc sảo lạ thường. Có thể bạn không lười đi, mà là một phần đầu óc đang bận việc khác.",
+      "body": [
+        "Lý thuyết của nhà kinh tế Sendhil Mullainathan và nhà tâm lý Eldar Shafir cho rằng sự thiếu thốn, dù là tiền, thời gian hay thức ăn, chiếm chỗ trong tâm trí. Họ gọi phần năng lực nhận thức khả dụng là **băng thông** (bandwidth). Khi đang thiếu, não tự động dồn sự chú ý vào thứ thiếu, giúp bạn tập trung cao vào vấn đề trước mắt, nhưng đồng thời “đánh thuế” lên mọi việc còn lại: kế hoạch dài hạn, tự kiểm soát, trí nhớ.",
+        "Bằng chứng nổi tiếng nhất là nghiên cứu của Mani, Mullainathan, Shafir và Zhao trên tạp chí Science năm 2013. Ở thí nghiệm thứ nhất, người mua sắm tại một trung tâm thương mại ở New Jersey được yêu cầu nghĩ về một khoản sửa xe giả định trước khi làm bài kiểm tra trí tuệ. Khi khoản tiền nhỏ, người thu nhập thấp và cao làm bài như nhau; khi khoản tiền lớn, người thu nhập thấp làm kém hẳn. Ở thí nghiệm thứ hai, 464 nông dân trồng mía ở Ấn Độ làm bài kém hơn trước vụ thu hoạch, lúc túng tiền, so với chính họ sau thu hoạch. Thông cáo của Đại học Princeton so sánh mức sụt này với khoảng 13 điểm IQ.",
+        "Giới hạn quan trọng: không phải nghiên cứu nào về tâm lý khan hiếm cũng đứng vững. Năm 2021, O’Donnell và cộng sự trên PNAS thử lặp lại 20 nghiên cứu trong lĩnh vực này, và chỉ 4 cho kết quả có ý nghĩa thống kê. Phép so sánh “13 điểm IQ” cũng là cách diễn giải của báo chí hơn là kết luận chính thức của bài báo. Điều còn đứng vững hơn là ý chính: thiếu thốn kéo sự chú ý, và thiết kế chính sách hay sản phẩm nên tính tới việc người đang túng nhất thường có ít băng thông nhất để đọc điều khoản nhỏ."
+      ],
+      "example": {
+        "title": "Ký hợp đồng vay tiêu dùng vào ngày cuối tháng",
+        "text": "Một người cần 5 triệu trả tiền nhà gấp và mở app vay nhanh. Màn hình ghi “chỉ 2.000 đồng/ngày cho mỗi triệu”, nghe rất nhẹ. Nhưng 2.000 đồng mỗi ngày trên 1 triệu tương đương khoảng 73% một năm (số ước tính). Người đang lo tiền nhà gần như không còn băng thông để làm phép nhân đó, và nhà thiết kế sản phẩm biết điều ấy."
+      },
+      "takeaway": "Đừng đưa quyết định tài chính lớn vào lúc bạn đang thiếu tiền, thiếu ngủ hay thiếu thời gian. Hãy hẹn với chính mình vào đầu tháng, khi đầu óc bạn có đủ băng thông.",
+      "link": "Bài số 5 kể chuyện ngược lại ở máy móc: khi AI được cho thêm “băng thông” để suy nghĩ, nó giải đúng nhiều bài khó hơn hẳn.",
+      "sources": [
+        { "name": "Mani, Mullainathan, Shafir & Zhao (2013), Poverty Impedes Cognitive Function — Science 341 (NASA ADS)", "url": "https://ui.adsabs.harvard.edu/abs/2013Sci...341..976M" },
+        { "name": "Princeton University — Poor concentration: Poverty reduces brainpower needed for navigating other areas of life", "url": "https://www.princeton.edu/news/2013/08/29/poor-concentration-poverty-reduces-brainpower-needed-navigating-other-areas-life" },
+        { "name": "O’Donnell et al. (2021), Empirical audit and review of research on the psychological consequences of scarcity — PNAS (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8612349" }
+      ]
+    },
+    {
+      "id": "gift-card-breakage-float",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Thị trường & doanh nghiệp",
+      "title": "Người Mỹ đang ôm 23 tỷ đô thẻ quà tặng chưa tiêu, và cửa hàng rất mừng",
+      "hook": "Mùa Giáng sinh, bạn nhận một tấm thẻ quà tặng 500 nghìn của chuỗi cà phê, nhét vào ví, rồi quên. Sáu tháng sau bạn tìm thấy nó lúc dọn ví, hơi vui như nhặt được tiền. Nhưng người vui hơn là chuỗi cà phê, vì họ đã cầm số tiền đó từ sáu tháng trước.",
+      "body": [
+        "Thẻ quà tặng mang lại cho người bán ba nguồn lợi. Thứ nhất là **tiền thả nổi** (float): tiền được trả trước khi hàng được giao, nên doanh nghiệp có một khoản vay không lãi từ khách hàng. Thứ hai là **phần bị bỏ quên** (breakage): giá trị không bao giờ được dùng, cuối cùng được ghi nhận thành doanh thu. Thứ ba, khách cầm thẻ thường coi đó là “tiền được cho” và dễ chi vượt mệnh giá, một biểu hiện của kế toán tâm lý (mental accounting).",
+        "Quy mô không nhỏ. Khảo sát của Bankrate năm 2023 cho thấy 47% người trưởng thành ở Mỹ có ít nhất một thẻ quà tặng, phiếu mua hàng hoặc tín dụng cửa hàng chưa dùng, trung bình 187 đô mỗi người, cộng lại khoảng 23 tỷ đô. Starbucks là ví dụ điển hình: theo báo cáo được Restaurant Business dẫn lại, hãng ghi nhận 212 triệu đô doanh thu từ phần thẻ bị bỏ quên trong năm 2022, và số dư nằm trên thẻ của khách thường xuyên ở mức hơn 1,5 tỷ đô.",
+        "Điều kiện và giới hạn: theo chuẩn mực kế toán, doanh nghiệp không được tự tiện coi số dư là doanh thu, mà phải ước tính dựa trên dữ liệu lịch sử và ghi nhận dần theo tốc độ khách dùng thẻ. Nhiều nơi có luật hạn chế việc cho thẻ hết hạn hoặc buộc chuyển số dư không ai nhận về nhà nước. Và với người tặng, thẻ quà tặng vẫn có giá trị thật: nó tiết kiệm công chọn quà và tránh món quà người nhận không thích. Vấn đề chỉ nằm ở chỗ một phần đáng kể không bao giờ được tiêu."
+      ],
+      "example": {
+        "title": "Ví điện tử của quán cà phê quen",
+        "text": "Bạn nạp 1 triệu vào app của một chuỗi cà phê để được tặng thêm 10%. Nếu mỗi tuần bạn uống 2 ly 50 nghìn, phải mất khoảng 10 tuần mới tiêu hết (số ước tính). Trong 10 tuần ấy, quán đã giữ tiền của bạn. Nhân lên hàng trăm nghìn khách, đó là nguồn vốn lưu động không lãi suất, và phần thưởng 10% là giá rẻ để có nó."
+      },
+      "takeaway": "Lục ví và app ngay hôm nay, liệt kê mọi thẻ quà tặng, voucher, số dư nạp sẵn, rồi tiêu hết trước khi đi mua thứ mới. Đó là khoản tiết kiệm duy nhất không cần cắt giảm gì.",
+      "link": "Thẻ quà tặng bùng nổ mỗi mùa Giáng sinh. Bài số 4 giải thích vì sao ngày lễ ấy lại rơi đúng vào 25/12.",
+      "sources": [
+        { "name": "WJLA (Sinclair) — Americans have $23 billion worth of unspent gift cards (khảo sát Bankrate 2023)", "url": "https://wjla.com/news/nation-world/americans-have-23-billion-worth-of-unspent-gift-cards-personal-finance-household-budgets-store-credit-frequent-flyer-miles-hotel-points-inflation" },
+        { "name": "Restaurant Business — Starbucks' unspent gift cards become big business", "url": "https://www.restaurantbusinessonline.com/financing/starbucks-unspent-gift-cards-become-big-business" },
+        { "name": "Marketplace — Billions of dollars are tied up in unused gift cards", "url": "https://marketplace.org/2020/02/06/billions-of-dollars-are-tied-up-in-unused-gift-cards" }
+      ]
+    },
+    {
+      "id": "christmas-december-25-calculation-hypothesis",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Lịch sử & văn hóa",
+      "title": "Tại sao Giáng sinh là ngày 25/12, khi Kinh Thánh không hề nói Chúa Giê-su sinh ngày nào?",
+      "hook": "Cứ đến tháng 12, mạng xã hội lại có người khẳng định: “Giáng sinh thực ra là lễ mặt trời của La Mã, bị nhà thờ chiếm dụng.” Câu chuyện nghe rất hợp lý, rất có không khí âm mưu. Vấn đề là nhiều nhà sử học nghiêm túc lại không tin nó, và lời giải thích họ đưa ra kỳ lạ hơn nhiều.",
+      "body": [
+        "Các sách Phúc Âm không ghi ngày sinh của Chúa Giê-su. Tài liệu sớm nhất nêu ngày 25/12 là bộ lịch La Mã được biên soạn năm 354, gọi là lịch Philocalus, nhưng không giải thích lý do. Có hai giả thuyết chính. **Giả thuyết lễ hội ngoại giáo** cho rằng giáo hội chọn ngày này để thay thế lễ Saturnalia hoặc lễ sinh của Thần Mặt Trời Bất Bại (Sol Invictus) mà hoàng đế Aurelian lập năm 274.",
+        "**Giả thuyết tính toán**, được nhà sử học Andrew McGowan trình bày trên Bible Review năm 2002, đi theo hướng khác. Nhiều người Kitô giáo thời đầu tin rằng một nhà tiên tri lớn được thụ thai và qua đời vào cùng một ngày trong năm. Nếu Chúa Giê-su chịu chết vào ngày 25/3 theo cách tính của họ, thì ngày thụ thai cũng là 25/3, và cộng thêm chín tháng là 25/12. Các giáo hội phương Đông, tính ngày chịu chết theo lịch khác, ra ngày 6/1, đến nay vẫn là ngày lễ quan trọng ở nhiều nơi.",
+        "Bằng chứng ủng hộ giả thuyết tính toán: lễ Saturnalia, kể cả khi kéo dài nhất, kết thúc vào 23/12; và ý tưởng rằng giáo hội cố tình chọn ngày lễ mặt trời chỉ xuất hiện trong một ghi chú bên lề bản thảo thế kỷ 12. Tuy vậy, không giả thuyết nào được chứng minh trọn vẹn. Ngày 25/12 gần ngày đông chí ở bán cầu Bắc, và việc lễ Giáng sinh sau này hấp thụ nhiều phong tục mùa đông như cây thông, tiệc tùng, tặng quà là có thật. Nguồn gốc ngày tháng và nguồn gốc phong tục là hai câu hỏi khác nhau."
+      ],
+      "example": {
+        "title": "Vì sao bạn bè Nga, Serbia mừng Giáng sinh ngày 7/1",
+        "text": "Một số giáo hội Chính thống vẫn dùng lịch Julius để định ngày lễ. Lịch này hiện lệch 13 ngày so với lịch Gregory mà Việt Nam dùng, nên 25/12 của họ rơi vào 7/1 của ta. Cùng một ngày lễ, cùng một con số 25, nhưng khác lịch thì khác ngày. Đây là lời nhắc rằng ngày lễ là sản phẩm của cách đếm, không chỉ của niềm tin."
+      },
+      "takeaway": "Lần tới nghe ai nói “Giáng sinh là lễ ngoại giáo đội lốt”, bạn có thể đáp: “Có thể, nhưng cũng có thể là một phép cộng chín tháng.” Lịch sử thường kém kịch tính và kỳ quặc hơn tin đồn.",
+      "link": "Mùa lễ cũng là mùa cao điểm của thẻ quà tặng. Bài số 3 kể vì sao các cửa hàng mong bạn quên tiêu nó.",
+      "sources": [
+        { "name": "Biblical Archaeology Society — Andrew McGowan, How December 25 Became Christmas", "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/how-december-25-became-christmas/" },
+        { "name": "History News Network — Andrew McGowan: How December 25 Became Christmas", "url": "https://historynewsnetwork.org/article/121219" },
+        { "name": "America Magazine — Was the date of Jesus' birthday chosen to coincide with a pagan celebration?", "url": "https://americamagazine.org/faith/2010/12/23/was-date-jesus-birthday-chosen-pagan-celebration" }
+      ]
+    },
+    {
+      "id": "test-time-compute-reasoning-models",
+      "category": "ai",
+      "kind": "concept",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Tính toán lúc suy luận: vì sao cho AI “nghĩ lâu hơn” lại hiệu quả như nuôi nó to hơn",
+      "hook": "Bạn hỏi một chatbot bài toán đố mẹo, nó đáp ngay trong một giây, sai. Bạn bật chế độ “suy nghĩ”, đợi nửa phút, nó trả lời đúng kèm lời giải mạch lạc. Cùng một hệ thống, cùng một câu hỏi, khác nhau chỉ ở chỗ bạn cho nó thời gian. Vậy nửa phút đó mua được gì?",
+      "body": [
+        "Nửa phút đó là **tính toán lúc suy luận** (test-time compute): lượng tính toán mô hình dùng khi trả lời, thay vì chỉ lúc huấn luyện. Thay vì sinh ngay đáp án, mô hình viết ra một chuỗi bước trung gian, thử nhiều hướng, tự kiểm tra rồi mới chốt. Trước đây, cách chính để AI giỏi hơn là làm mô hình to hơn và huấn luyện lâu hơn. Hướng mới bổ sung một núm vặn thứ hai: cho mô hình nghĩ lâu hơn ở từng câu hỏi.",
+        "Tháng 9/2024, OpenAI công bố mô hình o1 và báo cáo hiệu suất tăng đều đặn khi mô hình được dành thêm thời gian suy nghĩ. Trong đề thi toán AIME 2024, GPT-4o giải trung bình 12% số bài, còn o1 giải 74% với một lần trả lời và 83% khi lấy đồng thuận từ 64 lần. Cùng năm, nhóm Charlie Snell (UC Berkeley và Google DeepMind) cho thấy với các bài mà mô hình nhỏ đã có tỷ lệ đúng đáng kể, phân bổ thời gian suy nghĩ hợp lý có thể vượt một mô hình lớn gấp 14 lần với cùng tổng lượng tính toán.",
+        "Giới hạn: nghĩ lâu không phải lúc nào cũng tốt hơn. Nghiên cứu “Inverse Scaling in Test-Time Compute” năm 2025, có sự tham gia của các nhà nghiên cứu trong chương trình Anthropic Fellows, dựng các bài mà suy luận dài hơn lại làm độ chính xác giảm, chẳng hạn mô hình bị phân tâm bởi chi tiết thừa trong một bài đếm đơn giản. Snell và cộng sự cũng thấy lợi ích lớn nhất ở bài độ khó vừa phải; bài quá khó với mô hình nhỏ thì nghĩ thêm không cứu được. Ngoài ra, nghĩ lâu tốn thời gian và chi phí hơn."
+      ],
+      "example": {
+        "title": "Khi nào nên bật chế độ suy nghĩ",
+        "text": "Bạn cần so sánh ba gói vay mua nhà có lãi thả nổi, phí trả trước khác nhau: đây là bài nhiều bước, đáng để bật chế độ suy nghĩ và chờ thêm. Bạn chỉ cần dịch một câu chào hay hỏi thủ đô của Úc: chế độ nhanh là đủ, bật suy nghĩ chỉ tốn thêm thời gian và đôi khi còn làm mô hình “nghĩ quá” ra những giả định không cần thiết."
+      },
+      "takeaway": "Bài nhiều bước, cần tính toán hoặc lập luận thì cho AI thời gian nghĩ; câu hỏi tra cứu đơn giản thì hỏi nhanh. Như con người, AI cũng có lúc nên nghĩ kỹ và lúc nên thôi nghĩ.",
+      "link": "Bài số 2 cho thấy con người cũng vậy: khi băng thông tinh thần bị cái thiếu chiếm chỗ, ta suy luận kém đi rõ rệt.",
+      "sources": [
+        { "name": "OpenAI — Learning to reason with LLMs (2024)", "url": "https://openai.com/index/learning-to-reason-with-llms/" },
+        { "name": "Snell, Lee, Xu & Kumar (2024), Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Model Parameters — arXiv", "url": "https://arxiv.org/abs/2408.03314" },
+        { "name": "Inverse Scaling in Test-Time Compute (2025) — arXiv", "url": "https://arxiv.org/abs/2507.14417" },
+        { "name": "Anthropic Alignment Science Blog — Inverse Scaling in Test-Time Compute", "url": "https://alignment.anthropic.com/2025/inverse-scaling" }
+      ]
+    }
+  ]
+}
