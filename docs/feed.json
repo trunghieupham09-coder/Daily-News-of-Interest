@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-20",
+      "number": 40,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "deadweight-loss-of-christmas-gift-yield",
+          "title": "“Tổn thất vô ích của Giáng sinh”: lý thuyết cho rằng tặng quà làm thế giới nghèo đi",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "requested-gifts-giver-recipient-asymmetry",
+          "title": "Tại sao người nhận thích món quà họ tự xin, còn người tặng lại cứ muốn gây bất ngờ?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "earliest-sunset-not-on-solstice-equation-of-time",
+          "title": "Đông chí là ngày ngắn nhất năm, nhưng không phải ngày mặt trời lặn sớm nhất",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "monopsony-minimum-wage-employment",
+          "title": "Độc quyền mua lao động: khi ông chủ, chứ không phải thị trường, định ra lương của bạn",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "self-consistency-majority-vote-sampling",
+          "title": "Cách kiểm tra câu trả lời của AI: hỏi ba lần và tin vào điểm chung",
+          "category": "ai",
+          "kind": "tip"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "number": 39,
       "readMinutes": 8,
