@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-21",
+      "number": 41,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "pratfall-effect-competent-blunder-likability",
+          "title": "Tại sao người giỏi lỡ làm đổ cà phê lại được quý hơn?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "dollar-auction-all-pay-escalation",
+          "title": "Trò đấu giá tờ một đô: khi luật chơi khiến người thông minh trả giá gấp nhiều lần",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "llm-tokenization-letter-counting-strawberry",
+          "title": "AI không nhìn thấy chữ cái, nên từng đếm sai số chữ r trong “strawberry”",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "debt-snowball-vs-avalanche-small-wins",
+          "title": "Cách trả nhiều khoản nợ cùng lúc: chọn “quả cầu tuyết” hay “tuyết lở”",
+          "category": "econ",
+          "kind": "tip"
+        },
+        {
+          "id": "influenza-seasonality-cold-dry-air-humidity",
+          "title": "Tại sao cúm bùng lên vào mùa đông ở xứ lạnh, nhưng lại theo mùa mưa ở xứ nóng?",
+          "category": "society",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "number": 40,
       "readMinutes": 8,
