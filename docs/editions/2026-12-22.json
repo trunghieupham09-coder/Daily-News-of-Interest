@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-22",
+  "number": 42,
+  "intro": "Chào buổi sáng thứ Ba. Hôm nay có hai bài về mưa: một bài giải thích vì sao giá xe tăng vọt khi trời đổ mưa, một bài lần ra ai đứng sau mùi đất sau cơn mưa. Ba bài còn lại đều nói về chữ “đừng”: đừng nghĩ tới con gấu trắng, đừng ra lệnh cho AI bằng lời cấm, và đừng vội tin chỉ số son môi.",
+  "topics": [
+    {
+      "id": "surge-pricing-dynamic-pricing-supply-response",
+      "category": "econ",
+      "kind": "why",
+      "subcategory": "Kinh tế vi mô & định giá",
+      "title": "Tại sao trời vừa đổ mưa là giá gọi xe công nghệ tăng vọt?",
+      "hook": "Sáu giờ chiều, mưa ập xuống, bạn mở ứng dụng gọi xe và thấy cuốc quen thuộc 60 nghìn giờ thành 95 nghìn. Phản xạ đầu tiên là thấy bị “chặt chém” lúc khó khăn. Nhưng hãy thử tưởng tượng ứng dụng giữ nguyên giá 60 nghìn. Liệu bạn có về nhà sớm hơn không, hay chỉ đứng dưới mái hiên nhìn chữ “đang tìm tài xế” quay mãi?",
+      "body": [
+        "Cơ chế nằm ở hai phía của thị trường. Khi mưa, **cầu** (demand) tăng đột ngột vì người đi bộ, đi xe máy đều muốn gọi xe, còn **cung** lại giảm vì nhiều tài xế xe máy tạm nghỉ. Nếu giá đứng yên, số người muốn đi vượt xa số xe, và ứng dụng phải phân bổ bằng may rủi: ai bấm trước, ai đứng gần tài xế thì được. **Giá động** (surge pricing) làm hai việc cùng lúc: khiến một số người có chuyến không gấp chọn chờ hoặc đi cách khác, và kéo thêm tài xế ra đường vì cuốc xe đáng công hơn.",
+        "Bằng chứng nổi tiếng nhất đến từ một sự cố. Đêm giao thừa 2014 sang 2015 ở New York, thuật toán giá động của Uber bị lỗi trong 26 phút. Giá đứng yên, lượng yêu cầu tăng vọt, và chỉ khoảng 25% yêu cầu được đáp ứng, thời gian chờ cũng tăng mạnh. Ngược lại, trong buổi diễn của Ariana Grande tại Madison Square Garden, giá tăng kéo số tài xế tăng gần gấp đôi theo cầu, và gần như mọi yêu cầu đều có xe. Một nghiên cứu khác dùng dữ liệu giá động của Uber ở bốn thành phố Mỹ ước tính dịch vụ UberX tạo ra khoảng 6,8 tỷ đô thặng dư cho người dùng ở Mỹ năm 2015.",
+        "Phản biện cần nói rõ. Cả hai nghiên cứu trên đều có tác giả là nhân viên Uber và dùng dữ liệu Uber, nên cần đọc với sự thận trọng. Quan trọng hơn, người dùng thấy tăng giá lúc khó khăn là bất công: trong khảo sát kinh điển năm 1986 của Kahneman, Knetsch và Thaler, 82% người được hỏi cho rằng cửa hàng tăng giá xẻng xúc tuyết sau bão tuyết là không công bằng. Vì thế các nền tảng thường giới hạn mức tăng, và giá động cũng bị chỉ trích khi áp dụng trong thiên tai hay tình huống khẩn cấp."
+      ],
+      "example": {
+        "title": "Cuốc xe giờ tan tầm ngày mưa",
+        "text": "Giả sử (ước tính) trong 30 phút mưa lớn ở một quận, có 300 người gọi xe nhưng chỉ có 120 tài xế đang chạy. Giữ giá cũ, 180 người chờ mãi không có xe, kể cả người cần đi viện. Giá tăng 50% có thể khiến 80 người quyết định đợi tạnh mưa, và thêm 40 tài xế mặc áo mưa ra chạy. Không ai vui khi trả 95 nghìn, nhưng người thật sự cần đi thì có xe."
+      },
+      "takeaway": "Giá tăng khi mưa không chỉ để hút tiền bạn, mà để mua lại một chiếc xe còn trống. Nếu chuyến không gấp, chờ mưa ngớt 20 phút là bạn đang được trả tiền để kiên nhẫn.",
+      "link": "Bài số 5 kể phần còn lại của cơn mưa: thứ mùi bạn ngửi thấy khi đứng dưới mái hiên chờ xe thật ra do vi khuẩn trong đất tạo ra.",
+      "sources": [
+        {
+          "name": "Hall, Kendrick & Nosko (2015), The Effects of Uber's Surge Pricing: A Case Study — Uber Research",
+          "url": "https://www.uber.com/blog/research/the-effects-of-ubers-surge-pricing-a-case-study/"
+        },
+        {
+          "name": "Cohen, Hahn, Hall, Levitt & Metcalfe (2016), Using Big Data to Estimate Consumer Surplus: The Case of Uber — NBER Working Paper 22627",
+          "url": "https://www.nber.org/papers/w22627"
+        },
+        {
+          "name": "Kahneman, Knetsch & Thaler (1986), Fairness as a Constraint on Profit Seeking — American Economic Review",
+          "url": "https://eml.berkeley.edu/~saez/course131/Kahneman-FairnessConstraintProfit-1986.pdf"
+        },
+        {
+          "name": "Fortune — Uber's surge pricing is good for you, Uber study says",
+          "url": "https://fortune.com/2015/09/17/uber-surge-price-study/"
+        }
+      ]
+    },
+    {
+      "id": "ironic-process-thought-suppression-white-bear",
+      "category": "psych",
+      "kind": "theory",
+      "subcategory": "Nhận thức & thói quen",
+      "title": "Thuyết quá trình mỉa mai: vì sao càng cố đừng nghĩ tới, bạn càng nghĩ tới",
+      "hook": "Đêm trước buổi phỏng vấn, bạn tự nhủ: “Đừng nghĩ tới chuyện bị hỏi khó nữa, ngủ đi.” Mười phút sau, đầu bạn đã diễn tập xong ba câu hỏi hóc búa và một kịch bản bị từ chối. Bạn đang ăn kiêng và cấm mình nghĩ tới trà sữa, thế là hình ảnh ly trà sữa trân châu cứ hiện ra rõ nét. Vì sao lệnh “đừng” lại hoạt động như một lời mời?",
+      "body": [
+        "Nhà tâm lý học Daniel Wegner gọi đây là **quá trình mỉa mai** (ironic process). Theo ông, mỗi lần cố kiểm soát suy nghĩ, não chạy hai tiến trình. Tiến trình vận hành tìm những thứ khác để nghĩ. Tiến trình giám sát liên tục kiểm tra xem ý nghĩ bị cấm có quay lại không, và để kiểm tra thì nó phải giữ chính ý nghĩ đó trong đầu. Khi bạn mệt, căng thẳng hoặc bận việc khác, tiến trình vận hành yếu đi trước, còn tiến trình giám sát vẫn chạy, nên ý nghĩ bị cấm trồi lên mạnh hơn.",
+        "Bằng chứng gốc là thí nghiệm năm 1987 của Wegner và cộng sự, đăng trên Journal of Personality and Social Psychology. Người tham gia nói to mọi suy nghĩ trong 5 phút, được dặn đừng nghĩ tới con gấu trắng và rung chuông mỗi khi nó xuất hiện. Trung bình họ vẫn nghĩ tới con gấu hơn một lần mỗi phút. Sau đó, khi được phép nghĩ, nhóm từng bị cấm nghĩ tới gấu nhiều hơn nhóm được phép nghĩ từ đầu, gọi là hiệu ứng bật lại. Cũng trong nghiên cứu này, nhóm được cho một thứ cụ thể để nghĩ thay, một chiếc xe Volkswagen màu đỏ, gần như không bị bật lại.",
+        "Giới hạn: một bài tổng quan năm 2025 trên Psychonomic Bulletin & Review cho rằng ở người khỏe mạnh, việc đẩy lùi suy nghĩ có thể hiệu quả, và hiệu ứng bật lại trong đời thực chưa được chứng minh thuyết phục như trong phòng thí nghiệm. Lý thuyết này cũng chủ yếu được kiểm tra với những ý nghĩ trung tính như con gấu trắng, nên áp dụng nó cho lo âu hay ám ảnh cần thận trọng và nên có chuyên gia."
+      ],
+      "example": {
+        "title": "Ăn kiêng mà không cấm đoán",
+        "text": "Thay vì dán giấy “cấm trà sữa” lên tủ lạnh, bạn viết “3 giờ chiều: một ly trà gừng ấm và một quả chuối”. Lệnh cấm buộc não phải theo dõi trà sữa cả ngày. Lệnh thay thế cho não một thứ cụ thể để làm, giống chiếc Volkswagen đỏ trong thí nghiệm của Wegner."
+      },
+      "takeaway": "Đừng nói với não “đừng nghĩ tới X”. Hãy cho nó một chiếc Volkswagen đỏ, tức một việc cụ thể để nghĩ thay vào chỗ đó.",
+      "link": "Bài số 4 cho thấy AI cũng có phiên bản “con gấu trắng” của riêng nó: lệnh “đừng làm X” thường kém hiệu quả hơn lệnh “hãy làm Y”.",
+      "sources": [
+        {
+          "name": "Wegner, Schneider, Carter & White (1987), Paradoxical Effects of Thought Suppression — Journal of Personality and Social Psychology (PDF, Harvard)",
+          "url": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,&White%201987.pdf"
+        },
+        {
+          "name": "American Psychological Association, Monitor on Psychology — Suppressing the 'white bears' (2011)",
+          "url": "https://www.apa.org/monitor/2011/10/unwanted-thoughts"
+        },
+        {
+          "name": "Psychonomic Bulletin & Review (2025) — tổng quan về ức chế suy nghĩ",
+          "url": "https://link.springer.com/article/10.3758/s13423-025-02763-w"
+        }
+      ]
+    },
+    {
+      "id": "lipstick-effect-small-luxuries-recession",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Kinh tế vĩ mô & tiêu dùng",
+      "title": "Hiệu ứng son môi: giả thuyết rằng kinh tế càng xấu, người ta càng mua xa xỉ nhỏ",
+      "hook": "Năm nay thưởng Tết teo tóp, kế hoạch đổi xe máy hoãn lại, chuyến du lịch Nhật Bản thành chuyến Đà Lạt. Thế nhưng giỏ hàng online vẫn có một thỏi son đắt tiền, một chai nước hoa nhỏ, một ly cà phê specialty. Bạn tự hỏi mình có tiêu hoang không. Có một giả thuyết cho rằng bạn chỉ đang làm đúng điều hàng triệu người làm mỗi khi kinh tế đi xuống.",
+      "body": [
+        "**Hiệu ứng son môi** (lipstick effect) là giả thuyết cho rằng khi suy thoái, người tiêu dùng cắt các món xa xỉ lớn như xe, nhà, du lịch, nhưng lại chi nhiều hơn cho những món xa xỉ nhỏ, giá vừa phải, mang lại cảm giác dễ chịu hoặc giúp mình trông khá hơn. Cơ chế được đề xuất là sự thay thế: khi món lớn ngoài tầm với, một món nhỏ vẫn cho người mua cảm giác tự thưởng và giữ được hình ảnh bản thân, với giá rẻ hơn nhiều.",
+        "Thuật ngữ “chỉ số son môi” được gắn với Leonard Lauder, chủ tịch Estée Lauder, người nói doanh số son của công ty tăng sau cú sốc năm 2001. Bằng chứng thực nghiệm đáng kể nhất là nghiên cứu năm 2012 của Sarah Hill và cộng sự trên Journal of Personality and Social Psychology: qua bốn thí nghiệm, những gợi ý về suy thoái làm phụ nữ muốn mua mỹ phẩm và quần áo giúp tăng sức hút hơn, nhưng không tăng với các món làm đẹp giá rẻ bị đánh giá là kém hiệu quả. Các tác giả giải thích bằng tâm lý tiến hóa, liên quan tới việc chọn bạn đời.",
+        "Phản biện khá mạnh. NPR năm 2009 dẫn The Economist cho rằng dữ liệu bán son trong lịch sử quá rời rạc để chứng minh hiệu ứng này. Tệ hơn, trong cuộc Đại suy thoái năm 2009, doanh số son lại giảm chứ không tăng, và sau này chính Leonard Lauder cũng nói sơn móng tay mới là chỉ báo tốt hơn. Vì vậy hiệu ứng son môi nên được hiểu là một giả thuyết về hành vi tự thưởng nhỏ, không phải một chỉ báo kinh tế đáng tin để dự báo suy thoái."
+      ],
+      "example": {
+        "title": "Ngân sách tháng khó khăn",
+        "text": "Một nhân viên văn phòng (ước tính) cắt khoản 15 triệu dự định cho chuyến du lịch, nhưng chi thêm 400 nghìn mỗi tháng cho son, cà phê ngon và một bộ phim. Trên giấy, tổng chi tiêu giảm mạnh. Nhưng nếu hàng nghìn người cùng làm thế, các thương hiệu bán “xa xỉ vừa túi tiền” có thể thấy doanh số ổn định trong khi hãng xe và hãng lữ hành gặp khó."
+      },
+      "takeaway": "Tự thưởng nhỏ khi kinh tế khó là chuyện bình thường, chỉ cần nó nằm trong ngân sách. Còn nếu ai đó dùng doanh số son môi để dự báo suy thoái, bạn cứ mỉm cười cho qua.",
+      "link": "Bài số 1 cũng nói về việc người tiêu dùng phản ứng với giá theo hoàn cảnh: cùng một cuốc xe, ngày mưa và ngày nắng là hai món hàng khác nhau.",
+      "sources": [
+        {
+          "name": "Hill, Rodeheffer, Griskevicius, Durante & White (2012), Boosting Beauty in an Economic Decline: Mating, Spending, and the Lipstick Effect — JPSP (PDF)",
+          "url": "https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2018-10/Lipstick_JPSP_2012.pdf"
+        },
+        {
+          "name": "NPR (2009) — 'Lipstick Index' Glosses Over Spotty Data",
+          "url": "https://www.npr.org/2009/01/27/99898915/lipstick-index-glosses-over-spotty-data"
+        },
+        {
+          "name": "Wikipedia — Lipstick index (nguồn thứ hai, tổng hợp số liệu 2009 và phát biểu sau này của Leonard Lauder)",
+          "url": "https://en.wikipedia.org/wiki/Lipstick_index"
+        }
+      ]
+    },
+    {
+      "id": "ai-positive-instructions-vs-negation",
+      "category": "ai",
+      "kind": "tip",
+      "subcategory": "Mẹo dùng AI",
+      "title": "Cách ra lệnh cho AI: nói điều bạn muốn, thay vì chỉ liệt kê điều cấm",
+      "hook": "Bạn nhờ AI viết email cho khách và dặn kỹ: “Đừng dài dòng, đừng dùng gạch đầu dòng, đừng sến.” Kết quả trả về vẫn có ba gạch đầu dòng và câu mở “Kính gửi Quý khách thân mến”. Bạn bực mình nghĩ AI không chịu nghe. Nhưng có thể vấn đề không nằm ở việc nó không nghe, mà ở việc bạn chỉ nói cho nó biết điều không muốn.",
+      "body": [
+        "Mẹo này hiệu quả vì một **lệnh phủ định** (negative instruction) chỉ loại bớt một khả năng, còn hàng trăm khả năng khác vẫn mở, và mô hình phải đoán bạn muốn gì. Một **chỉ dẫn tích cực** cho nó một đích cụ thể. Ngoài ra, mô hình ngôn ngữ tạo văn bản bằng cách dự đoán từ tiếp theo dựa trên ngữ cảnh, nên việc nhắc tới “gạch đầu dòng” vẫn đưa khái niệm đó vào ngữ cảnh. Nghiên cứu năm 2022 của Jang, Ye và Seo với chín tác vụ cho thấy khi câu lệnh chứa phủ định, các mô hình như GPT-3 và OPT càng lớn lại càng làm kém, ngược với quy luật thường thấy.",
+        "Các bước, theo hướng dẫn chính thức của Anthropic: một là đổi mỗi lệnh cấm thành mô tả điều bạn muốn. Thay “đừng dùng markdown” bằng “viết thành các đoạn văn liền mạch”. Hai là giải thích lý do. Thay “không bao giờ dùng dấu ba chấm” bằng “văn bản sẽ được đọc bằng giọng máy, mà máy không biết đọc dấu ba chấm”. Có lý do, mô hình tự suy ra cả những trường hợp bạn chưa kể. Ba là viết lời nhắc theo đúng phong cách bạn muốn nhận lại: muốn văn xuôi thì đừng viết lời nhắc toàn gạch đầu dòng.",
+        "Lỗi thường gặp: biến mẹo thành giáo điều và xóa hết mọi lệnh cấm. Có những ranh giới cứng nên nói thẳng, như “không đưa số điện thoại khách hàng vào bản tóm tắt”, tốt nhất kèm lý do. Lỗi thứ hai là mô tả tích cực nhưng mơ hồ, kiểu “viết cho hay”, cũng chẳng hơn lệnh cấm. Cũng cần biết rằng các mô hình mới đã xử lý phủ định tốt hơn nhiều so với năm 2022, nên mẹo này giúp tăng độ ổn định, không phải câu thần chú."
+      ],
+      "example": {
+        "title": "Viết lại lời nhắc email cho khách",
+        "text": "Trước: “Đừng dài dòng, đừng dùng gạch đầu dòng, đừng sến.” Sau: “Viết email khoảng 120 chữ, gồm ba đoạn văn ngắn, giọng lịch sự như nói chuyện với một đối tác quen. Đoạn một xác nhận đơn hàng, đoạn hai báo ngày giao, đoạn ba mời khách hỏi thêm. Khách đọc trên điện thoại nên cần ngắn gọn.” Lời nhắc thứ hai dài hơn nhưng cho AI biết chính xác đích đến."
+      },
+      "takeaway": "Mỗi lần định gõ chữ “đừng” cho AI, hãy dừng lại và viết ra điều bạn thực sự muốn thấy. Bạn sẽ ngạc nhiên vì nó nghe lời tới mức nào.",
+      "link": "Bài số 2 giải thích phiên bản con người của chuyện này: càng tự dặn “đừng nghĩ tới con gấu trắng”, con gấu càng hiện ra.",
+      "sources": [
+        {
+          "name": "Anthropic — Prompting best practices (Claude Platform Docs)",
+          "url": "https://platform.claude.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        },
+        {
+          "name": "Jang, Ye & Seo (2022), Can Large Language Models Truly Understand Prompts? A Case Study with Negated Prompts — arXiv",
+          "url": "https://arxiv.org/abs/2209.12711"
+        },
+        {
+          "name": "Proceedings of Machine Learning Research, vol. 203 — bản hội thảo của nghiên cứu trên",
+          "url": "https://proceedings.mlr.press/v203/jang23a.html"
+        }
+      ]
+    },
+    {
+      "id": "petrichor-geosmin-streptomyces-rain-smell",
+      "category": "society",
+      "kind": "fact",
+      "subcategory": "Khoa học đời thường",
+      "title": "Mùi mưa đầu mùa thật ra do vi khuẩn trong đất tạo ra, và mũi bạn cực nhạy với nó",
+      "hook": "Cơn mưa đầu mùa rơi xuống mặt sân khô, và trước khi kịp ướt áo bạn đã ngửi thấy một mùi đất ngai ngái rất dễ chịu. Nhiều người gọi là “mùi mưa”. Nhưng nước mưa gần như không có mùi gì. Vậy thứ bạn đang hít vào là gì, và ai đã tạo ra nó?",
+      "body": [
+        "Mùi này có tên khoa học là **petrichor**, do hai nhà khoa học Úc Isabel Bear và Richard Thomas đặt ra trong một bài báo trên tạp chí Nature những năm 1960. Thành phần chính tạo nên mùi đất là **geosmin**, một hợp chất do vi khuẩn trong đất, chủ yếu thuộc chi Streptomyces, sinh ra. Khi trời khô, geosmin và các loại dầu do cây tiết ra tích lại trong đất và trên bề mặt đá. Khi những hạt mưa đầu tiên rơi xuống, chúng được đẩy vào không khí.",
+        "Cơ chế đưa mùi vào không khí được nhóm của Cullen Buie tại MIT ghi lại năm 2015 bằng camera tốc độ cao, qua khoảng 600 thí nghiệm trên 28 loại bề mặt. Khi giọt mưa chạm vào bề mặt xốp như đất, các bọt khí nhỏ hình thành bên trong giọt nước, nổi lên và vỡ ra, bắn các hạt li ti vào không khí như bọt rượu sâm panh. Mưa nhẹ và vừa tạo ra nhiều hạt hơn mưa to, vì giọt mưa lớn rơi quá nhanh, bọt không kịp hình thành. Mũi người rất nhạy với geosmin: ngưỡng phát hiện trong nước chỉ vài nanogam mỗi lít, và một nghiên cứu năm 2024 đã tìm ra thụ thể khứu giác OR11A1 chuyên bắt mùi này.",
+        "Vì sao vi khuẩn lại tạo ra mùi này? Một nghiên cứu năm 2020 trên Nature Microbiology đưa ra câu trả lời: geosmin là mồi nhử bọ đuôi bật (springtail), loài côn trùng nhỏ sống trong đất. Chúng bị mùi hấp dẫn, ăn vi khuẩn và mang bào tử đi xa, giúp vi khuẩn phát tán. Giới hạn cần biết: đây mới là lời giải thích cho một chức năng của geosmin, chưa trả lời được vì sao con người lại thấy mùi này dễ chịu. Giả thuyết tiến hóa rằng tổ tiên ta dùng nó để tìm nước vẫn chỉ là suy đoán."
+      ],
+      "example": {
+        "title": "Nước máy có mùi đất sau mùa mưa",
+        "text": "Có những lúc nước máy hoặc cá nước ngọt như cá chép, cá trắm có mùi bùn đất. Thủ phạm thường cũng là geosmin, sinh ra từ vi khuẩn và tảo trong nguồn nước. Lượng chất này rất nhỏ, thường không gây hại, nhưng vì mũi người cực nhạy nên bạn vẫn ngửi thấy. Mẹo của người nội trợ là dùng gừng, giấm hoặc chanh khi chế biến cá để át mùi."
+      },
+      "takeaway": "Lần tới ngửi thấy mùi mưa đầu mùa, bạn có thể nói với người bên cạnh rằng đó là mùi của vi khuẩn đang quảng cáo cho côn trùng. Thơ mộng giảm một chút, kiến thức tăng một chút.",
+      "link": "Bài số 1 cho thấy cơn mưa ấy còn làm một việc khác: đẩy giá xe công nghệ lên ngay khi bạn ngửi thấy mùi đất.",
+      "sources": [
+        {
+          "name": "MIT News (2015) — Rainfall can release aerosols, study finds",
+          "url": "https://news.mit.edu/2015/rainfall-can-release-aerosols-0114"
+        },
+        {
+          "name": "John Innes Centre (2020) — Research unearths the science behind the smell of spring (Becher et al., Nature Microbiology)",
+          "url": "https://www.jic.ac.uk/press-release/research-unearths-the-science-behind-the-smell-of-spri"
+        },
+        {
+          "name": "Smithsonian Magazine — What Makes Rain Smell So Good?",
+          "url": "https://www.smithsonianmag.com/science-nature/what-makes-rain-smell-so-good-13806085/"
+        },
+        {
+          "name": "PMC (2024) — nghiên cứu về thụ thể khứu giác người OR11A1 nhận biết geosmin",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11261619/"
+        }
+      ]
+    }
+  ]
+}

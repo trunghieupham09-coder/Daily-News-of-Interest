@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-22",
+      "number": 42,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "surge-pricing-dynamic-pricing-supply-response",
+          "title": "Tại sao trời vừa đổ mưa là giá gọi xe công nghệ tăng vọt?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "ironic-process-thought-suppression-white-bear",
+          "title": "Thuyết quá trình mỉa mai: vì sao càng cố đừng nghĩ tới, bạn càng nghĩ tới",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "lipstick-effect-small-luxuries-recession",
+          "title": "Hiệu ứng son môi: giả thuyết rằng kinh tế càng xấu, người ta càng mua xa xỉ nhỏ",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "ai-positive-instructions-vs-negation",
+          "title": "Cách ra lệnh cho AI: nói điều bạn muốn, thay vì chỉ liệt kê điều cấm",
+          "category": "ai",
+          "kind": "tip"
+        },
+        {
+          "id": "petrichor-geosmin-streptomyces-rain-smell",
+          "title": "Mùi mưa đầu mùa thật ra do vi khuẩn trong đất tạo ra, và mũi bạn cực nhạy với nó",
+          "category": "society",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "number": 41,
       "readMinutes": 8,
