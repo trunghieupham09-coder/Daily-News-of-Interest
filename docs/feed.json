@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-23",
+      "number": 43,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "gamblers-fallacy-negative-autocorrelation-decisions",
+          "title": "Ngụy biện con bạc: vì sao bạn tin đồng xu “nợ” mình một lần ngửa",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "black-monday-1987-portfolio-insurance-feedback",
+          "title": "Ngày 19/10/1987, chỉ số Dow Jones mất 22,6% trong một ngày, và thủ phạm bị nghi là một loại bảo hiểm",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "reindeer-tapetum-blue-winter-eye-pressure",
+          "title": "Tại sao mắt tuần lộc đổi từ màu vàng sang xanh khi vào mùa đông?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "modern-portfolio-theory-diversification-correlation",
+          "title": "Lý thuyết danh mục hiện đại: vì sao gộp hai thứ rủi ro lại có thể bớt rủi ro",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "meta-prompting-ai-rewrites-own-prompt",
+          "title": "Cách nhờ AI viết lại chính câu lệnh của bạn trước khi giao việc",
+          "category": "ai",
+          "kind": "tip"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "number": 42,
       "readMinutes": 8,

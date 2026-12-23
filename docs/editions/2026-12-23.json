@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-23",
+  "number": 43,
+  "intro": "Chào buổi sáng thứ Tư, còn hai ngày nữa là Giáng sinh. Số hôm nay xoay quanh chuyện may rủi và cái giá phải trả: vì sao bạn tin đồng xu “nợ” mình một lần ngửa, một ngày phố Wall mất gần một phần tư giá trị, và cả đôi mắt tuần lộc chấp nhận nhìn mờ để khỏi mù trong đêm dài.",
+  "topics": [
+    {
+      "id": "gamblers-fallacy-negative-autocorrelation-decisions",
+      "category": "psych",
+      "kind": "concept",
+      "subcategory": "Thiên kiến nhận thức",
+      "title": "Ngụy biện con bạc: vì sao bạn tin đồng xu “nợ” mình một lần ngửa",
+      "hook": "Bạn tung đồng xu năm lần, cả năm lần đều sấp. Lần thứ sáu, một giọng nói trong đầu bảo: “Lần này phải ngửa rồi chứ.” Đồng xu không có trí nhớ, không biết xấu hổ, cũng không có sổ nợ. Vậy mà cùng giọng nói đó đang lặng lẽ chen vào quyết định của cả thẩm phán lẫn nhân viên ngân hàng.",
+      "body": [
+        "Định nghĩa bằng lời thường: **ngụy biện con bạc** (gambler's fallacy) là niềm tin rằng sau một chuỗi kết quả giống nhau, kết quả ngược lại “đến lượt” phải xảy ra, dù các lần thử hoàn toàn độc lập. Gốc rễ là cái Tversky và Kahneman năm 1971 gọi đùa là **niềm tin vào luật số nhỏ** (law of small numbers): ta kỳ vọng một mẫu nhỏ cũng phải trông giống tỷ lệ chung, nên chuỗi năm lần sấp trông “sai”, và não tìm cách sửa nó bằng một lần ngửa.",
+        "Ví dụ kinh điển là đêm 18/8/1913 ở sòng Monte Carlo: bi rơi vào ô đen 26 lần liên tiếp, và nhiều người thua đậm vì liên tục đặt cược vào đỏ. Bằng chứng mới hơn mới đáng lo. Nghiên cứu của Chen, Moskowitz và Shue (2016) cho thấy thẩm phán tị nạn ở Mỹ có khả năng bác đơn cao hơn 3,3 điểm phần trăm nếu vừa chấp thuận đơn trước. Nhân viên tín dụng trong một thí nghiệm ở Ấn Độ ít duyệt khoản vay hơn 8 điểm phần trăm sau khi vừa duyệt một khoản. Trọng tài bóng chày ít gọi strike hơn 1,5 điểm phần trăm nếu cú trước vừa là strike.",
+        "Giới hạn cần biết: thiên kiến này mạnh nhất khi người ra quyết định ít kinh nghiệm và khi không có động lực chính xác. Cùng thí nghiệm ở Ấn Độ, khi nhân viên được thưởng theo độ chính xác, độ lệch giảm rõ rệt. Cũng cần phân biệt: nếu các lần thử không độc lập, như rút bài không hoàn lại, thì xác suất thật sự thay đổi và đó không phải ngụy biện."
+      ],
+      "example": {
+        "title": "Vé số và hồ sơ xin việc",
+        "text": "Một người mua vé số thấy cặp số cuối “lâu rồi chưa ra” nên dồn tiền vào nó. Máy quay số không nhớ gì về tuần trước, nên cơ hội vẫn y nguyên. Phiên bản công sở còn khó thấy hơn: một người tuyển dụng vừa duyệt ba hồ sơ tốt liên tiếp có thể vô thức khắt khe hơn với hồ sơ thứ tư, chỉ vì “không lẽ lại thêm một người giỏi nữa”."
+      },
+      "takeaway": "Trước khi quyết định, hỏi mình: lần này có thật sự phụ thuộc lần trước không? Nếu không, đồng xu không nợ bạn gì cả, và ứng viên tiếp theo cũng vậy.",
+      "link": "Muốn thấy nhà đầu tư chống lại may rủi đúng cách thay vì đoán chuỗi, đọc bài số 4 về đa dạng hóa.",
+      "sources": [
+        { "name": "NBER Digest — The Gambler's Fallacy (Chen, Moskowitz, Shue)", "url": "https://www.nber.org/digest/jun16/gamblers-fallacy" },
+        { "name": "NBER Working Paper 22026 — Decision-Making under the Gambler's Fallacy", "url": "https://www.nber.org/papers/w22026" },
+        { "name": "Chicago Booth Review — What's Next, Heads or Tails?", "url": "https://www.chicagobooth.edu/review/whats-next-heads-or-tails" },
+        { "name": "Wikipedia — Gambler's fallacy", "url": "https://en.wikipedia.org/wiki/Gambler%27s_fallacy" }
+      ]
+    },
+    {
+      "id": "black-monday-1987-portfolio-insurance-feedback",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Lịch sử kinh tế",
+      "title": "Ngày 19/10/1987, chỉ số Dow Jones mất 22,6% trong một ngày, và thủ phạm bị nghi là một loại bảo hiểm",
+      "hook": "Sáng thứ Hai, bạn mở tài khoản chứng khoán, thấy cứ 100 triệu thì chiều về chỉ còn khoảng 77 triệu. Không chiến tranh, không ngân hàng nào sụp. Đó là “Thứ Hai Đen tối” năm 1987, và điều trớ trêu nhất là thứ khiến nhiều quỹ bán tháo lại được thiết kế để bảo vệ họ khỏi thua lỗ.",
+      "body": [
+        "Ngày 19/10/1987, chỉ số Dow Jones giảm 22,6%, đến nay vẫn là mức giảm theo phần trăm lớn nhất trong một ngày của chỉ số này. Cục Dự trữ Liên bang Mỹ (Fed) gọi đây là cuộc khủng hoảng tài chính toàn cầu đầu tiên của thời hiện đại, vì cú sốc lan qua các thị trường từ Hồng Kông, London tới New York.",
+        "Nghi phạm chính là **bảo hiểm danh mục** (portfolio insurance): chiến lược tự động bán hợp đồng tương lai chỉ số chứng khoán khi thị trường giảm, để chặn đà lỗ giống như mua một quyền chọn bán. Một quỹ làm vậy thì vô hại. Khi rất nhiều quỹ cùng dùng một quy tắc, ta có **vòng lặp phản hồi** (feedback loop): giá giảm kích hoạt lệnh bán, lệnh bán đẩy giá giảm tiếp, rồi kích hoạt thêm lệnh bán. Ủy ban Brady do chính phủ Mỹ lập sau đó kết luận chiến lược này đã thổi bùng cú sập.",
+        "Phản biện: các nhà kinh tế của Fed lưu ý bằng chứng phần lớn là gián tiếp, và riêng bảo hiểm danh mục không giải thích hết quy mô cú sập. Thị trường trước đó đã tăng mạnh, lãi suất đang lên, và nhà đầu tư lo ngại thâm hụt thương mại. Di sản rõ nhất là hai thứ: năm 1988 Mỹ đưa vào **cơ chế ngắt mạch** (circuit breaker) tạm dừng giao dịch khi giảm quá sâu, và ngày 20/10 Chủ tịch Fed Alan Greenspan tuyên bố sẵn sàng cung cấp thanh khoản, một tiền lệ cho cách xử lý khủng hoảng về sau."
+      ],
+      "example": {
+        "title": "Lệnh cắt lỗ tự động trên sàn Việt Nam",
+        "text": "Nhiều ứng dụng chứng khoán cho phép đặt lệnh cắt lỗ tự động, ví dụ bán khi cổ phiếu giảm 7%. Với một người, đó là kỷ luật tốt. Nhưng nếu hàng nghìn tài khoản cùng đặt mốc quanh một vùng giá, hoặc cùng bị gọi ký quỹ một lúc, một phiên giảm có thể tự khuếch đại. Sàn HOSE giới hạn biên độ giá mỗi phiên ở mức 7%, một kiểu phanh giống tinh thần ngắt mạch."
+      },
+      "takeaway": "Một chiếc dù an toàn cho một người có thể thành dây kéo cả đám xuống khi ai cũng bung dù cùng lúc. Trước khi dùng một chiến lược, hỏi: nếu mọi người cùng làm thế thì sao?",
+      "link": "Cú sập 1987 cũng là lời nhắc rằng khi hoảng loạn, mọi tài sản có xu hướng rơi cùng nhau, giới hạn chính của bài số 4.",
+      "sources": [
+        { "name": "Federal Reserve History — Stock Market Crash of 1987", "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987" },
+        { "name": "Federal Reserve Board — A Brief History of the 1987 Stock Market Crash (Carlson, 2007)", "url": "https://www.federalreserve.gov/pubs/feds/2007/200713/" },
+        { "name": "Corporate Finance Institute — Black Monday", "url": "https://corporatefinanceinstitute.com/resources/equities/black-Monday/" }
+      ]
+    },
+    {
+      "id": "reindeer-tapetum-blue-winter-eye-pressure",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Khoa học",
+      "title": "Tại sao mắt tuần lộc đổi từ màu vàng sang xanh khi vào mùa đông?",
+      "hook": "Những chú tuần lộc kéo xe ông già Noel có một bí mật mà thiệp Giáng sinh chưa từng vẽ: mùa hè, ánh đèn rọi vào mắt chúng phản lại màu vàng kim, còn giữa mùa đông Bắc Cực thì phản lại màu xanh lam. Không phải đổi kính áp tròng theo mùa. Đó là một cuộc đổi chác có tính toán.",
+      "body": [
+        "Phía sau võng mạc của tuần lộc, như nhiều loài thú hoạt động trong bóng tối, có một lớp phản quang gọi là **tapetum lucidum**. Lớp này hắt ánh sáng lọt qua võng mạc quay lại một lần nữa, cho tế bào cảm quang cơ hội thứ hai để bắt photon. Năm 2013, nhóm của Karl-Arne Stokkan (Na Uy) và Glen Jeffery (UCL) công bố trên Proceedings of the Royal Society B rằng màu của lớp này đổi theo mùa, lần đầu tiên hiện tượng đó được ghi nhận ở động vật có vú.",
+        "Cơ chế được đề xuất như sau. Mùa đông Bắc Cực gần như tối suốt nhiều tuần, đồng tử tuần lộc giãn liên tục, cản đường thoát của dịch trong mắt. **Áp suất nội nhãn** tăng, ép các sợi collagen trong tapetum xích lại gần nhau. Khoảng cách sợi hẹp hơn khiến lớp này phản xạ ánh sáng bước sóng ngắn, tức màu xanh. Đo đạc cho thấy tapetum màu xanh hắt ra ngoài ít hơn khoảng 50% ánh sáng so với tapetum vàng, nghĩa là nhiều ánh sáng bị giữ lại và tán xạ bên trong mắt, làm võng mạc nhạy sáng hơn đáng kể.",
+        "Cái giá phải trả là độ nét. Ánh sáng tán xạ khắp nơi giúp thấy được bóng sói trong hoàng hôn kéo dài, nhưng hình ảnh mờ hơn. Với tuần lộc, phát hiện kẻ săn mồi quan trọng hơn đọc chi tiết. Giới hạn của câu chuyện: một số nhà khoa học chưa đồng ý rằng áp suất là lời giải thích đầy đủ, và con số “nhạy hơn 1.000 lần” hay được báo chí nhắc lại không có trong tóm tắt bài gốc, vốn chỉ nói độ nhạy võng mạc tăng đáng kể."
+      ],
+      "example": {
+        "title": "Camera điện thoại chụp đêm",
+        "text": "Chế độ chụp đêm trên điện thoại cũng chọn đúng phép đổi chác đó: kéo dài thời gian phơi sáng và tăng độ nhạy để thu nhiều ánh sáng hơn, đổi lại ảnh dễ nhòe và nhiễu hạt. Bạn chụp được bữa tiệc Giáng sinh trong phòng tối, nhưng đừng mong đọc rõ chữ trên tấm thiệp treo cây thông."
+      },
+      "takeaway": "Không có đôi mắt nào vừa nhạy nhất vừa nét nhất. Lần tới chụp ảnh đêm bị nhòe, bạn có thể bào chữa rằng điện thoại đang nhìn như tuần lộc.",
+      "link": "Phép đổi chác giữa được và mất này cũng là chủ đề của bài số 4: trong đầu tư, gần như mọi thứ đều có giá, trừ một ngoại lệ hiếm hoi.",
+      "sources": [
+        { "name": "PubMed — Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer (Proc R Soc B, 2013)", "url": "https://pubmed.ncbi.nlm.nih.gov/24174115/" },
+        { "name": "National Geographic — Why are reindeer eyes golden in summer but blue in winter?", "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter" },
+        { "name": "UCL News — How reindeer eyes transform in winter to give them twilight vision", "url": "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision" }
+      ]
+    },
+    {
+      "id": "modern-portfolio-theory-diversification-correlation",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Tài chính cá nhân & đầu tư",
+      "title": "Lý thuyết danh mục hiện đại: vì sao gộp hai thứ rủi ro lại có thể bớt rủi ro",
+      "hook": "Một người bán áo mưa và một người bán kem, mỗi người đều có thu nhập bấp bênh theo thời tiết. Nếu hai người góp chung vốn và chia đôi lãi, năm mưa nhiều hay năm nắng gắt thì túi tiền chung vẫn khá đều. Không ai trong hai người giỏi lên, vậy mà rủi ro chung lại nhỏ hơn rủi ro của từng người.",
+      "body": [
+        "Định nghĩa bằng lời thường: **lý thuyết danh mục hiện đại** (modern portfolio theory) nói rằng rủi ro của cả danh mục không phải là trung bình rủi ro của từng khoản, mà còn phụ thuộc vào việc các khoản **tương quan** (correlation) với nhau thế nào. Khi hai tài sản không lên xuống cùng lúc, lúc cái này giảm cái kia có thể đứng yên hoặc tăng, nên dao động tổng thể nhỏ hơn mà lợi nhuận kỳ vọng không nhất thiết giảm.",
+        "Ý tưởng này đến từ bài báo “Portfolio Selection” năm 1952 của Harry Markowitz, công trình giúp ông nhận giải Nobel Kinh tế năm 1990. Lý thuyết tách rủi ro làm hai loại: rủi ro riêng của từng công ty, như một nhà máy cháy hay một CEO bê bối, có thể giảm bằng cách nắm nhiều cổ phiếu; còn **rủi ro hệ thống** của cả thị trường, như suy thoái hay lãi suất tăng, thì không đa dạng hóa được. Câu “đa dạng hóa là bữa trưa miễn phí duy nhất” thường được gán cho Markowitz, nhưng câu này không hề có trong bài báo năm 1952 của ông.",
+        "Giới hạn quan trọng nhất: tương quan không cố định. Phân tích của Morningstar sau năm 2008 cho thấy tương quan giữa các nhóm tài sản cao hơn hẳn so với trước khủng hoảng, nghĩa là lúc bạn cần đa dạng hóa nhất thì nó yếu nhất. AQR phản biện rằng đa dạng hóa không chết, chỉ cần đa dạng theo nhiều yếu tố hơn chứ không chỉ theo loại tài sản. Thêm nữa, mô hình cần ước lượng lợi nhuận và rủi ro tương lai, mà những con số đó rất khó đoán đúng."
+      ],
+      "example": {
+        "title": "Tiền tiết kiệm của một người làm văn phòng",
+        "text": "Giả sử (ước tính) bạn làm ở một công ty bất động sản, nhận lương từ đó, và dồn toàn bộ 200 triệu tiết kiệm vào chính cổ phiếu công ty và một căn hộ đầu tư. Thị trường nhà đất đóng băng là cả lương thưởng, cổ phiếu lẫn căn hộ cùng lao dốc. Chia số tiền đó ra gửi tiết kiệm, chứng chỉ quỹ chỉ số và một ít vàng không làm bạn giàu nhanh hơn, nhưng giúp một cú sốc không đánh trúng mọi chỗ cùng lúc."
+      },
+      "takeaway": "Đừng chỉ hỏi khoản đầu tư này lời bao nhiêu, hãy hỏi nó có rơi cùng lúc với những thứ bạn đang có không. Giỏ trứng tốt cần những quả trứng không vỡ cùng nhau.",
+      "link": "Bài số 2 cho thấy giới hạn này rõ nhất: ngày 19/10/1987, gần như mọi thị trường cổ phiếu lớn cùng rơi một lúc.",
+      "sources": [
+        { "name": "UBS Nobel Perspectives — What is Modern Portfolio Theory?", "url": "https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/nobel-perspectives/laureates/financial-economics/what-is-modern-portfolio-theory.html" },
+        { "name": "Morningstar — Correlations Climb in Wake of Crisis", "url": "https://my.morningstar.com/my/news/115608/correlations-climb-in-wake-of-crisis.aspx" },
+        { "name": "AQR — The Death of Diversification Has Been Greatly Exaggerated", "url": "https://www.aqr.com/Insights/Research/Journal-Article/The-Death-of-Diversification-Has-Been-Greatly-Exaggerated" },
+        { "name": "Morningstar — Unconventional wisdom: The only free lunch in investing?", "url": "https://www.morningstar.com.au/personal-finance/unconventional-wisdom-only-free-lunch-investng" }
+      ]
+    },
+    {
+      "id": "meta-prompting-ai-rewrites-own-prompt",
+      "category": "ai",
+      "kind": "tip",
+      "subcategory": "Mẹo dùng AI",
+      "title": "Cách nhờ AI viết lại chính câu lệnh của bạn trước khi giao việc",
+      "hook": "Bạn gõ “viết giúp email xin nghỉ phép”, nhận về một bức thư trang trọng như công văn gửi bộ. Sửa đi sửa lại năm lượt, bạn bắt đầu nghi AI cố tình không hiểu. Có một lối tắt ít người dùng: đừng sửa câu trả lời, hãy nhờ chính AI sửa câu hỏi.",
+      "body": [
+        "Vì sao hiệu quả: mô hình ngôn ngữ đã đọc vô số ví dụ về cách mô tả một nhiệm vụ rõ ràng, nên nó thường giỏi phát hiện câu lệnh của bạn thiếu gì: đối tượng đọc, giọng văn, độ dài, định dạng. Năm 2022, nhóm nghiên cứu bài “Large Language Models Are Human-Level Prompt Engineers” để mô hình tự đề xuất và chấm điểm câu lệnh. Nó tìm ra câu “Let's work this out in a step by step way to be sure we have the right answer”, đạt 82,0% trên bộ toán MultiArith so với 78,7% của câu “Let's think step by step” do con người nghĩ ra. Anthropic cũng đưa cách làm này thành công cụ **prompt improver** trong bảng điều khiển dành cho nhà phát triển.",
+        "Các bước: một, viết nháp câu lệnh như thường lệ, kèm mục đích thật (“để gửi sếp, sếp thích ngắn”). Hai, nhờ AI: “Đừng làm nhiệm vụ vội. Hãy chỉ ra câu lệnh này còn mơ hồ ở đâu, hỏi tôi tối đa ba câu, rồi viết lại thành một câu lệnh hoàn chỉnh.” Ba, trả lời các câu hỏi và chạy câu lệnh mới trên hai, ba ví dụ thật. Bốn, lưu phiên bản tốt nhất làm **mẫu câu lệnh** (prompt template) để lần sau chỉ thay phần nội dung.",
+        "Lỗi thường gặp: chấp nhận ngay một câu lệnh dài gấp năm lần mà không thử, vì dài không có nghĩa là tốt hơn. Thứ hai, tin vào “câu thần chú”: con số 82,0% ở trên đo trên một mô hình đời cũ, và mức chênh với mô hình hiện nay có thể nhỏ hơn nhiều. Thứ ba, quên rằng AI chỉ biết điều bạn kể; nếu bạn không nói sếp ghét chữ “kính gửi”, câu lệnh được tối ưu cũng không biết."
+      ],
+      "example": {
+        "title": "Từ một dòng thành một bản giao việc",
+        "text": "Câu nháp “tóm tắt báo cáo này” sau khi nhờ AI rà soát có thể thành: “Tóm tắt báo cáo doanh thu quý cho trưởng phòng không chuyên tài chính, tối đa 5 gạch đầu dòng, nêu 1 rủi ro lớn nhất, giữ nguyên mọi con số.” Mất thêm khoảng 2 phút (ước tính), nhưng thường tiết kiệm được ba, bốn lượt sửa qua lại."
+      },
+      "takeaway": "Khi AI trả lời sai ý lần thứ hai, ngừng sửa câu trả lời và hỏi nó: “Câu lệnh của tôi thiếu gì?” Người viết đề tốt nhất đôi khi là chính người làm bài.",
+      "link": "Giống bài số 1, bí quyết ở đây là kiểm tra trên vài ví dụ thật thay vì tin vào một chuỗi kết quả may mắn.",
+      "sources": [
+        { "name": "arXiv — Large Language Models Are Human-Level Prompt Engineers (Zhou et al., 2022)", "url": "https://arxiv.org/abs/2211.01910" },
+        { "name": "arXiv — Large Language Models are Zero-Shot Reasoners (Kojima et al., 2022)", "url": "https://arxiv.org/abs/2205.11916" },
+        { "name": "Claude Docs — Prompt improver", "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompt-improver" }
+      ]
+    }
+  ]
+}
