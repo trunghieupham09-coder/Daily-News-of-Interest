@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-24",
+      "number": 44,
+      "readMinutes": 9,
+      "topics": [
+        {
+          "id": "christmas-truce-1914-live-and-let-live",
+          "title": "Đêm Giáng sinh 1914, lính hai phe thù địch rời chiến hào để hát và đổi quà cho nhau",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "liquidity-trap-zero-lower-bound-expectations",
+          "title": "Bẫy thanh khoản: giả thuyết về lúc hạ lãi suất về 0 mà kinh tế vẫn không nhúc nhích",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "in-store-music-congruence-wine-choice",
+          "title": "Phát nhạc Pháp trong siêu thị, rượu vang Pháp bán chạy gấp ba lần rượu Đức",
+          "category": "psych",
+          "kind": "fact"
+        },
+        {
+          "id": "separate-insurance-from-investment-term-life",
+          "title": "Cách mua bảo hiểm nhân thọ mà không lỡ tay mua luôn một khoản đầu tư đắt đỏ",
+          "category": "econ",
+          "kind": "tip"
+        },
+        {
+          "id": "llm-text-watermark-green-list-sampling",
+          "title": "Thủy vân văn bản AI: giấu chữ ký vô hình vào cách mô hình chọn từ",
+          "category": "ai",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "number": 43,
       "readMinutes": 8,
