@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-25",
+      "number": 45,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "red-santa-predates-coca-cola-sundblom",
+          "title": "Ông già Noel mặc áo đỏ từ trước khi Coca-Cola thuê họa sĩ vẽ ông",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "rosca-hui-rotating-savings-commitment",
+          "title": "Hụi (ROSCA): cái ngân hàng không quầy giao dịch mà nhà kinh tế học phải nể",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "pygmalion-effect-teacher-expectancy",
+          "title": "Tại sao kỳ vọng của thầy cô làm học trò giỏi lên, nhưng ít hơn lời đồn?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "quantity-theory-of-money-velocity",
+          "title": "Thuyết số lượng tiền tệ: in thêm tiền có chắc làm giá cả tăng không?",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "llm-prompt-caching-kv-reuse",
+          "title": "Bộ nhớ đệm prompt: vì sao AI tính rẻ hơn tới 90% cho phần bạn lặp lại",
+          "category": "ai",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "number": 44,
       "readMinutes": 9,
