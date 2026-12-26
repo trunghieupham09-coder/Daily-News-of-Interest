@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-26",
+      "number": 46,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "tsunami-2004-shallow-water-wave-speed",
+          "title": "Sóng thần 26/12/2004 vượt đại dương nhanh như máy bay phản lực mà tàu ngoài khơi gần như không thấy",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "minsky-financial-instability-hypothesis",
+          "title": "Giả thuyết bất ổn tài chính của Minsky: vì sao thời bình yên lại đẻ ra khủng hoảng",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "moral-self-licensing-good-deed-indulgence",
+          "title": "Tại sao vừa tập gym xong, bạn lại thấy mình xứng đáng một ly trà sữa full topping?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "speculative-decoding-draft-verify",
+          "title": "Giải mã suy đoán: mô hình nhỏ đoán trước, mô hình lớn duyệt, câu trả lời ra nhanh gấp đôi",
+          "category": "ai",
+          "kind": "concept"
+        },
+        {
+          "id": "mortgage-teaser-rate-floating-stress-test",
+          "title": "Cách tính trước tiền trả góp nhà sau khi hết lãi suất ưu đãi, trong 10 phút",
+          "category": "econ",
+          "kind": "tip"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "number": 45,
       "readMinutes": 8,

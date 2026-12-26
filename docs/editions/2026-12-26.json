@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-26",
+  "number": 46,
+  "intro": "Chào buổi sáng thứ Bảy, ngày sau Giáng sinh. Số hôm nay nói về những khoảng lặng đánh lừa: mặt biển phẳng lặng trước sóng thần, những năm kinh tế êm ả nuôi khủng hoảng, cảm giác mình đã ngoan đủ để được hư một chút, và mức lãi suất ưu đãi dễ chịu đến mức bạn quên hỏi năm thứ ba trông ra sao.",
+  "topics": [
+    {
+      "id": "tsunami-2004-shallow-water-wave-speed",
+      "category": "society",
+      "kind": "fact",
+      "subcategory": "Khoa học trái đất",
+      "title": "Sóng thần 26/12/2004 vượt đại dương nhanh như máy bay phản lực mà tàu ngoài khơi gần như không thấy",
+      "hook": "Hình dung bạn là ngư dân đang thả lưới ngoài khơi Ấn Độ Dương sáng 26/12/2004: thuyền chỉ nhấp nhô nhẹ một nhịp rồi thôi. Cùng lúc đó, ở bờ biển phía sau bạn, nước đang dựng thành tường. Cùng một con sóng, ngoài khơi hiền như tiếng thở dài, vào bờ lại cao hơn nóc nhà. Bí mật nằm ở độ sâu của nước.",
+      "body": [
+        "Sóng thần khác sóng gió ở chỗ nó không chỉ khuấy lớp nước mặt mà đẩy cả cột nước từ đáy lên mặt. Khi động đất làm đáy biển trồi lên đột ngột, nó tạo ra một **sóng nước nông** (shallow-water wave): bước sóng dài hàng trăm km, lớn hơn rất nhiều so với độ sâu đại dương. Với loại sóng này, tốc độ chỉ phụ thuộc độ sâu: nước càng sâu, sóng càng nhanh. Ở vùng biển sâu khoảng 4.000 mét, tốc độ tính ra vào khoảng 700 km/h, ngang một chiếc máy bay chở khách.",
+        "Theo NOAA, sóng thần ngoài đại dương có thể đi tới 800 km/h nhưng chỉ cao vài chục cm, nên tàu thuyền gần như không cảm nhận được. Khi tới gần bờ, đáy biển nông dần khiến sóng chậm lại, phần đuôi đuổi kịp phần đầu, năng lượng dồn vào một khối nước ngày càng cao. Đây là hiện tượng **dồn sóng** (shoaling). Năm 2004, sóng đi xa tới tận Somalia, cách tâm chấn hàng nghìn km, với độ cao 3,4 đến 9,4 mét. Tổng cộng hơn 230.000 người ở 14 quốc gia thiệt mạng.",
+        "Cũng theo NOAA, hàng chục nghìn người có lẽ đã được cứu nếu Ấn Độ Dương khi đó có hệ thống cảnh báo, vì sóng cần nhiều giờ để tới Sri Lanka, Ấn Độ hay châu Phi. Hệ thống cảnh báo sóng thần Ấn Độ Dương chỉ đi vào hoạt động năm 2006. Nhưng cảnh báo có giới hạn: với những bờ biển nằm sát tâm chấn như Aceh, sóng tới chỉ trong vòng chưa đầy một giờ, không đủ để truyền tin qua nhiều tầng. Ở đó, thứ cứu người là kiến thức: thấy động đất mạnh hoặc nước biển rút bất thường thì chạy lên cao ngay, không chờ còi."
+      ],
+      "example": {
+        "title": "Tàu ngoài khơi an toàn hơn tàu trong cảng",
+        "text": "NOAA khuyên tàu đang ở ngoài biển khi có cảnh báo sóng thần đừng quay về cảng. Nghe ngược đời, nhưng đúng cơ chế: ở vùng nước sâu, con sóng chỉ là một gợn dài vài chục cm. Chính vùng nước nông của cảng mới là nơi sóng dựng đứng lên. Nếu bạn đi lặn biển ở Nha Trang hay Phú Quốc, nguyên tắc tương tự áp dụng cho người trên bờ: rung lắc mạnh hoặc nước rút xa bất thường là tín hiệu để đi lên cao, không phải ra nhặt vỏ ốc."
+      },
+      "takeaway": "Ngoài khơi, sóng thần hiền như một cái gợn; tới bờ nó mới lộ mặt. Thấy biển rút bất thường, đừng chụp ảnh, hãy chạy lên cao.",
+      "link": "Năng lượng âm thầm tích tụ rồi bùng ra ở nơi ít ai ngờ cũng là cách Minsky mô tả khủng hoảng tài chính ở bài số 2.",
+      "sources": [
+        { "name": "NOAA Science On a Sphere — Tsunami Historical Series: Sumatra 2004", "url": "https://sos.noaa.gov/Datasets/dataset.php?id=642" },
+        { "name": "NOAA JetStream — 2004 Indian Ocean tsunami maximum wave heights", "url": "https://www.noaa.gov/jetstream/2004tsu_max" },
+        { "name": "NOAA NESDIS — The 2004 Indonesian Tsunami", "url": "https://nesdis.noaa.gov/news/the-2004-indonesian-tsunami" },
+        { "name": "UN News — Indian Ocean tsunami warning system up and running (2006)", "url": "https://news.un.org/en/story/2006/06/184192" }
+      ]
+    },
+    {
+      "id": "minsky-financial-instability-hypothesis",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Kinh tế vĩ mô & tiền tệ",
+      "title": "Giả thuyết bất ổn tài chính của Minsky: vì sao thời bình yên lại đẻ ra khủng hoảng",
+      "hook": "Một người bạn mua căn hộ thứ hai năm 2021, vay 70% giá trị, tính rằng tiền thuê đủ trả lãi còn gốc thì cứ bán lại là xong. Không ai thấy có gì lạ, vì mấy năm liền giá chỉ có lên. Chính câu \"mấy năm liền chỉ có lên\" mới là chỗ đáng lo.",
+      "body": [
+        "Nhà kinh tế học Hyman Minsky chia người đi vay thành ba nhóm. Nhóm **phòng thủ** (hedge) có thu nhập trả được cả lãi lẫn gốc. Nhóm **đầu cơ** (speculative) chỉ trả được lãi, gốc phải đáo hạn bằng khoản vay mới. Nhóm **Ponzi** không trả nổi cả lãi, chỉ sống được nếu giá tài sản tiếp tục tăng. Luận điểm của ông: trong những giai đoạn thịnh vượng kéo dài, nền kinh tế tự trôi từ nhóm thứ nhất sang nhóm thứ hai và thứ ba, vì ngân hàng thấy ít nợ xấu nên nới chuẩn cho vay, còn người vay thấy rủi ro có vẻ nhỏ.",
+        "Minsky trình bày lý thuyết này đầy đủ trong bài làm việc số 74 của Viện Levy năm 1992, tóm lại bằng câu \"sự ổn định tự nó gây bất ổn\". Khi đủ nhiều người đứng ở nhóm Ponzi, chỉ cần giá ngừng tăng hoặc lãi suất nhích lên, họ buộc phải bán tài sản để trả nợ, giá giảm tiếp, kéo cả những người vay lành mạnh mất nguồn tín dụng. Khoảnh khắc đó về sau được gọi là \"khoảnh khắc Minsky\" (Minsky moment), cụm từ nhà quản lý quỹ Paul McCulley dùng cho khủng hoảng Nga 1998.",
+        "Suốt nhiều năm, giới học thuật chủ lưu ít nhắc tới Minsky vì lý thuyết của ông khó viết thành mô hình toán. Khủng hoảng 2008, với những khoản vay mua nhà chỉ trả được nhờ giá nhà tăng, khiến tên ông được nhắc lại khắp nơi. Giới hạn lớn nhất: lý thuyết nói được bong bóng hình thành thế nào nhưng không nói được khi nào nó vỡ. Nhiều người dùng Minsky để báo động khủng hoảng hàng chục lần mà thị trường vẫn tăng, nên nó hợp làm khung tư duy về rủi ro hơn là công cụ canh thời điểm."
+      ],
+      "example": {
+        "title": "Tự xếp mình vào nhóm nào (ước tính)",
+        "text": "Căn hộ 3 tỷ đồng, vay 2,1 tỷ với lãi khoảng 10%/năm, tức tiền lãi khoảng 17,5 triệu mỗi tháng. Tiền thuê thu được 10 triệu. Theo định nghĩa của Minsky, khoản đầu tư này thuộc nhóm Ponzi: dòng tiền không đủ trả lãi, phải bù từ lương hoặc trông vào giá tăng. Không có gì phạm pháp, nhưng nó chỉ an toàn nếu lương của bạn ổn định và bạn không bị buộc phải bán đúng lúc thị trường đi xuống."
+      },
+      "takeaway": "Hỏi \"tài sản này có lên giá không\" chưa đủ. Hãy hỏi: nếu giá đứng yên ba năm, dòng tiền của mình có trả nổi lãi không. Nếu không, bạn đang đứng trong nhóm Ponzi của Minsky.",
+      "link": "Thời ưu đãi lãi suất chính là giai đoạn \"bình yên\" khiến nhiều người trượt sang nhóm Ponzi mà không biết; bài số 5 chỉ cách tự kiểm tra.",
+      "sources": [
+        { "name": "Levy Economics Institute — Hyman P. Minsky, The Financial Instability Hypothesis (Working Paper No. 74, 1992)", "url": "https://www.levyinstitute.org/publications/the-financial-instability-hypothesis" },
+        { "name": "RePEc/IDEAS — The Financial Instability Hypothesis, Levy Working Paper wp_74", "url": "https://ideas.repec.org/p/lev/wrkpap/wp_74.html" },
+        { "name": "Wikipedia — Hyman Minsky (nguồn thứ hai)", "url": "https://en.wikipedia.org/wiki/Hyman_Minsky" }
+      ]
+    },
+    {
+      "id": "moral-self-licensing-good-deed-indulgence",
+      "category": "psych",
+      "kind": "why",
+      "subcategory": "Thiên kiến & ra quyết định",
+      "title": "Tại sao vừa tập gym xong, bạn lại thấy mình xứng đáng một ly trà sữa full topping?",
+      "hook": "Bạn chạy bộ 5 km sáng nay, đồng hồ báo đốt 350 calo. Chiều đi ngang quán trà sữa, một giọng nói trong đầu bảo: hôm nay mình giỏi rồi mà. Một ly trà sữa trân châu đường đen size lớn có thể xóa gần hết thành quả ấy (ước tính). Điều lạ là bạn không tham ăn hơn hôm qua; bạn chỉ thấy mình đã có phép.",
+      "body": [
+        "Hiện tượng này gọi là **tự cấp phép đạo đức** (moral self-licensing): sau khi làm một việc tốt hoặc đúng đắn, người ta cảm thấy mình đã \"có điểm\", nên dễ cho phép bản thân một hành vi kém đúng đắn hơn. Cơ chế nằm ở hình ảnh bản thân. Ai cũng muốn tin mình là người tốt, kỷ luật. Khi bằng chứng cho niềm tin đó vừa được nạp vào, áp lực phải chứng minh tiếp giảm đi, giống như tài khoản vừa được cộng tiền thì tiêu thoáng tay hơn.",
+        "Bài tổng quan của Merritt, Effron và Monin năm 2010 ghi nhận hiệu ứng này trong nhiều lĩnh vực: thái độ phân biệt đối xử, hành vi giúp đỡ và lựa chọn tiêu dùng. Một nghiên cứu tiêu dùng kinh điển của Khan và Dhar năm 2006 cho thấy người vừa hình dung mình đi làm tình nguyện dễ chọn món đồ xa xỉ hơn món đồ thiết thực. Phân tích tổng hợp của Blanken và cộng sự năm 2015, gộp 91 nghiên cứu với hơn 7.000 người tham gia, ước lượng hiệu ứng ở mức nhỏ đến trung bình, d khoảng 0,31.",
+        "Nhưng cần thận trọng. Chính phân tích năm 2015 phát hiện các nghiên cứu đã công bố có hiệu ứng lớn hơn các nghiên cứu chưa công bố, dấu hiệu của **thiên lệch xuất bản** (publication bias): kết quả đẹp dễ được đăng hơn. Nhiều nhà nghiên cứu cho rằng hiệu ứng thật có thể nhỏ hơn con số 0,31. Hơn nữa, hành vi tốt không phải lúc nào cũng dẫn tới cấp phép; nhiều khi nó tạo ra nhất quán, tức làm một việc tốt khiến ta muốn làm tiếp việc tốt khác. Yếu tố quyết định có vẻ là bạn coi việc tốt là \"điểm cộng để tiêu\" hay là \"bằng chứng mình là người như thế\"."
+      ],
+      "example": {
+        "title": "Tháng ăn kiêng và bữa buffet cuối tuần",
+        "text": "Một nhân viên văn phòng ở TP.HCM ăn salad trưa từ thứ Hai đến thứ Sáu, rồi thứ Bảy đi buffet lẩu nướng và ăn bù gấp đôi \"vì cả tuần đã khổ\". Cuối tháng cân không giảm. Không phải salad vô dụng, mà vì mỗi bữa salad được ghi vào sổ như một khoản tín dụng chờ tiêu. Cách sửa: thay câu \"mình đã ăn uống lành mạnh\" bằng \"mình là người ăn uống lành mạnh\", để việc tốt trở thành danh tính thay vì tiền tiết kiệm."
+      },
+      "takeaway": "Việc tốt không phải phiếu giảm giá cho việc xấu. Lần tới nghe giọng \"mình xứng đáng\", hãy hỏi lại: xứng đáng thật, hay chỉ đang tiêu điểm thưởng.",
+      "link": "Ngân hàng cũng biết bạn thích cảm giác \"đã có phép\": mức lãi suất ưu đãi ở bài số 5 tạo đúng cảm giác an toàn đó.",
+      "sources": [
+        { "name": "Kellogg School of Management — Merritt, Effron & Monin, Moral self-licensing: When being good frees us to be bad (2010)", "url": "https://www.kellogg.northwestern.edu/faculty/research/detail/2010/moral-self-licensing-when-being-good-frees-us-to" },
+        { "name": "PubMed — Blanken, van de Ven & Zeelenberg, A Meta-Analytic Review of Moral Licensing (PSPB, 2015)", "url": "https://pubmed.ncbi.nlm.nih.gov/25716992/" },
+        { "name": "SAGE Journals — Personality and Social Psychology Bulletin, A Meta-Analytic Review of Moral Licensing", "url": "https://journals.sagepub.com/doi/10.1177/0146167215572134" }
+      ]
+    },
+    {
+      "id": "speculative-decoding-draft-verify",
+      "category": "ai",
+      "kind": "concept",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Giải mã suy đoán: mô hình nhỏ đoán trước, mô hình lớn duyệt, câu trả lời ra nhanh gấp đôi",
+      "hook": "Một luật sư cấp cao viết hợp đồng chậm không phải vì nghĩ chậm, mà vì phải tự gõ từng chữ. Thuê một trợ lý gõ nháp vài câu, luật sư chỉ việc đọc lướt và gật đầu, nhanh hơn hẳn. Các mô hình AI lớn hiện nay đang được tăng tốc theo đúng kiểu đó.",
+      "body": [
+        "Mô hình ngôn ngữ sinh câu trả lời từng **token** (mảnh chữ) một, và mỗi token đòi một lượt chạy qua toàn bộ mô hình. Với mô hình lớn, phần tốn thời gian nhất thường không phải tính toán mà là đọc hàng tỷ tham số từ bộ nhớ ra cho mỗi lượt. **Giải mã suy đoán** (speculative decoding) tận dụng điều này: một mô hình nhỏ, nhanh đoán trước vài token, rồi mô hình lớn kiểm tra cả loạt đó trong một lượt chạy duy nhất. Token nào khớp thì giữ, gặp token sai đầu tiên thì mô hình lớn sửa lại từ đó.",
+        "Kỹ thuật này được nhóm Google Research của Yaniv Leviathan công bố năm 2022, đăng tại hội nghị ICML 2023. Điểm mạnh là một quy tắc chấp nhận dựa trên xác suất, bảo đảm đầu ra có cùng phân phối với khi chạy riêng mô hình lớn, không cần huấn luyện lại. Trên mô hình T5-XXL, bài báo ghi nhận tăng tốc khoảng 2 đến 3 lần. Bài nhìn lại của Google cuối năm 2024 cho biết kỹ thuật đã được dùng trong nhiều sản phẩm, trong đó có AI Overviews của Google Search.",
+        "Giới hạn nằm ở tỷ lệ đoán trúng. Nếu mô hình nhỏ thường đoán sai, công nháp bị vứt đi và tốc độ gần như không cải thiện, thậm chí tốn thêm tính toán. Văn bản dễ đoán như code mẫu, dịch thuật hay câu trả lời theo khuôn được hưởng lợi nhiều nhất; văn sáng tạo ít hơn. Các lần tái hiện độc lập cũng thường đo được mức tăng thấp hơn con số 3 lần trong bài gốc, nên 2 đến 3 lần là trần ở điều kiện thuận lợi, không phải bảo đảm."
+      ],
+      "example": {
+        "title": "Vì sao AI trả lời câu quen nhanh hơn câu lạ",
+        "text": "Bạn nhờ chatbot viết đoạn code đọc file CSV, chữ chạy ra vèo vèo. Bạn nhờ nó viết một bài thơ lục bát về con mèo nhà bên, chữ ra chậm hơn hẳn. Không hẳn vì thơ khó nghĩ hơn: với dịch vụ dùng giải mã suy đoán, đoạn code theo khuôn dễ để mô hình nháp đoán trúng cả loạt, còn thơ thì liên tục bị duyệt lại từng chữ. Tốc độ phản hồi vì thế cũng là một gợi ý về độ \"bất ngờ\" của câu trả lời."
+      },
+      "takeaway": "AI lớn không nhất thiết nghĩ nhanh hơn, nó chỉ học cách để trợ lý viết nháp. Câu càng dễ đoán, trợ lý càng có ích.",
+      "link": "Nháp rẻ trước, kiểm tra kỹ sau cũng là công thức của bài số 5: con số ưu đãi chỉ là bản nháp, bạn phải tự duyệt bản thật.",
+      "sources": [
+        { "name": "arXiv — Leviathan, Kalman & Matias, Fast Inference from Transformers via Speculative Decoding (ICML 2023)", "url": "https://arxiv.org/abs/2211.17192" },
+        { "name": "Google Research Blog — Looking back at speculative decoding (2024)", "url": "https://research.google/blog/looking-back-at-speculative-decoding/" },
+        { "name": "Google Research — Fast Inference from Transformers via Speculative Execution (publication page)", "url": "https://research.google/pubs/fast-inference-from-transformers-via-speculative-execution/" }
+      ]
+    },
+    {
+      "id": "mortgage-teaser-rate-floating-stress-test",
+      "category": "econ",
+      "kind": "tip",
+      "subcategory": "Tài chính cá nhân & đầu tư",
+      "title": "Cách tính trước tiền trả góp nhà sau khi hết lãi suất ưu đãi, trong 10 phút",
+      "hook": "Tờ rơi ngân hàng in to con số 5,5%, in nhỏ dòng \"cố định 12 tháng đầu\". Bạn tính nhẩm theo con số to, thấy vừa túi, ký luôn. Năm thứ hai, tin nhắn báo khoản trả hàng tháng tăng thêm mấy triệu. Hợp đồng không lừa bạn; bạn chỉ chưa đọc tới trang có công thức.",
+      "body": [
+        "Mẹo này hiệu quả vì nó buộc bạn quyết định dựa trên con số sẽ trả trong 15 đến 20 năm, chứ không phải 12 tháng đầu. Lãi suất ưu đãi (teaser rate) thường thấp hơn mặt bằng thị trường để thu hút khách; sau đó khoản vay chuyển sang **lãi suất thả nổi**, ở nhiều ngân hàng Việt Nam được tính bằng lãi suất tham chiếu (thường là lãi tiết kiệm kỳ hạn 12 hoặc 24 tháng) cộng một **biên độ** cố định, phổ biến khoảng 3 đến 4%/năm. VnBusiness ghi nhận lãi thả nổi sau ưu đãi có lúc lên 14 đến 16%/năm.",
+        "Các bước: (1) Hỏi rõ ba thông tin: lãi suất tham chiếu là gì, biên độ bao nhiêu, bao lâu điều chỉnh một lần. (2) Cộng lãi tham chiếu hiện tại với biên độ để ra lãi thả nổi dự kiến. (3) Cộng thêm 2 điểm phần trăm để thử kịch bản lãi tăng. (4) Dùng bất kỳ công cụ tính trả góp nào, tính khoản trả hàng tháng ở mức lãi đó. (5) Chỉ vay nếu khoản này vẫn để lại cho bạn quỹ dự phòng vài tháng chi tiêu.",
+        "Lỗi thường gặp đầu tiên là so sánh các gói vay bằng lãi ưu đãi, trong khi thứ quyết định tổng chi phí là biên độ. Lỗi thứ hai là bỏ qua **phí trả nợ trước hạn**: theo DNSE, mức phí này khoảng 2 đến 4% dư nợ trong thời gian ưu đãi và 0,5 đến 3% sau đó, nên kế hoạch \"lãi tăng thì chuyển ngân hàng khác\" không miễn phí. Giới hạn của mẹo: không ai dự báo được lãi tham chiếu 10 năm tới, phép thử chỉ cho bạn biết mình chịu được tới đâu chứ không cho biết điều gì sẽ xảy ra."
+      ],
+      "example": {
+        "title": "Khoản vay 2 tỷ, 20 năm (ước tính)",
+        "text": "Ở mức ưu đãi 6%/năm, khoản trả gốc và lãi đều hàng tháng khoảng 14,3 triệu đồng. Nếu sau ưu đãi lãi thả nổi là 11%, con số thành khoảng 20,6 triệu. Ở kịch bản 13%, khoảng 23,4 triệu, tăng hơn 60% so với lúc ký. Phép tính bỏ qua phần gốc đã trả trong năm đầu nên hơi cao một chút, nhưng đủ để thấy: người chỉ chịu nổi 15 triệu mỗi tháng thực ra đang vay quá sức."
+      },
+      "takeaway": "Lãi ưu đãi là lời chào, biên độ mới là cuộc hôn nhân. Trước khi ký, hãy tính tiền trả góp ở mức lãi thả nổi cộng 2 điểm; trả nổi con số đó thì mới vay.",
+      "link": "Người chỉ trả nổi khoản vay ở mức lãi ưu đãi đang đứng đúng ở nhóm \"đầu cơ\" hoặc \"Ponzi\" của Minsky trong bài số 2.",
+      "sources": [
+        { "name": "VnBusiness — Mua nhà thời lãi suất thấp: Nỗi lo 'gồng gánh' khi hết ưu đãi", "url": "https://vnbusiness.vn/ngan-hang/mua-nha-thoi-lai-suat-thap-noi-lo-gong-ganh-khi-het-uu-dai-1110447.html" },
+        { "name": "DNSE — Mua nhà thời lãi suất thấp: Nỗi lo 'gồng gánh' khi hết ưu đãi", "url": "https://www.dnse.com.vn/senses/tin-tuc/mua-nha-thoi-lai-suat-thap-noi-lo-gong-ganh-khi-het-uu-dai-35150066" },
+        { "name": "Batdongsan Wiki — Lãi suất thả nổi là gì? So sánh lãi suất thả nổi và lãi suất cố định", "url": "https://wiki.batdongsan.com.vn/wiki/lai-suat-tha-noi-la-gi-110138" },
+        { "name": "CFPB — Consumer Handbook on Adjustable-Rate Mortgages (CHARM)", "url": "https://files.consumerfinance.gov/f/documents/cfpb_charm-booklet-print.pdf_202610.pdf" }
+      ]
+    }
+  ]
+}
