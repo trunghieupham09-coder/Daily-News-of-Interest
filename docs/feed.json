@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-27",
+      "number": 47,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "pasteurization-htst-sub-boiling-heat",
+          "title": "Pasteur sinh ngày này năm 1822, và hộp sữa của bạn chỉ cần 72°C trong 15 giây để an toàn",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "taylor-rule-policy-rate-benchmark",
+          "title": "Quy tắc Taylor: công thức một dòng giúp bạn đoán ngân hàng trung ương sắp làm gì với lãi suất",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "implementation-intentions-if-then-planning",
+          "title": "Ý định thực thi: vì sao câu \"nếu… thì…\" giữ lời hứa năm mới tốt hơn quyết tâm",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "present-value-discounting-now-vs-later",
+          "title": "Cách quyết định lấy tiền ngay hay chờ nhận nhiều hơn, trong 5 phút",
+          "category": "econ",
+          "kind": "tip"
+        },
+        {
+          "id": "llm-knowledge-cutoff-frozen-training-data",
+          "title": "Tại sao chatbot AI thông minh vậy mà không biết hôm nay là ngày mấy?",
+          "category": "ai",
+          "kind": "why"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "number": 46,
       "readMinutes": 8,

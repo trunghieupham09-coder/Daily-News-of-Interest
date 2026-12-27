@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-27",
+  "number": 47,
+  "intro": "Chào buổi sáng Chủ nhật, còn bốn ngày nữa là hết năm. Số hôm nay xoay quanh một câu hỏi: làm sao quyết định đúng khi thông tin luôn đến trễ? Một nhà hóa học đun rượu vừa đủ nóng, ngân hàng trung ương nhìn lạm phát qua kính chiếu hậu, AI không biết hôm nay ngày mấy, và bạn đứng giữa một lời hứa năm mới với một khoản tiền trao tay.",
+  "topics": [
+    {
+      "id": "pasteurization-htst-sub-boiling-heat",
+      "category": "society",
+      "kind": "fact",
+      "subcategory": "Khoa học & sức khỏe",
+      "title": "Pasteur sinh ngày này năm 1822, và hộp sữa của bạn chỉ cần 72°C trong 15 giây để an toàn",
+      "hook": "Mở tủ lạnh siêu thị, bạn thấy hai loại sữa tươi: một loại nằm ngăn mát, hạn dùng chừng một tuần; loại kia xếp chồng ngoài kệ, để được nhiều tháng. Cả hai đều là sữa bò, đều đã được đun nóng. Khác biệt nằm ở một ý tưởng của một ông người Pháp sinh đúng ngày 27/12, cách đây 204 năm: không cần đun sôi, chỉ cần đun vừa đủ.",
+      "body": [
+        "Louis Pasteur sinh ngày 27/12/1822 ở Dole, miền đông nước Pháp, trong một gia đình thợ thuộc da. Năm 1864, khi các nhà làm rượu vang than phiền rượu bị chua, ông phát hiện thủ phạm là vi sinh vật và thấy rằng chỉ cần hâm rượu non lên khoảng 50 đến 60°C trong thời gian ngắn là đủ diệt chúng mà không làm hỏng hương vị. Quy trình này về sau mang tên ông: **thanh trùng** (pasteurization). Ý tưởng cốt lõi là đánh vào điểm yếu của vi khuẩn gây bệnh, vốn chết ở nhiệt độ thấp hơn nhiều so với điểm sôi.",
+        "Với sữa, chuẩn công nghiệp phổ biến là phương pháp nhiệt độ cao, thời gian ngắn (HTST): 72°C trong 15 giây theo quy định sữa loại A của Mỹ, Ontario của Canada quy định 72°C trong không dưới 16 giây. Theo giáo trình khoa học sữa của Đại học Guelph, mức nhiệt này loại bỏ hiệu quả vi khuẩn gây bệnh nhưng **không diệt được bào tử chịu nhiệt** của một số vi khuẩn như Bacillus. Bào tử sống sót rồi chậm rãi phát triển ngay cả trong tủ lạnh, nên sữa thanh trùng chỉ giữ được khoảng 7 đến 16 ngày tùy quy trình.",
+        "Muốn để ngoài kệ nhiều tháng, nhà sản xuất dùng **tiệt trùng UHT**: đẩy nhiệt lên trên 135°C trong vài giây rồi đóng hộp vô trùng. Đổi lại, sữa UHT thường có vị hơi \"chín\" hơn. Cũng phải nói rõ giới hạn: thanh trùng hay tiệt trùng chỉ bảo vệ sữa đến lúc bạn mở nắp. Giáo trình Guelph ghi nhận ngay cả UHT cũng có thể hỏng nếu bảo quản quá nóng, và một hộp đã mở để ngoài trời nóng vài tiếng thì công trình của Pasteur coi như đổ sông đổ biển."
+      ],
+      "example": {
+        "title": "Đọc nhãn hộp sữa ở siêu thị",
+        "text": "Chữ \"thanh trùng\" trên nhãn nghĩa là sữa đã qua mức nhiệt kiểu 72°C, giữ được nhiều vị tươi nhưng phải để ngăn mát và uống trong hạn ngắn. Chữ \"tiệt trùng\" nghĩa là đã qua UHT, để được ở nhiệt độ phòng khi chưa mở. Nếu bạn mua sữa cho con mang đi học hay để ở văn phòng không có tủ lạnh, hộp tiệt trùng là lựa chọn hợp lý; nếu nhà có tủ lạnh và uống nhanh, sữa thanh trùng là đủ."
+      },
+      "takeaway": "Pasteur dạy một bài học áp dụng cả ngoài nhà bếp: đôi khi không cần dùng hết sức, chỉ cần đánh đúng điểm yếu. Và sữa đã mở nắp thì cất tủ lạnh ngay.",
+      "link": "Pasteur từng nói may mắn chỉ đến với tâm trí đã chuẩn bị sẵn; bài số 3 cho thấy chuẩn bị một câu \"nếu… thì…\" giúp bạn giữ lời hứa năm mới thế nào.",
+      "sources": [
+        { "name": "Science History Institute — Louis Pasteur", "url": "https://www.sciencehistory.org/historical-profile/louis-pasteur" },
+        { "name": "Institut Pasteur — Louis Pasteur biography", "url": "https://www.pasteur.fr/en/node/3118" },
+        { "name": "University of Guelph — Dairy Science and Technology: Pasteurization", "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/pasteurization/" },
+        { "name": "University of Guelph — Dairy Science and Technology: UHT Treatment", "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/uht-treatment/" }
+      ]
+    },
+    {
+      "id": "taylor-rule-policy-rate-benchmark",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Kinh tế vĩ mô & tiền tệ",
+      "title": "Quy tắc Taylor: công thức một dòng giúp bạn đoán ngân hàng trung ương sắp làm gì với lãi suất",
+      "hook": "Mỗi lần Fed họp, hàng nghìn chuyên gia ngồi đoán xem lãi suất tăng hay giảm, như đoán thời tiết bằng đau khớp. Nhưng có một cách đoán khá hơn mà chỉ cần hai con số: lạm phát đang cao hơn mục tiêu bao nhiêu, và nền kinh tế đang chạy nóng hay nguội. Một giáo sư Stanford đã biến hai con số đó thành một quy tắc mà chính Fed cũng mang ra tham khảo.",
+      "body": [
+        "Năm 1993, nhà kinh tế John Taylor đề xuất **quy tắc Taylor** (Taylor rule): lãi suất điều hành nên bằng lãi suất thực trung tính cộng với lạm phát hiện tại, rồi điều chỉnh thêm theo hai khoảng chênh. Nếu lạm phát cao hơn mục tiêu, nâng lãi suất lên; nếu sản lượng thực tế vượt mức tiềm năng, tức nền kinh tế chạy quá công suất, cũng nâng lên. Ngược lại thì hạ xuống. Logic đằng sau là: lãi suất phải tăng mạnh hơn lạm phát thì lãi suất thực mới đủ cao để hạ nhiệt chi tiêu và vay mượn.",
+        "Trong bản gốc, Taylor giả định lãi suất thực trung tính là 2%, mục tiêu lạm phát 2%, và mỗi khoảng chênh được tính trọng số một nửa. Theo Brookings, nếu lạm phát cao hơn mục tiêu 1 điểm phần trăm và sản lượng đúng bằng tiềm năng, quy tắc khuyến nghị lãi suất 5,5%. Taylor cho thấy quy tắc mô tả khá sát hành vi của Fed thời Greenspan. Nhìn ngược lịch sử, thời Arthur Burns những năm 1970 lãi suất thực tế liên tục thấp hơn mức quy tắc gợi ý, đúng giai đoạn lạm phát vượt tầm kiểm soát.",
+        "Giới hạn lớn nhất nằm ở chỗ hai đầu vào đều mờ. **Khoảng chênh sản lượng** (output gap) không đo trực tiếp được; St. Louis Fed chỉ ra rằng các cách ước tính khác nhau cho ra khuyến nghị lãi suất khác nhau đáng kể. Lãi suất trung tính cũng thay đổi theo thời gian. Vì vậy ngân hàng trung ương dùng quy tắc Taylor như một chiếc la bàn để so, không phải chế độ lái tự động. Khi Fed lệch xa quy tắc, đó là lúc đáng hỏi họ đang thấy điều gì mà con số chưa thấy."
+      ],
+      "example": {
+        "title": "Tự đoán chiều lãi suất trong 1 phút",
+        "text": "Giả sử lạm phát một nước đang ở 3%, mục tiêu 2%, kinh tế chạy đúng tiềm năng, lãi suất trung tính 2% (số ước tính để minh họa). Quy tắc gợi ý: 2% trung tính cộng 3% lạm phát, cộng thêm một nửa của 1 điểm chênh lạm phát, ra 5,5%. Nếu lãi suất điều hành thực tế chỉ 4%, bạn có cơ sở để đoán chính sách đang nới lỏng hơn mức chuẩn và khả năng tăng lãi suất cao hơn khả năng giảm. Với người đang tính vay mua nhà lãi thả nổi, đó là một tín hiệu đáng để ý."
+      },
+      "takeaway": "Muốn đoán lãi suất, đừng nghe đồn, hãy hỏi hai câu: lạm phát cao hơn mục tiêu bao nhiêu, và kinh tế đang nóng hay nguội. Quy tắc Taylor làm phần còn lại.",
+      "link": "Lãi suất là tỷ lệ bạn dùng để quy đổi tiền tương lai về hôm nay, xem cách tính ở bài số 4; còn chuyện ra quyết định với dữ liệu đến trễ, bài số 5 có một phiên bản AI.",
+      "sources": [
+        { "name": "Brookings — The Taylor Rule: A benchmark for monetary policy?", "url": "https://www.brookings.edu/research/the-taylor-rule-a-benchmark-for-monetary-policy/" },
+        { "name": "Federal Reserve Bank of St. Louis — Output Gaps, the Taylor Rule and the Stance of Monetary Policy", "url": "https://www.stlouisfed.org/on-the-economy/2024/mar/output-gaps-taylor-rule-stance-monetary-policy" },
+        { "name": "Federal Reserve Bank of Atlanta — Taylor Rule Utility", "url": "https://www.atlantafed.org/cqer/research/taylor-rule" }
+      ]
+    },
+    {
+      "id": "implementation-intentions-if-then-planning",
+      "category": "psych",
+      "kind": "concept",
+      "subcategory": "Thói quen & động lực",
+      "title": "Ý định thực thi: vì sao câu \"nếu… thì…\" giữ lời hứa năm mới tốt hơn quyết tâm",
+      "hook": "Năm nào bạn cũng hứa \"năm sau chăm tập thể dục hơn\", và năm nào lời hứa ấy cũng sống khỏe được đúng tới giữa tháng Một. Đồng nghiệp bạn thì chỉ viết một câu: \"Nếu 6 giờ chiều thứ Hai, thứ Tư tắt máy tính, thì mình đi thẳng ra sân cầu lông, không về nhà trước.\" Nghe chẳng có gì truyền cảm hứng, vậy mà cô ấy tập đều. Khác biệt không nằm ở ý chí.",
+      "body": [
+        "Nhà tâm lý học Peter Gollwitzer gọi đó là **ý định thực thi** (implementation intention): thay vì chỉ đặt mục tiêu \"tôi muốn làm X\", bạn gắn hành động với một tình huống cụ thể theo dạng \"nếu gặp tình huống Y, thì tôi làm X\". Cơ chế là chuyển quyền khởi động hành động từ ý chí sang môi trường. Khi tình huống Y xuất hiện, não nhận ra nó như một tín hiệu đã cài sẵn và hành động được kích hoạt gần như tự động, không phải cân nhắc lại từ đầu lúc bạn đang mệt.",
+        "Bằng chứng khá vững. Phân tích tổng hợp của Gollwitzer và Sheeran năm 2006 gộp 94 thử nghiệm độc lập với hơn 8.000 người tham gia, cho thấy hiệu ứng ở mức trung bình đến lớn lên việc đạt mục tiêu. Đáng chú ý, nhóm đối chứng trong đa số nghiên cứu cũng đã có mục tiêu, nên đây là phần lợi thêm so với chỉ quyết tâm. Ngoài đời thực, một nghiên cứu đăng trên PNAS năm 2011 cho thấy nhân viên được nhắc ghi ra cả ngày lẫn giờ định đi tiêm cúm có tỷ lệ tiêm cao hơn nhóm đối chứng 4,2 điểm phần trăm.",
+        "Nhưng nó không phải phép màu. Cùng nghiên cứu tiêm cúm, nhóm chỉ ghi ngày mà không ghi giờ tăng có 1,5 điểm, không có ý nghĩa thống kê: kế hoạch càng mơ hồ, tác dụng càng mờ. Ý định thực thi cũng chỉ khuếch đại mục tiêu bạn thật sự muốn; nó không tạo ra động lực từ con số không. Và nếu tình huống \"nếu\" hiếm khi xảy ra, ví dụ \"nếu trời đẹp\", cái móc sẽ chẳng bao giờ được kéo."
+      ],
+      "example": {
+        "title": "Viết lại ba lời hứa phổ biến",
+        "text": "\"Tiết kiệm nhiều hơn\" thành \"Nếu lương về tài khoản, thì trong ngày hôm đó mình chuyển ngay 15% sang sổ tiết kiệm\". \"Bớt lướt điện thoại\" thành \"Nếu lên giường, thì điện thoại nằm ở bàn ngoài phòng khách\". \"Học tiếng Anh\" thành \"Nếu lên xe buýt đi làm, thì mình mở ứng dụng học 10 phút trước khi mở mạng xã hội\". Mỗi câu có một tín hiệu xảy ra chắc chắn và một hành động nhỏ, đo được."
+      },
+      "takeaway": "Đừng hứa \"năm sau mình sẽ…\". Hãy viết \"nếu [lúc nào, ở đâu] thì [làm gì]\", càng cụ thể giờ giấc càng tốt. Ý chí là thứ dễ cạn, còn thứ Hai thì tuần nào cũng đến.",
+      "link": "Bài số 1 kể về một người đánh đúng điểm yếu của vi khuẩn; ý định thực thi đánh đúng điểm yếu của ý chí: lúc phải tự quyết định khi đang mệt.",
+      "sources": [
+        { "name": "Gollwitzer & Sheeran (2006), Implementation Intentions and Goal Achievement: A Meta-analysis — Universität Konstanz", "url": "https://www.socmot.uni-konstanz.de/publications/implementation-intentions-and-goal-achievement-meta-analysis-effects-and-processes" },
+        { "name": "NBER — Using Implementation Intentions Prompts to Enhance Influenza Vaccination Rates", "url": "https://www.nber.org/papers/w17183" },
+        { "name": "Penn CHIBE — Prompting people to write down the date and time they planned to get a flu vaccine increased vaccination rates", "url": "https://chibe.upenn.edu/news/converting-intention-into-action-prompting-people-to-write-down-the-date-and-time-they-planned-to-get-a-flu-vaccine-increased-vaccination-rates" },
+        { "name": "National Cancer Institute — Implementation Intentions", "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions" }
+      ]
+    },
+    {
+      "id": "present-value-discounting-now-vs-later",
+      "category": "econ",
+      "kind": "tip",
+      "subcategory": "Tài chính cá nhân & đầu tư",
+      "title": "Cách quyết định lấy tiền ngay hay chờ nhận nhiều hơn, trong 5 phút",
+      "hook": "Cuối năm, công ty đưa bạn hai lựa chọn thưởng: nhận 100 triệu ngay, hoặc 120 triệu sau 3 năm nếu bạn còn ở lại. Một bên là tiền trong tay, một bên là con số to hơn. Đa số người chọn theo cảm giác. Có một cách tính trên giấy nháp cho ra câu trả lời rõ ràng hơn, và kết quả hay khác cảm giác.",
+      "body": [
+        "Mẹo này dựa trên **giá trị thời gian của tiền** (time value of money): một đồng hôm nay đáng giá hơn một đồng tương lai, vì đồng hôm nay có thể đem gửi hoặc đầu tư để sinh lãi, và vì tương lai có rủi ro. Cách so sánh công bằng là quy cả hai lựa chọn về cùng một thời điểm. Hoặc bạn hỏi \"100 triệu hôm nay, nếu đem gửi, sau 3 năm thành bao nhiêu?\", hoặc hỏi ngược lại \"120 triệu sau 3 năm tương đương bao nhiêu tiền hôm nay?\". Con số thứ hai gọi là **giá trị hiện tại** (present value).",
+        "Các bước: một, chọn **tỷ lệ chiết khấu**, tức mức lãi bạn chắc chắn kiếm được nếu cầm tiền ngay, chẳng hạn lãi tiết kiệm kỳ hạn dài, cộng thêm chút bù rủi ro nếu khoản tương lai không chắc chắn. Hai, nhân 100 triệu với 1 cộng lãi suất, lặp lại cho mỗi năm; máy tính điện thoại làm việc này trong mười giây. Ba, so kết quả với khoản tương lai. Bên nào lớn hơn ở cùng thời điểm thì lựa chọn đó có lợi hơn về tài chính.",
+        "Lỗi thường gặp nhất là chọn tỷ lệ chiết khấu quá thấp hoặc quên rủi ro. Như các tài liệu tài chính nhấn mạnh, tỷ lệ chiết khấu càng cao thì giá trị hiện tại càng thấp, nên chỉ cần lệch 1 đến 2 điểm phần trăm là kết luận có thể đảo chiều. Lỗi thứ hai là chỉ so tiền: khoản 120 triệu đi kèm điều kiện ở lại 3 năm, tức bạn đang bán đi quyền nhảy việc. Phép tính cho bạn mốc tham chiếu, còn quyết định cuối cùng phải cân cả những thứ không có trên giấy."
+      ],
+      "example": {
+        "title": "100 triệu hôm nay hay 120 triệu sau 3 năm",
+        "text": "Giả sử bạn gửi được với lãi 6% một năm (số ước tính để minh họa). 100 triệu sau năm đầu thành 106 triệu, năm hai khoảng 112,4 triệu, năm ba khoảng 119,1 triệu. So với 120 triệu, chờ chỉ lợi hơn chưa tới 1 triệu, quá ít để bù cho việc bị \"trói\" 3 năm và rủi ro công ty khó khăn. Nếu lãi gửi là 7%, 100 triệu thành khoảng 122,5 triệu, lúc này lấy tiền ngay thắng hẳn."
+      },
+      "takeaway": "Trước khi thấy con số tương lai to hơn mà mừng, hãy nhân tiền hôm nay với lãi suất vài lần trên điện thoại. Khoản to hơn chưa chắc là khoản lớn hơn.",
+      "link": "Tỷ lệ chiết khấu bạn dùng ở đây lên xuống theo lãi suất điều hành, thứ mà quy tắc Taylor ở bài số 2 giúp bạn đoán chiều.",
+      "sources": [
+        { "name": "Bankrate — Time value of money", "url": "https://www.bankrate.com/investing/time-value-of-money/" },
+        { "name": "AccountingTools — How to calculate present value", "url": "https://accountingtools.com/articles/how-to-calculate-present-value.html" }
+      ]
+    },
+    {
+      "id": "llm-knowledge-cutoff-frozen-training-data",
+      "category": "ai",
+      "kind": "why",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Tại sao chatbot AI thông minh vậy mà không biết hôm nay là ngày mấy?",
+      "hook": "Bạn hỏi một chatbot về giá vàng tuần này, nó trả lời rất tự tin bằng một con số của năm ngoái. Bạn hỏi ai vừa vô địch giải bóng đá, nó kể về mùa giải trước như chuyện mới. Một cỗ máy viết được luận văn lại lơ ngơ như người vừa tỉnh dậy sau giấc ngủ dài. Thật ra, đó gần như là chuyện đã xảy ra.",
+      "body": [
+        "Mô hình ngôn ngữ lớn học từ một khối dữ liệu khổng lồ được thu thập đến một thời điểm nhất định, gọi là **mốc cắt kiến thức** (knowledge cutoff). Quá trình huấn luyện kéo dài nhiều tháng và rất tốn kém, nên dữ liệu phải bị \"đóng băng\" trước khi huấn luyện bắt đầu, rồi mô hình còn qua nhiều tháng kiểm thử trước khi ra mắt. Kết quả là ngay ngày đầu phát hành, kiến thức của nó đã cũ vài tháng, và càng dùng lâu khoảng cách càng lớn. Bản thân mô hình không có đồng hồ; nó chỉ biết ngày hôm nay nếu hệ thống ghi ngày vào cuộc trò chuyện.",
+        "Vấn đề không chỉ là thiếu tin mới. Một nghiên cứu năm 2024 trên arXiv của các nhà nghiên cứu Johns Hopkins, mang tên \"Dated Data\", cho thấy **mốc cắt hiệu dụng** của nhiều mô hình thường lệch đáng kể so với mốc công bố, một phần vì các bản thu thập web mới vẫn chứa rất nhiều trang cũ. Nguy hiểm hơn, như nhiều tài liệu kỹ thuật lưu ý, khi không được tra cứu, mô hình vẫn trả lời câu hỏi về sự kiện sau mốc cắt một cách tự tin bằng thông tin lỗi thời, không hề báo hiệu rằng mình có thể đã cũ.",
+        "Cách khắc phục phổ biến là cho mô hình công cụ tìm kiếm hoặc nạp tài liệu mới vào ngữ cảnh, để nó trả lời dựa trên nguồn hiện hành thay vì trí nhớ. Nhưng đây cũng có giới hạn: mô hình có thể chọn nhầm nguồn kém, hoặc trộn thông tin mới với hiểu biết cũ. Với những thứ thay đổi nhanh như giá cả, lãi suất, luật thuế hay lịch thi, hãy coi câu trả lời không kèm nguồn của AI như lời một người bạn vừa đi công tác xa về: đáng nghe, nhưng phải kiểm tra lại."
+      ],
+      "example": {
+        "title": "Ba câu nên thêm khi hỏi AI chuyện thời sự",
+        "text": "Thứ nhất, cho nó biết ngày: \"Hôm nay là 27/12/2026\". Thứ hai, hỏi thẳng: \"Mốc cắt kiến thức của bạn là khi nào, và thông tin này có thể đã thay đổi sau đó không?\". Thứ ba, nếu công cụ có tìm kiếm, yêu cầu: \"Hãy tra cứu và dẫn link nguồn\". Với câu hỏi kiểu lãi suất tiết kiệm của ngân hàng tháng này hay hạn nộp quyết toán thuế, ba câu này giúp bạn tránh dựa vào con số của năm ngoái."
+      },
+      "takeaway": "AI giống người bạn uyên bác vừa ngủ một giấc dài: kiến thức rộng, nhưng tin tức thì cũ. Hỏi chuyện hôm nay, hãy nói cho nó biết hôm nay là ngày nào và đòi nguồn.",
+      "link": "Ra quyết định bằng dữ liệu đến trễ cũng là bài toán hằng ngày của ngân hàng trung ương ở bài số 2: số liệu lạm phát luôn là ảnh chụp của tháng trước.",
+      "sources": [
+        { "name": "arXiv — Dated Data: Tracing Knowledge Cutoffs in Large Language Models (Cheng et al., 2024)", "url": "https://arxiv.org/abs/2403.12958" },
+        { "name": "Allen Institute for AI — Knowledge cutoffs", "url": "https://allenai.org/blog/knowledge-cutoffs" },
+        { "name": "Wikipedia — Knowledge cutoff", "url": "https://en.wikipedia.org/wiki/Knowledge_cutoff" }
+      ]
+    }
+  ]
+}
