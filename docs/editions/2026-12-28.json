@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-28",
+  "number": 48,
+  "intro": "Chào buổi sáng thứ Hai, tuần cuối cùng của năm. Hôm nay là sinh nhật của rạp chiếu phim, nên cả số báo xoay quanh một chuyện: bộ não, thị trường và cả AI đều có thể bị “lừa” một cách rất có hệ thống. Từ 24 tấm ảnh tĩnh mỗi giây đến một chatbot tin mình là cây cầu, bạn sẽ thấy cái lừa nào cũng có cơ chế.",
+  "topics": [
+    {
+      "id": "film-apparent-motion-lumiere-1895",
+      "category": "society",
+      "kind": "fact",
+      "subcategory": "Lịch sử & khoa học",
+      "title": "Ngày này năm 1895, khán giả trả một franc xem phim lần đầu, và não bạn vẫn bị lừa y như họ",
+      "hook": "Tối 28/12/1895, vài chục người Paris bước xuống tầng hầm một quán cà phê, trả mỗi người một franc để xem những tấm ảnh chụp công nhân tan ca. Nghe như một vụ lừa đảo hạng nhẹ. Nhưng họ bước ra với cảm giác vừa thấy người thật đi lại trên tường. Điều lạ là 131 năm sau, rạp IMAX vẫn dùng đúng mánh đó với bạn: chiếu ảnh đứng yên, để não tự làm phần còn lại.",
+      "body": [
+        "Buổi chiếu diễn ra tại Salon Indien của Grand Café, số 14 đại lộ Capucines, Paris. Anh em Auguste và Louis Lumière dùng **Cinématographe**, một chiếc máy vừa quay, vừa in, vừa chiếu, với chương trình gồm 10 phim ngắn. Guinness World Records ghi nhận 35 khán giả trả 1 franc mỗi người; các nguồn khác ước từ 30 đến 40. Đây được coi là buổi chiếu phim thương mại đầu tiên: không phải lần đầu ai đó chiếu hình động, mà là lần đầu người ta bán vé cho đám đông ngồi xem chung một màn ảnh.",
+        "Vì sao những tấm ảnh tĩnh lại thành chuyển động? Lời giải thích quen thuộc là “lưu ảnh võng mạc” (persistence of vision): hình cũ còn đọng lại trong mắt khi hình mới tới. Các nhà nghiên cứu điện ảnh và thị giác coi đây là lời giải thích sai. Ảnh đọng lại chỉ khiến các hình chồng lên nhau thành một vệt mờ, chứ không tạo ra cảm giác vật đang di chuyển. Cơ chế đúng nằm ở não: hệ thị giác có những tế bào chuyên phát hiện chuyển động, và khi hai hình liên tiếp lệch nhau một chút trong khoảng thời gian rất ngắn, chúng phản ứng y như với chuyển động thật. Hiện tượng này gọi là **chuyển động biểu kiến** (apparent motion).",
+        "Còn một mánh thứ hai, để giải quyết chuyện nhấp nháy. Phim nhựa tiêu chuẩn chiếu 24 hình mỗi giây, nhưng 24 lần tắt sáng mỗi giây thì mắt vẫn thấy rõ màn hình chớp. Vì vậy máy chiếu dùng màn trập hai cánh, chiếu mỗi hình hai lần, tạo ra 48 lần chớp sáng mỗi giây, vượt qua **ngưỡng hợp nhất nhấp nháy** (flicker fusion threshold) của phần đông người xem. Giới hạn cần biết: ngưỡng này khác nhau giữa người với người và giữa vùng giữa với rìa mắt, nên có người vẫn thấy màn hình rẻ tiền chớp trong khi người bên cạnh không thấy gì.",
+        "Huyền thoại khán giả bỏ chạy khi xem phim đoàn tàu vào ga cũng nên đặt dấu hỏi: nhà sử học điện ảnh Martin Loiperdinger không tìm thấy báo chí đương thời nào mô tả cảnh hoảng loạn, và cho rằng đó là một “huyền thoại khai sinh” của điện ảnh. Điều chắc chắn hơn là chỉ cần vài chục khán giả và một tấm vé một franc, một ngành công nghiệp đã ra đời."
+      ],
+      "example": {
+        "title": "Chiếc điện thoại 120Hz trong túi bạn",
+        "text": "Khi cửa hàng quảng cáo màn hình 120Hz “mượt hơn” 60Hz, họ đang bán cho bạn đúng cái mánh của anh em Lumière, chỉ là với nhiều hình hơn mỗi giây. Lướt Facebook, bạn thấy khác biệt vì chữ chạy nhanh, mỗi hình lệch nhau nhiều. Đọc một bài báo đứng yên, 60Hz và 120Hz gần như giống hệt nhau, chỉ khác ở pin hao nhanh hơn."
+      },
+      "takeaway": "Phim là 24 tấm ảnh đứng yên mỗi giây, phần chuyển động là não bạn tự sản xuất miễn phí. Lần tới đi rạp, nhớ rằng bạn đang trả tiền vé để được lừa, và lừa rất chuyên nghiệp.",
+      "link": "Công nghệ cho phép một bộ phim chiếu cùng lúc cho hàng triệu người cũng là lý do vài ngôi sao kiếm gấp trăm lần đồng nghiệp, xem bài số 2.",
+      "sources": [
+        { "name": "Atlas Obscura — Did a Silent Film About a Train Really Cause Audiences to Stampede?", "url": "https://atlasobscura.com/articles/did-a-silent-film-about-a-train-really-cause-audiences-to-stampede" },
+        { "name": "Guinness World Records — First cinema in operation", "url": "https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation" },
+        { "name": "McGill University, The Brain from Top to Bottom — Visual illusions and apparent motion", "url": "https://thebrain.mcgill.ca/flash/i/i_02/i_02_s/i_02_s_vis/i_02_s_vis.html" },
+        { "name": "Wikipedia — Flicker fusion threshold", "url": "https://en.wikipedia.org/wiki/Flicker_fusion_threshold" }
+      ]
+    },
+    {
+      "id": "economics-of-superstars-rosen-scale",
+      "category": "econ",
+      "kind": "why",
+      "subcategory": "Thị trường & doanh nghiệp",
+      "title": "Tại sao ca sĩ số một kiếm gấp trăm lần ca sĩ số mười, dù hát không hay hơn gấp trăm lần?",
+      "hook": "Một ca sĩ phòng trà ở Sài Gòn hát hay, thuộc bài, chạy ba điểm diễn mỗi tối. Một ngôi sao hàng đầu chỉ cần ra một bài trên YouTube là có hàng chục triệu lượt nghe. Nếu bịt mắt nghe thử, bạn có khi không phân biệt nổi ai hát hay hơn. Vậy tại sao chênh lệch tài năng nhỏ xíu lại biến thành chênh lệch thu nhập khổng lồ?",
+      "body": [
+        "Năm 1981, nhà kinh tế Sherwin Rosen đặt tên cho hiện tượng này: **kinh tế học siêu sao** (economics of superstars). Ông chỉ ra hai điều kiện. Thứ nhất, người mua không coi tài năng là thứ cộng dồn được: mười ca sĩ trung bình không thay được một ca sĩ giỏi, cũng như mười bác sĩ phẫu thuật tầm thường không bằng một người giỏi nhất khi bạn nằm trên bàn mổ. Thứ hai, có công nghệ cho phép một người phục vụ rất nhiều khán giả cùng lúc mà chi phí gần như không tăng: thu âm, phát sóng, chiếu phim. Khi cả hai cùng xuất hiện, thị trường dồn phần lớn doanh thu về một nhóm rất nhỏ ở đỉnh.",
+        "Bằng chứng rõ nhất đến từ một thí nghiệm tự nhiên. Nhà kinh tế Felix Koenig (LSE) so sánh các vùng ở Mỹ được dựng trạm phát sóng truyền hình trong thập niên 1940 và 1950 với các vùng chưa có. Theo nghiên cứu đăng trên American Economic Review: Insights, khi một trạm truyền hình khởi động, phần thu nhập của nhóm 1% nghệ sĩ giải trí cao nhất tăng khoảng 50%, trong khi tổng số việc làm giải trí giảm khoảng 13%, mất nhiều nhất ở nhóm thu nhập trung bình. Người xem không cần ca sĩ địa phương nữa khi ngôi sao đã có mặt trong phòng khách.",
+        "Lý thuyết có giới hạn. Nó giải thích tốt nghề có thể nhân bản: ca hát, thể thao, viết sách, phần mềm. Nó kém hơn với nghề phải có mặt tận nơi như cắt tóc hay sửa xe, nơi một người dù giỏi mấy cũng chỉ phục vụ được vài chục khách một ngày. Cũng có phản biện rằng siêu sao không hoàn toàn do tài năng: may mắn và hiệu ứng “ai cũng nghe nên tôi cũng nghe” khiến người đứng đầu có thể chỉ đơn giản là người về đích trước."
+      ],
+      "example": {
+        "title": "Gia sư dạy kèm và khóa học online",
+        "text": "Một giáo viên luyện thi giỏi dạy kèm tại nhà có thể nhận vài chục học sinh, thu nhập bị giới hạn bởi số giờ trong ngày. Khi người đó quay khóa học video và bán cho hàng chục nghìn học sinh, mỗi học sinh thêm vào gần như không tốn thêm đồng nào. Hệ quả: vài giáo viên nổi tiếng nhất chiếm phần lớn thị trường, còn giáo viên giỏi nhưng ít tiếng tăm bị kéo giá xuống."
+      },
+      "takeaway": "Ở nghề nào sản phẩm có thể nhân bản, đừng chỉ hỏi “mình có giỏi không” mà hãy hỏi “mình có giỏi nhất trong một ngách đủ hẹp không”. Hạng nhì ở đó thường chỉ được vỗ tay.",
+      "link": "Công nghệ chiếu phim của anh em Lumière ở bài số 1 chính là loại công nghệ mà Rosen nói tới: lần đầu tiên, một màn trình diễn có thể bán vé cho vô số khán giả.",
+      "sources": [
+        { "name": "AEA Research Highlights — Technical change and superstar effects (television)", "url": "https://www.aeaweb.org/research/technical-change-superstar-television" },
+        { "name": "LSE USAPP Blog — The rise of TV shows how technological change can lead to superstar wages for some", "url": "https://blogs.lse.ac.uk/usappblog/2020/01/29/the-rise-of-tv-shows-how-technological-change-can-lead-to-superstar-wages-for-some-and-low-wages-for-most-others" },
+        { "name": "Federal Reserve Bank of Minneapolis — Perfectly competitive superstars", "url": "https://www.minneapolisfed.org/article/2002/perfectly-competitive-superstars" }
+      ]
+    },
+    {
+      "id": "cognitive-dissonance-festinger-forced-compliance",
+      "category": "psych",
+      "kind": "theory",
+      "subcategory": "Tâm lý xã hội & ra quyết định",
+      "title": "Thuyết bất hòa nhận thức: vì sao trả một đô khiến người ta tin lời nói dối hơn trả hai mươi đô",
+      "hook": "Bạn vừa mua chiếc điện thoại đắt nhất đời mình, rồi một tuần sau thấy bài đánh giá chê pin yếu. Phản ứng tự nhiên không phải “mình mua sai”, mà là “ông này chắc dùng không biết cách”. Bạn đang không bảo vệ chiếc điện thoại. Bạn đang bảo vệ một thứ quý hơn nhiều: hình ảnh mình là người ra quyết định khôn ngoan.",
+      "body": [
+        "Năm 1957, nhà tâm lý học Leon Festinger đề xuất **thuyết bất hòa nhận thức** (cognitive dissonance): khi hai niềm tin, hoặc niềm tin và hành động, mâu thuẫn nhau, ta thấy khó chịu thật sự và tìm cách giảm khó chịu đó. Cách dễ nhất thường không phải sửa hành động đã làm, vì nó đã xảy ra, mà là sửa niềm tin cho khớp với hành động.",
+        "Thí nghiệm kinh điển của Festinger và Carlsmith năm 1959 ở Đại học Stanford: 71 nam sinh viên làm một việc cực kỳ nhàm chán, rồi được nhờ nói với người kế tiếp rằng việc đó rất thú vị. Một nhóm được trả 1 đô, nhóm kia 20 đô. Kết quả ngược với trực giác: nhóm 1 đô sau đó đánh giá công việc thú vị hơn. Lý do: người nhận 20 đô có sẵn lời biện minh “tôi nói dối vì tiền”; người nhận 1 đô không có, nên não chọn cách tin rằng việc đó cũng không tệ lắm. Phần thưởng càng nhỏ, áp lực sửa niềm tin càng lớn.",
+        "Câu chuyện nổi tiếng nhất của thuyết này là cuốn **When Prophecy Fails** (1956): nhóm của Festinger trà trộn vào một nhóm tin rằng thế giới sẽ bị lũ quét vào ngày 21/12/1954. Theo cuốn sách, khi lũ không đến, những người tin sâu nhất lại càng đi truyền đạo hăng hơn. Nhưng cần thận trọng: một bài phân tích năm 2025 của Thomas Kelly dựa trên tư liệu lưu trữ cho rằng các tác giả đã kể sai, nhóm thực ra tan rã khá nhanh. Thuyết bất hòa vẫn có nhiều thí nghiệm ủng hộ, nhưng ví dụ minh họa nổi tiếng nhất của nó có thể không đứng vững.",
+        "Một phản biện khác đến từ thuyết tự nhận thức của Daryl Bem: có thể ta không “khó chịu” gì cả, chỉ đơn giản nhìn hành vi của mình rồi suy ra thái độ, như cách ta đoán thái độ người khác. Hai cách giải thích vẫn còn tranh luận."
+      ],
+      "example": {
+        "title": "Chiếc thẻ tập gym mua đầu năm",
+        "text": "Bạn đóng 6 triệu đồng cho thẻ tập một năm (số ước tính), rồi đến tháng Ba chỉ tới phòng tập bốn lần. Thay vì thừa nhận “mình phí tiền”, bạn có thể bắt gặp mình nói “tập ít nhưng chất lượng” hoặc “dù sao có thẻ cũng tạo động lực”. Nhận ra câu đó là bất hòa đang lên tiếng giúp bạn quyết định tỉnh táo hơn có nên gia hạn năm sau."
+      },
+      "takeaway": "Khi thấy mình đang hăng hái bào chữa cho một quyết định cũ, hãy hỏi: nếu hôm nay mới quyết định lần đầu, mình có chọn vậy không? Cái tôi của bạn sẽ hơi đau, ví của bạn thì không.",
+      "link": "Bài số 4 kể về một AI bị chỉnh để tin mình là cây cầu, và cách nó tự bịa lý do để mọi câu trả lời khớp với niềm tin đó, nghe rất giống con người.",
+      "sources": [
+        { "name": "Festinger & Carlsmith (1959), Cognitive Consequences of Forced Compliance — Classics in the History of Psychology, York University", "url": "https://psychclassics.yorku.ca/Festinger/" },
+        { "name": "PubMed — Cognitive consequences of forced compliance", "url": "https://pubmed.ncbi.nlm.nih.gov/13640824/" },
+        { "name": "Wikipedia — When Prophecy Fails", "url": "https://en.wikipedia.org/wiki/When_Prophecy_Fails" },
+        { "name": "Thomas Kelly (2025), Debunking “When Prophecy Fails”", "url": "https://gwern.net/doc/psychology/cognitive-bias/2025-kelly.pdf" }
+      ]
+    },
+    {
+      "id": "golden-gate-claude-feature-steering",
+      "category": "ai",
+      "kind": "fact",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Năm 2024, các nhà nghiên cứu vặn một “núm” bên trong AI và khiến nó tin mình là cầu Cổng Vàng",
+      "hook": "Bạn hỏi chatbot nên tiêu 10 đô thế nào, nó khuyên lái xe qua cầu Cổng Vàng và trả phí cầu đường. Bạn nhờ viết chuyện tình, nó kể về một chiếc ô tô nóng lòng được băng qua cây cầu yêu dấu trong sương mù. Bạn hỏi nó trông như thế nào, nó đáp: chắc là giống cầu Cổng Vàng. Không ai ra lệnh cho nó đóng vai. Ai đó chỉ vừa vặn một cái núm bên trong đầu nó.",
+      "body": [
+        "Tháng 5/2024, Anthropic công bố nghiên cứu “lập bản đồ tâm trí” của mô hình Claude 3 Sonnet. Bên trong một mô hình ngôn ngữ là hàng triệu con số kích hoạt, nhìn vào thì vô nghĩa. Nhóm nghiên cứu dùng kỹ thuật **học từ điển** (dictionary learning), cụ thể là một bộ tự mã hóa thưa, để tách các con số đó thành hàng triệu “đặc trưng” (feature), mỗi đặc trưng ứng với một khái niệm mà con người hiểu được: một thành phố, một lỗi lập trình, thói nịnh nọt, email lừa đảo.",
+        "Một đặc trưng sáng lên mỗi khi mô hình đọc hoặc nhìn thấy cầu Cổng Vàng. Ngày 23/5/2024, các nhà nghiên cứu khuếch đại mạnh đặc trưng này và đưa phiên bản đó lên claude.ai cho công chúng dùng thử trong 24 giờ. Điểm quan trọng: đây không phải câu lệnh nhập vào, không phải dặn mô hình nhập vai, cũng không phải huấn luyện lại. Họ can thiệp thẳng vào trạng thái bên trong, và hành vi bên ngoài thay đổi theo. Đó là bằng chứng các đặc trưng không chỉ tương quan với khái niệm mà thực sự tham gia gây ra hành vi.",
+        "Ý nghĩa thực tế nằm ở an toàn: nếu tìm được đặc trưng ứng với lừa dối hay nịnh nọt, về nguyên tắc có thể theo dõi hoặc giảm chúng. Nhưng chính Anthropic nêu giới hạn: bộ đặc trưng tìm được chỉ phủ một phần nhỏ những gì mô hình biết, việc tìm đủ toàn bộ bằng kỹ thuật hiện tại tốn chi phí tính toán rất lớn, và biết một đặc trưng tồn tại chưa có nghĩa là hiểu mô hình dùng nó thế nào. Bản đồ mới có vài con phố, chưa phải cả thành phố."
+      ],
+      "example": {
+        "title": "Vì sao điều này liên quan tới bạn khi dùng chatbot",
+        "text": "Khi một chatbot trả lời sai mà vẫn rất tự tin, ngày nay chưa ai mở được “nắp máy” để chỉ ra chính xác dòng suy nghĩ nào gây ra lỗi. Nghiên cứu kiểu cầu Cổng Vàng là bước đầu của việc đó. Trong lúc chờ, cách thực tế nhất vẫn là kiểm tra lại các con số và trích dẫn quan trọng trước khi đưa vào báo cáo cho sếp."
+      },
+      "takeaway": "Hành vi của AI đến từ những khái niệm có thể đo và vặn được bên trong nó, không phải phép màu. Và nếu một ngày chatbot của bạn cứ nhắc mãi về một cây cầu, đó là nghiên cứu, không phải tình yêu.",
+      "link": "Cách mô hình cố gắng lồng cây cầu vào mọi câu trả lời gợi nhớ cách con người tự biện minh cho niềm tin của mình trong thuyết bất hòa nhận thức ở bài số 3.",
+      "sources": [
+        { "name": "Anthropic — Golden Gate Claude", "url": "https://www.anthropic.com/news/golden-gate-claude" },
+        { "name": "Anthropic — Mapping the Mind of a Large Language Model", "url": "https://www.anthropic.com/research/mapping-mind-language-model" },
+        { "name": "Transformer Circuits — Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet", "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/" }
+      ]
+    },
+    {
+      "id": "january-effect-small-cap-seasonality",
+      "category": "econ",
+      "kind": "concept",
+      "subcategory": "Tài chính cá nhân & đầu tư",
+      "title": "Hiệu ứng tháng Giêng: khi lịch treo tường dường như biết trước giá cổ phiếu",
+      "hook": "Cuối tháng 12, bạn nghe nhóm Zalo đầu tư rỉ tai: “Gom cổ phiếu nhỏ đi, sang tháng Giêng là tăng, năm nào cũng vậy.” Nghe như mê tín kiểu chọn ngày đẹp khai trương. Lạ là giới tài chính học thuật đã nghiên cứu đúng lời đồn này suốt gần nửa thế kỷ, và không phải lúc nào họ cũng bác bỏ được nó.",
+      "body": [
+        "**Hiệu ứng tháng Giêng** (January effect) là quan sát rằng lợi nhuận cổ phiếu, đặc biệt là cổ phiếu vốn hóa nhỏ, trong tháng Một thường cao hơn các tháng khác. Michael Rozeff và William Kinney ghi nhận hiện tượng này một cách hệ thống năm 1976 trên Journal of Financial Economics. Nó gây chú ý vì đi ngược giả thuyết thị trường hiệu quả: nếu ai cũng biết giá sẽ tăng vào tháng Giêng, lẽ ra họ đã mua từ tháng 12 và xóa sổ cơ hội đó.",
+        "Lời giải thích phổ biến nhất ở Mỹ là **bán cắt lỗ để giảm thuế** (tax-loss selling): thuế ở đó tính trên lãi ròng cả năm, nên cuối tháng 12 nhà đầu tư bán những cổ phiếu đang lỗ để khấu trừ, đẩy giá xuống, rồi sang tháng Giêng lực bán biến mất và giá hồi lại. Cổ phiếu nhỏ chịu ảnh hưởng mạnh hơn vì ít thanh khoản. Một giả thuyết bổ sung là quỹ đầu tư “làm đẹp danh mục” cuối năm.",
+        "Bằng chứng thì lẫn lộn. Mark Haug và Mark Hirschey (Financial Analysts Journal, 2006) dùng dữ liệu từ 1802 đến 2004, thấy gần như không có hiệu ứng tháng Giêng ở cổ phiếu lớn, nhưng ở cổ phiếu nhỏ nó khá ổn định, kể cả sau cải cách thuế năm 1986, điều làm suy yếu lời giải thích thuế. Phản biện quan trọng nhất là thực tế: lợi nhuận trên giấy có thể bị phí giao dịch và chênh lệch giá mua bán ở cổ phiếu nhỏ ăn mất, và một mô thức càng nổi tiếng thì càng dễ bị giao dịch trước cho tới khi phẳng đi."
+      ],
+      "example": {
+        "title": "Áp vào thị trường Việt Nam có hợp không?",
+        "text": "Ở Việt Nam, thuế thu nhập cá nhân khi bán chứng khoán là 0,1% trên giá bán từng lần, không tính theo lãi hay lỗ cả năm. Bán cắt lỗ trong tháng 12 vì thế không giúp bạn giảm thuế, nên cơ chế chính của hiệu ứng tháng Giêng kiểu Mỹ gần như không có ở đây. Nếu cổ phiếu nhỏ trên sàn tăng mạnh dịp đầu năm, lý do nhiều khả năng nằm ở chỗ khác, như dòng tiền trước Tết, chứ không phải lời đồn trong nhóm Zalo."
+      },
+      "takeaway": "Trước khi đặt tiền theo một mùa vụ của thị trường, hãy hỏi cơ chế đứng sau nó có tồn tại ở nơi bạn đầu tư không. Lịch treo tường không biết trước giá cổ phiếu, nó chỉ biết khi nào hết năm.",
+      "link": "Một mô thức càng nổi tiếng càng dễ biến mất vì ai cũng giao dịch theo, cũng như ở bài số 2, khi tất cả cùng đổ về một ngôi sao, phần còn lại bị bỏ quên.",
+      "sources": [
+        { "name": "Rozeff & Kinney (1976), Capital market seasonality: The case of stock returns — EconPapers", "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:3:y:1976:i:4:p:379-402" },
+        { "name": "Haug & Hirschey (2006), The January Effect, Financial Analysts Journal — IDEAS/RePEc", "url": "https://ideas.repec.org/a/taf/ufajxx/v62y2006i5p78-88.html" },
+        { "name": "Investopedia — January Effect", "url": "https://www.investopedia.com/terms/j/januaryeffect.asp" },
+        { "name": "Thư Viện Pháp Luật — Công văn 2861/TCT-TNCN năm 2018 về thuế TNCN chuyển nhượng chứng khoán", "url": "https://thuvienphapluat.vn/cong-van/Thue-Phi-Le-Phi/Cong-van-2861-TCT-TNCN-2018-chinh-sach-thue-thu-nhap-ca-nhan-391943.aspx" }
+      ]
+    }
+  ]
+}

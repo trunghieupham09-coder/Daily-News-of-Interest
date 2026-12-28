@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-28",
+      "number": 48,
+      "readMinutes": 9,
+      "topics": [
+        {
+          "id": "film-apparent-motion-lumiere-1895",
+          "title": "Ngày này năm 1895, khán giả trả một franc xem phim lần đầu, và não bạn vẫn bị lừa y như họ",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "economics-of-superstars-rosen-scale",
+          "title": "Tại sao ca sĩ số một kiếm gấp trăm lần ca sĩ số mười, dù hát không hay hơn gấp trăm lần?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "cognitive-dissonance-festinger-forced-compliance",
+          "title": "Thuyết bất hòa nhận thức: vì sao trả một đô khiến người ta tin lời nói dối hơn trả hai mươi đô",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "golden-gate-claude-feature-steering",
+          "title": "Năm 2024, các nhà nghiên cứu vặn một “núm” bên trong AI và khiến nó tin mình là cầu Cổng Vàng",
+          "category": "ai",
+          "kind": "fact"
+        },
+        {
+          "id": "january-effect-small-cap-seasonality",
+          "title": "Hiệu ứng tháng Giêng: khi lịch treo tường dường như biết trước giá cổ phiếu",
+          "category": "econ",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "number": 47,
       "readMinutes": 8,
