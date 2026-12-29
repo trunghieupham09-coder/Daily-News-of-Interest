@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-29",
+      "number": 49,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "halo-effect-global-impression-trait-ratings",
+          "title": "Hiệu ứng hào quang: vì sao một điểm sáng khiến bạn chấm cao mọi thứ còn lại",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "window-dressing-year-end-portfolio-cosmetics",
+          "title": "“Trang điểm danh mục”: vì sao quỹ đầu tư vội mua cổ phiếu thắng vào tuần cuối năm",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "blue-fireworks-copper-chloride-temperature-window",
+          "title": "Tại sao pháo hoa đỏ, xanh lá rực rỡ nhưng màu xanh dương luôn nhạt nhòa?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "airline-overbooking-no-show-expected-value",
+          "title": "Tại sao hãng bay cố tình bán nhiều vé hơn số ghế trên máy bay?",
+          "category": "econ",
+          "kind": "why"
+        },
+        {
+          "id": "ai-agent-task-time-horizon-doubling",
+          "title": "Độ dài công việc AI tự làm trọn vẹn đã tăng gấp đôi khoảng mỗi 7 tháng kể từ 2019",
+          "category": "ai",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "number": 48,
       "readMinutes": 9,

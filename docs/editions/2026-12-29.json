@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-29",
+  "number": 49,
+  "intro": "Chào buổi sáng thứ Ba, còn ba ngày nữa là hết năm. Đây là mùa mọi thứ được trang điểm: người ta chấm điểm nhau bằng ấn tượng đầu, quỹ đầu tư dọn danh mục cho đẹp, bầu trời được tô màu bằng kim loại. Hôm nay bạn sẽ xem phía sau lớp trang điểm có gì, và vì sao xác suất nhân lên nhau thì khó đùa.",
+  "topics": [
+    {
+      "id": "halo-effect-global-impression-trait-ratings",
+      "category": "psych",
+      "kind": "concept",
+      "subcategory": "Thiên kiến nhận thức",
+      "title": "Hiệu ứng hào quang: vì sao một điểm sáng khiến bạn chấm cao mọi thứ còn lại",
+      "hook": "Một ứng viên bước vào phòng phỏng vấn, cười tươi, bắt tay chắc, áo sơ mi phẳng phiu. Mười phút sau, cả hội đồng đồng ý rằng anh ta “có vẻ chăm chỉ, trung thực và giỏi Excel”. Không ai hỏi câu nào về Excel. Điều thú vị là những người chấm điểm thề rằng nụ cười không ảnh hưởng gì tới họ.",
+      "body": [
+        "**Hiệu ứng hào quang** (halo effect) là xu hướng để một ấn tượng chung, tốt hoặc xấu, lan sang cách bạn đánh giá những đặc điểm riêng lẽ ra phải chấm độc lập. Thấy một người dễ mến, bạn có xu hướng tin họ cũng thông minh, tử tế và có năng lực. Chiều ngược lại cũng đúng: một ấn tượng xấu ban đầu kéo điểm mọi thứ khác xuống, đôi khi gọi là hiệu ứng “sừng quỷ”. Cơ chế nằm ở chỗ não không chấm từng tiêu chí riêng mà dùng cảm giác tổng thể làm lối tắt cho các câu hỏi khó trả lời.",
+        "Tên gọi đến từ Edward Thorndike. Năm 1920, ông phân tích bảng điểm sĩ quan chấm cho học viên không quân, dùng thật để xét lương và thăng chức, và thấy các phẩm chất khác nhau bị chấm giống nhau một cách khó tin, như thể sĩ quan chỉ nghĩ người đó “nói chung là tốt” hoặc “nói chung là kém”. Năm 1977, Richard Nisbett và Timothy Wilson cho 118 sinh viên xem video một giảng viên nói giọng châu Âu, một bản thân thiện, một bản lạnh lùng. Nhóm xem bản thân thiện chấm ngoại hình, cử chỉ và giọng nói của ông là dễ chịu; nhóm kia chấm chính những thứ đó là khó chịu. Và người tham gia không nhận ra mình bị ảnh hưởng.",
+        "Hiệu ứng này xuất hiện ở phỏng vấn tuyển dụng, đánh giá cuối năm, chấm bài thi và cả cách bạn chọn mua hàng của một thương hiệu đã từng làm bạn hài lòng. Nhưng cần một giới hạn: không phải mọi sự tương quan giữa các điểm đều là lỗi. Một bài tổng quan năm 1993 của Kevin Murphy và cộng sự chỉ ra rằng nhiều phẩm chất thật sự đi cùng nhau, nên điểm giống nhau đôi khi phản ánh đúng thực tế. Vấn đề chỉ nảy sinh khi ấn tượng chung thay thế cho bằng chứng cụ thể."
+      ],
+      "example": {
+        "title": "Kỳ đánh giá cuối năm ở công ty bạn",
+        "text": "Tháng 12, một đồng nghiệp vừa chốt được hợp đồng lớn vào tuần trước. Khi chấm KPI cả năm, sếp dễ cho người này điểm cao luôn ở mục “tuân thủ quy trình” và “làm việc nhóm”, dù hai mục đó không liên quan tới hợp đồng. Cách chống: chấm từng tiêu chí cho tất cả mọi người trước rồi mới sang tiêu chí sau, thay vì chấm hết một người rồi mới sang người khác."
+      },
+      "takeaway": "Một nụ cười đẹp đáng giá một điểm cộng ở mục nụ cười, không phải ở mục Excel. Khi chấm ai đó, hãy chấm theo từng cột, đừng chấm theo từng người.",
+      "link": "Giới quản lý quỹ hiểu rất rõ hiệu ứng hào quang và tận dụng nó vào đúng những ngày này của năm, xem bài số 2.",
+      "sources": [
+        { "name": "Thorndike (1920), A Constant Error in Psychological Ratings — bản PDF", "url": "https://gwern.net/doc/psychology/personality/1920-thorndike.pdf" },
+        { "name": "Nisbett & Wilson (1977), The halo effect: Evidence for unconscious alteration of judgments — University of Michigan Deep Blue", "url": "https://deepblue.lib.umich.edu/items/da93fb79-74ef-4ff0-a1fe-da088de2dc42" },
+        { "name": "Ethics Unwrapped (UT Austin) — Halo effect", "url": "https://ethicsunwrapped.utexas.edu/glossary/halo-effect" }
+      ]
+    },
+    {
+      "id": "window-dressing-year-end-portfolio-cosmetics",
+      "category": "econ",
+      "kind": "concept",
+      "subcategory": "Tài chính cá nhân & đầu tư",
+      "title": "“Trang điểm danh mục”: vì sao quỹ đầu tư vội mua cổ phiếu thắng vào tuần cuối năm",
+      "hook": "Trước khi khách tới nhà, bạn nhét hết đống đồ lộn xộn vào tủ và đặt một bình hoa lên bàn. Nhà không sạch hơn, chỉ trông sạch hơn. Hóa ra một số quỹ đầu tư quản lý hàng tỷ đô cũng làm đúng việc đó vào những ngày này, chỉ là thay bình hoa bằng cổ phiếu đã tăng giá mạnh nhất năm.",
+      "body": [
+        "**Trang điểm danh mục** (window dressing) là việc người quản lý quỹ, gần cuối quý hoặc cuối năm, bán những cổ phiếu thua lỗ và mua những cổ phiếu đã tăng mạnh, để bản báo cáo danh mục gửi nhà đầu tư trông “thông minh” hơn. Lợi nhuận thật của năm không đổi, vì cổ phiếu thắng được mua sau khi đã tăng. Nhưng người đọc báo cáo chỉ thấy danh sách cổ phiếu đang nắm giữ cuối kỳ, và thấy toàn những cái tên đình đám. Đây chính là hiệu ứng hào quang áp dụng vào tài chính: vài cái tên đẹp làm cả danh mục trông có năng lực.",
+        "Bằng chứng kinh điển đến từ Josef Lakonishok, Andrei Shleifer, Richard Thaler và Robert Vishny năm 1991. Họ nghiên cứu 769 quỹ hưu trí với tổng tài sản 129 tỷ đô cuối năm 1989 và thấy các nhà quản lý bán cổ phiếu thua lỗ mạnh hơn hẳn vào quý IV, đúng lúc bên ủy thác soi kỹ danh mục. Một biến thể đáng ngại hơn là **bơm giá cuối kỳ** (portfolio pumping): đặt lệnh mua lớn vào cổ phiếu đang nắm ngay phút chót để đẩy giá đóng cửa lên. Mark Carhart và cộng sự, trên Journal of Finance năm 2002, tìm thấy dấu hiệu rõ của hành vi này, mạnh nhất ở chính những quỹ có thành tích tốt nhất năm.",
+        "Giới hạn cần biết: không phải mọi giao dịch cuối năm đều là trang điểm. Nhà đầu tư còn bán lỗ để giảm thuế hoặc cơ cấu lại theo kế hoạch. Một số nhà bình luận cho rằng hiện tượng này giảm dần ở quỹ tương hỗ vì báo cáo ngày càng chi tiết và nhà đầu tư nhìn vào lợi nhuận nhiều năm hơn. Ở Việt Nam, chưa có nghiên cứu công khai đo trực tiếp hiện tượng này với các quỹ mở trong nước."
+      ],
+      "example": {
+        "title": "Đọc báo cáo quỹ mở của bạn sau Tết dương lịch",
+        "text": "Giả sử bạn đang góp 2 triệu đồng mỗi tháng vào một quỹ mở. Đầu tháng 1, quỹ gửi báo cáo với top 10 cổ phiếu toàn là mã tăng mạnh nhất năm. Thay vì vui, hãy so lợi nhuận 3 năm và 5 năm của quỹ với chỉ số tham chiếu, và so danh mục cuối năm với danh mục giữa năm. Nếu top 10 thay đổi chóng mặt chỉ trong quý IV, đó là tín hiệu đáng hỏi."
+      },
+      "takeaway": "Danh mục cuối năm là ảnh chụp đã chỉnh sửa, còn lợi nhuận nhiều năm mới là video quay liền. Đánh giá quỹ bằng video, đừng bằng ảnh đại diện.",
+      "link": "Vì sao người quản lý quỹ phải bận tâm tới vẻ bề ngoài? Vì người đánh giá họ cũng bị hiệu ứng hào quang ở bài số 1.",
+      "sources": [
+        { "name": "Lakonishok, Shleifer, Thaler & Vishny (1991), Window Dressing by Pension Fund Managers — NBER", "url": "https://www.nber.org/papers/w3617" },
+        { "name": "Carhart, Kaniel, Musto & Reed (2002), Leaning for the Tape — Journal of Finance (IDEAS/RePEc)", "url": "https://ideas.repec.org/a/bla/jfinan/v57y2002i2p661-693.html" },
+        { "name": "Knowledge at Wharton — Investors beware: some mutual fund managers inflate year-end returns", "url": "https://knowledge.wharton.upenn.edu/article/investors-beware-some-mutual-fund-managers-inflate-year-end-returns/" }
+      ]
+    },
+    {
+      "id": "blue-fireworks-copper-chloride-temperature-window",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Khoa học đời thường",
+      "title": "Tại sao pháo hoa đỏ, xanh lá rực rỡ nhưng màu xanh dương luôn nhạt nhòa?",
+      "hook": "Đêm giao thừa, bạn ngửa cổ xem pháo hoa và thấy đỏ rực, xanh lá chói, vàng óng, rồi thỉnh thoảng một quả xanh dương nhợt nhạt như bị ai vặn nhỏ độ sáng. Không phải đơn vị bắn pháo tiết kiệm. Màu xanh dương là bài toán khó nhất của ngành pháo hoa suốt hàng trăm năm, và nguyên nhân là nó quá dễ “cháy mất”.",
+      "body": [
+        "Màu pháo hoa đến từ các muối kim loại trộn trong viên pháo. Khi bị đốt nóng, electron trong nguyên tử kim loại nhận năng lượng và nhảy lên mức cao hơn, rồi rơi trở lại và nhả năng lượng thành ánh sáng ở những bước sóng rất riêng. Đây gọi là **phát xạ nguyên tử** (atomic emission). Theo Cục Khảo sát Địa chất Mỹ (USGS), stronti cho màu đỏ, bari cho xanh lá, natri cho vàng và đồng cho xanh dương. Trộn hai thứ lại sẽ ra màu mới, như đồng với stronti cho màu tím oải hương.",
+        "Vấn đề của màu xanh dương nằm ở chất phát sáng: đó là phân tử đồng clorua ở thể khí, hình thành trong lúc cháy. Phân tử này chỉ sống sót trong một **khoảng nhiệt độ hẹp**. Theo bản tin của Hội Vật lý Mỹ (APS), lửa hơi nguội thì chất phụ gia không bay hơi hết và màu mờ; lửa hơi nóng thì phân tử bị phân hủy và ánh sáng khác lấn át màu xanh. John Conkling, nguyên giám đốc Hiệp hội Pháo hoa Mỹ, giải thích rằng người ta làm đỏ và xanh lá sáng hơn bằng nhiên liệu cháy nóng hơn, nhưng không thể làm vậy với xanh dương vì sẽ “rửa trôi” màu.",
+        "Đổi lại, màu sắc có giá về môi trường. Muối stronti clorua tạo màu đỏ có thể sinh bụi độc, còn hợp chất bari cho màu xanh lá cũng gây lo ngại, nên các nhóm nghiên cứu đang thử những chất thay thế như bo cacbua. Một giới hạn khác là “màu” còn phụ thuộc mắt người xem: trên nền trời sáng đèn đô thị, sắc xanh dương vốn yếu càng khó nhận ra hơn so với khi bắn ở vùng tối."
+      ],
+      "example": {
+        "title": "Ngồi xem bắn pháo hoa đêm 31/12",
+        "text": "Lần tới xem pháo hoa giao thừa, bạn thử đếm: bao nhiêu quả đỏ, bao nhiêu quả xanh lá, bao nhiêu quả xanh dương thật sự đậm. Bạn sẽ thấy xanh dương thường xuất hiện dưới dạng điểm nhỏ hoặc vệt mảnh, hiếm khi là một bông lớn rực rỡ. Đó không phải do thiết kế lười, mà là nhà pháo hoa đang đi trên dây giữa “chưa đủ nóng” và “nóng quá”."
+      },
+      "takeaway": "Pháo hoa là bảng tuần hoàn biểu diễn trên trời, và màu xanh dương là diễn viên khó tính nhất. Năm nay thấy quả xanh dương nào đậm, hãy vỗ tay to hơn một chút.",
+      "link": "Sống chết trong một vùng hẹp, chỉ cần lệch một chút là hỏng cả: logic đó cũng đúng với AI làm việc nhiều bước ở bài số 5.",
+      "sources": [
+        { "name": "USGS — What minerals produce the colors in fireworks?", "url": "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks?page=1" },
+        { "name": "APS News — The showy science of fireworks", "url": "https://www.aps.org/apsnews/2026/06/the-showy-science-of-fireworks" },
+        { "name": "NPR / WUSF — Exploding the mystery of blue fireworks (John Conkling)", "url": "https://www.wusf.org/2013-07-04/exploding-the-mystery-of-blue-fireworks" },
+        { "name": "PBS NOVA — The science of fireworks", "url": "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors" }
+      ]
+    },
+    {
+      "id": "airline-overbooking-no-show-expected-value",
+      "category": "econ",
+      "kind": "why",
+      "subcategory": "Thị trường & doanh nghiệp",
+      "title": "Tại sao hãng bay cố tình bán nhiều vé hơn số ghế trên máy bay?",
+      "hook": "Bạn đặt vé về quê ăn Tết từ ba tháng trước, ra sân bay đúng giờ, và nhân viên quầy nói chuyến đã đầy. Cảm giác đầu tiên là bị lừa. Nhưng nếu hãng bay không bán quá số ghế, rất có thể vé của bạn đã đắt hơn ngay từ đầu.",
+      "body": [
+        "Ghế máy bay là **hàng hóa dễ hỏng** (perishable inventory): khi cửa máy bay đóng, ghế trống không bao giờ bán lại được nữa. Trong khi đó, một phần hành khách đã mua vé sẽ không xuất hiện, vì đổi kế hoạch, lỡ chuyến nối hoặc mua vé linh hoạt được hoàn tiền. Theo tài liệu của Đại học Bách khoa Hồng Kông (PolyU), nếu không bán vượt, gần như mọi chuyến đã “bán hết” sẽ cất cánh với vài ghế trống. Vì hãng có dữ liệu lịch sử về tỷ lệ vắng mặt của từng đường bay, họ có thể dự đoán khá chính xác bao nhiêu người sẽ không tới.",
+        "Quyết định bán thêm vé là một phép so sánh **giá trị kỳ vọng** (expected value). Mỗi vé bán thêm mang về tiền vé nếu khách đó không gặp cảnh thiếu ghế, nhưng tốn tiền bồi thường cộng uy tín nếu chuyến bị vượt chỗ. Mô hình của PolyU cho thấy hãng nên bán thêm cho tới khi xác suất vượt chỗ gần bằng tiền vé chia cho tổng tiền vé và chi phí bồi thường. Kết quả thực tế: theo GAO, năm 2018 ở Mỹ chỉ khoảng 1 trên 100.000 hành khách bị từ chối lên máy bay ngoài ý muốn, còn khoảng 43 trên 100.000 người tự nguyện nhường ghế để nhận bồi thường.",
+        "Giới hạn nằm ở chi phí ẩn khó đo. Tháng 4/2017, một hành khách bị kéo khỏi chuyến bay quá tải của United Airlines, video lan khắp thế giới; sau đó United nâng mức bồi thường tối đa cho người tự nguyện nhường ghế lên 10.000 đô và cam kết giảm bán vượt. Một số hãng như Ryanair và Jet2 chọn không bán vượt chút nào, vì vé giá rẻ của họ thường không hoàn tiền nên khách vắng mặt vẫn mất trắng tiền vé, và hãng chẳng mất gì."
+      ],
+      "example": {
+        "title": "Chuyến bay 180 ghế ngày 27 Tết",
+        "text": "Giả sử một chuyến 180 ghế có tỷ lệ khách vắng mặt trung bình 5% (ước tính), tức khoảng 9 người. Nếu bán đúng 180 vé, trung bình 9 ghế bay trống. Bán 186 vé, đa số ngày vẫn đủ chỗ cho tất cả. Nhưng mùa Tết ai cũng quyết tâm về nhà, tỷ lệ vắng mặt giảm mạnh, và phép tính tối ưu của ngày thường bỗng thành rủi ro. Mẹo: đi sớm làm thủ tục, và nếu không vội, hãy hỏi về khoản bồi thường cho người nhường ghế."
+      },
+      "takeaway": "Hãng bay đang đánh cược rằng một số người sẽ ngủ quên, và họ thường thắng. Mùa cao điểm, đừng để mình là người duy nhất khiến họ thua.",
+      "link": "Phép tính xác suất của hãng bay khá giống bài toán của AI khi phải làm đúng nhiều bước liên tiếp, xem bài số 5.",
+      "sources": [
+        { "name": "PolyU Department of Aeronautical and Aviation Engineering — Overbooking", "url": "https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/airline-economics/overbooking.html" },
+        { "name": "GAO-20-191 — Airline Consumer Protections: Denied Boarding Practices", "url": "https://www.gao.gov/products/GAO-20-191" },
+        { "name": "NPR — United Airlines will now pay voluntarily bumped passengers up to $10,000", "url": "https://www.npr.org/sections/thetwo-way/2017/04/27/525845287/united-airlines-will-now-pay-voluntarily-bumped-passengers-up-to-10-000" },
+        { "name": "Marketplace — Why in the world do airlines overbook tickets?", "url": "https://www.marketplace.org/2015/04/27/business/ive-always-wondered/why-world-do-airlines-overbook-tickets" }
+      ]
+    },
+    {
+      "id": "ai-agent-task-time-horizon-doubling",
+      "category": "ai",
+      "kind": "fact",
+      "subcategory": "Xu hướng AI",
+      "title": "Độ dài công việc AI tự làm trọn vẹn đã tăng gấp đôi khoảng mỗi 7 tháng kể từ 2019",
+      "hook": "Bạn nhờ AI viết một email: hoàn hảo trong năm giây. Bạn nhờ nó tự làm trọn một việc mất cả buổi chiều: dọn dữ liệu, sửa lỗi, kiểm tra lại, báo cáo. Kết quả thường là một mớ dang dở rất tự tin. Câu hỏi đáng giá là: khoảng cách giữa hai việc đó đang thu hẹp nhanh tới mức nào?",
+      "body": [
+        "Tổ chức nghiên cứu METR đề xuất một thước đo gọn: **chân trời thời gian** (time horizon), tức độ dài của những công việc mà một mô hình AI hoàn thành được với xác suất 50%, trong đó độ dài được đo bằng thời gian một người có chuyên môn cần để làm. Trong nghiên cứu công bố tháng 3/2025, METR cho các mô hình làm hàng trăm nhiệm vụ phần mềm và nghiên cứu, từ việc vài giây tới việc nhiều giờ, rồi so với thời gian của người làm thật.",
+        "Kết quả: chân trời thời gian 50% của các mô hình hàng đầu tăng gấp đôi khoảng mỗi 7 tháng trong giai đoạn 2019 đến 2025. Ở thời điểm đó, Claude 3.7 Sonnet đạt khoảng 50 phút. METR cũng ghi nhận các mô hình thành công gần như 100% với việc con người làm dưới 4 phút, nhưng dưới 10% với việc mất hơn khoảng 4 giờ. Một lý do là **lỗi cộng dồn**: việc dài gồm nhiều bước nối tiếp, và xác suất thành công của các bước nhân với nhau. Một minh họa đơn giản (không phải số liệu của METR): nếu mỗi bước đúng 95%, sau 20 bước xác suất đúng hết chỉ còn khoảng 36%.",
+        "Cần đọc con số này với ba giới hạn. Thứ nhất, nhiệm vụ chủ yếu là lập trình và nghiên cứu được đóng gói gọn gàng, còn công việc thực tế thường lộn xộn, thiếu thông tin và cần trao đổi với người khác. Thứ hai, ngưỡng 50% nghĩa là vẫn hỏng một nửa; ở mức tin cậy 80%, chân trời ngắn hơn nhiều. Thứ ba, ngoại suy xu hướng luôn rủi ro: chính METR lưu ý rằng xu hướng có thể đổi hướng. Bảng đo được METR cập nhật định kỳ trên trang của họ."
+      ],
+      "example": {
+        "title": "Giao việc cho trợ lý AI ở văn phòng",
+        "text": "Thay vì bảo AI “làm giúp báo cáo doanh số quý IV từ A tới Z”, hãy chia thành các khúc nhỏ mà bạn kiểm tra được: lọc dữ liệu, tính tổng theo vùng, vẽ biểu đồ, viết nhận xét. Mỗi khúc là một việc dài vài phút, nằm trong vùng AI làm tốt nhất, và bạn chặn lỗi trước khi nó kịp nhân lên ở bước sau."
+      },
+      "takeaway": "AI giỏi chạy nước rút hơn chạy marathon, dù quãng đường nó chạy được đang dài ra rất nhanh. Giao việc cho nó theo từng chặng, và đứng chờ ở mỗi trạm tiếp nước.",
+      "link": "Xác suất nhân lên nhau qua từng bước cũng là thứ hãng bay tính toán khi bán vượt vé ở bài số 4.",
+      "sources": [
+        { "name": "METR — Measuring AI Ability to Complete Long Tasks", "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" },
+        { "name": "Kwa, West et al. (2025), Measuring AI Ability to Complete Long Tasks — arXiv", "url": "https://arxiv.org/abs/2503.14499" },
+        { "name": "METR — Task-Completion Time Horizons of Frontier AI Models", "url": "https://metr.org/time-horizons/" }
+      ]
+    }
+  ]
+}
