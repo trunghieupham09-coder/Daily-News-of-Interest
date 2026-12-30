@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-30",
+      "number": 50,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "time-ball-greenwich-1833-chronometer-signal",
+          "title": "Quả cầu giao thừa ở Quảng trường Thời đại là hậu duệ của quả cầu báo giờ cho tàu biển năm 1833",
+          "category": "society",
+          "kind": "fact"
+        },
+        {
+          "id": "gym-membership-overconfidence-flat-fee",
+          "title": "Hội viên gym gói tháng trả hơn 17 đô mỗi buổi tập, dù vé lẻ chỉ 10 đô",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "illusion-of-control-langer-lottery-choice",
+          "title": "Ảo tưởng kiểm soát: vì sao tờ vé số tự chọn có vẻ “đáng giá” hơn vé máy chọn",
+          "category": "psych",
+          "kind": "concept"
+        },
+        {
+          "id": "llm-tool-use-function-calling-toolformer",
+          "title": "Tại sao AI từng nhân số sai mà giờ tính đúng: nó học cách bấm máy tính?",
+          "category": "ai",
+          "kind": "why"
+        },
+        {
+          "id": "laffer-curve-revenue-maximizing-tax-rate",
+          "title": "Đường cong Laffer: giảm thuế có thể làm tăng thu ngân sách, nhưng chỉ trong một điều kiện",
+          "category": "econ",
+          "kind": "theory"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "number": 49,
       "readMinutes": 8,
