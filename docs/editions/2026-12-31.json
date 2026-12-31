@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-31",
+  "number": 51,
+  "intro": "Chào buổi sáng thứ Năm, ngày cuối cùng của năm 2026. Số 51 hôm nay xoay quanh những cú chuyển giao: chiếc đồng hồ máy tính sang năm 2000, châu Âu đổi tiền sang euro, và những lời hứa năm mới mà bạn sắp viết ra. Đọc xong, có thể bạn sẽ viết danh sách quyết tâm khác đi một chút.",
+  "topics": [
+    {
+      "id": "y2k-preparedness-paradox-two-digit-year",
+      "category": "society",
+      "kind": "why",
+      "subcategory": "Lịch sử công nghệ",
+      "title": "Tại sao Y2K không thành thảm họa, và vì sao chính điều đó khiến nhiều người tưởng mình bị lừa?",
+      "hook": "Đêm giao thừa năm 1999, nhiều người tích nước, rút tiền mặt và chờ máy bay rơi khỏi bầu trời. Sáng hôm sau, điều tồi tệ nhất mà nhiều người gặp là trang web của Đài thiên văn Hải quân Mỹ ghi ngày “1 tháng 1 năm 19100”. Thế là hàng trăm tỷ đô bị gọi là tiền ném qua cửa sổ. Nhưng nếu không ai sửa thì sao?",
+      "body": [
+        "Gốc rễ của lỗi rất đời thường. Những thập niên 1960 và 1970, bộ nhớ máy tính cực đắt, nên lập trình viên chỉ lưu năm bằng hai chữ số: “75” nghĩa là 1975. Phần mềm ngân hàng, bảo hiểm, điện lực, bệnh viện dùng con số này để tính lãi, tuổi, hạn hợp đồng. Khi năm 1999 chuyển sang 2000, “00” có thể bị hiểu thành 1900. Máy sẽ tính ra một khoản vay âm 100 năm, một bệnh nhân chưa sinh ra, hay một lịch bảo trì đã quá hạn từ thế kỷ trước. Lỗi nằm rải rác trong hàng tỷ dòng mã cũ, nên phải rà từng dòng.",
+        "Việc rà soát tốn kém thật. Báo cáo năm 1999 của Bộ Thương mại Mỹ ước tính riêng nước Mỹ chi khoảng 100 tỷ đô; Slate tổng hợp các ước tính toàn cầu từ 200 đến 500 tỷ đô. Sự cố vẫn xảy ra, nhưng nhỏ: khoảng 150 máy đánh bạc ở các trường đua Delaware ngừng chạy, một số hệ thống giám sát ở nhà máy điện hạt nhân Nhật Bản trục trặc rồi được khắc phục ngay. Đây chính là **nghịch lý chuẩn bị** (preparedness paradox): phòng ngừa càng thành công, thảm họa càng không xuất hiện, và người ta càng tin rằng nó vốn chẳng bao giờ có thật.",
+        "Tuy vậy, phe hoài nghi không hoàn toàn sai. Họ chỉ ra rằng vài nước đầu tư ít hơn hẳn cũng không gặp sự cố lớn, và cây bút John Parsons của Computerworld ước tính Mỹ đã chi thừa khoảng 150 tỷ đô vì mỗi doanh nghiệp tự lo thay vì chia sẻ rủi ro. Bài học cân bằng là: Y2K là vấn đề thật, nhưng mức chi tối ưu thì không ai biết chắc. Vì kịch bản không làm gì đã không bao giờ được thử, cả hai phe đều không chứng minh được trọn vẹn mình đúng."
+      ],
+      "example": {
+        "title": "Nghịch lý chuẩn bị trong căn hộ của bạn",
+        "text": "Bạn trả khoảng 300.000 đồng mỗi năm để vệ sinh máy lạnh (ước tính). Ba năm liền máy chạy êm, và bạn bắt đầu nghĩ đó là khoản phí vô ích. Nhưng máy chạy êm có thể chính là nhờ được vệ sinh. Cách kiểm tra công bằng là hỏi: nếu bỏ qua, chi phí sửa một lần hỏng lớn là bao nhiêu, và khả năng xảy ra là bao nhiêu?"
+      },
+      "takeaway": "Khi một rủi ro không xảy ra, đừng vội kết luận là bạn đã lo thừa. Có khi bạn lo vừa đủ, và cái giá của thành công là không ai vỗ tay.",
+      "link": "Ba năm sau Y2K, châu Âu trải qua một cú chuyển giao ngày 1 tháng 1 khác, lần này là đổi tiền, xem bài số 2.",
+      "sources": [
+        {
+          "name": "U.S. Department of Commerce — The Economics of Y2K and the Impact on the United States (1999)",
+          "url": "https://2017-2021.commerce.gov/sites/default/files/migrated/reports/y2k_1.pdf"
+        },
+        {
+          "name": "Slate — Were the Y2K preparations in vain?",
+          "url": "https://slate.com/news-and-politics/2000/01/were-the-y2k-preparations-in-vain.html"
+        },
+        {
+          "name": "Computerworld — The Y2K ransom",
+          "url": "https://www.computerworld.com/article/1370262/the-y2k-ransom.html"
+        },
+        {
+          "name": "Mental Floss — 7 problems Y2K actually caused",
+          "url": "https://www.mentalfloss.com/history/problems-caused-by-y2k"
+        }
+      ]
+    },
+    {
+      "id": "euro-changeover-perceived-inflation-gap",
+      "category": "econ",
+      "kind": "fact",
+      "subcategory": "Lịch sử kinh tế & tiền tệ",
+      "title": "Đổi sang euro chỉ đẩy lạm phát thêm chưa tới 0,3 điểm, nhưng người châu Âu tin mọi thứ đắt gấp đôi",
+      "hook": "Ngày 1 tháng 1 năm 2002, 12 nước châu Âu cất đồng mark, franc, lira vào ngăn kéo và tiêu euro. Người Đức nhanh chóng đặt biệt danh cho đồng tiền mới là “teuro”, ghép từ “teuer”, nghĩa là đắt. Thống kê nói giá gần như không đổi. Ví tiền của người dân nói điều ngược lại. Ai đúng?",
+      "body": [
+        "Theo Eurostat, cơ quan thống kê của EU, việc đổi tiền chỉ góp thêm từ 0,12 đến 0,29 điểm phần trăm vào lạm phát khu vực đồng euro năm 2002, khi lạm phát chung khoảng 2,3%. Eurostat kết luận việc đổi tiền “không phải một trong các yếu tố chính” đẩy giá năm đó. Thế nhưng khảo sát cho thấy **lạm phát cảm nhận** (perceived inflation) tăng vọt và đạt đỉnh vào đầu năm 2003, theo Ngân hàng Trung ương châu Âu (ECB). Nghiên cứu của Eife và Maier ghi nhận người dân ở cả 12 nước đều đánh giá lạm phát cao hơn thực tế trong nhiều năm liền.",
+        "Khoảng cách này có cơ chế rõ ràng. Chỉ số giá tiêu dùng là trung bình có trọng số của hàng nghìn mặt hàng, kể cả máy tính và điện thoại đang rẻ đi. Còn con người đánh giá giá cả qua những thứ mua thường xuyên: tách cà phê, bữa trưa, lần cắt tóc. Đúng nhóm này lại tăng mạnh vì nhiều quán làm tròn giá lên khi quy đổi; ECB ghi nhận giá ở quán cà phê và nhà hàng tăng 4,3% so với cùng kỳ. Thêm vào đó, quy đổi trong đầu rất mệt: 1 euro bằng 1,95583 mark, nên người ta ước chừng và dễ nhớ nhầm giá cũ.",
+        "Cũng cần nói rõ giới hạn của con số Eurostat. Nó là trung bình cho cả khu vực, nên với một người ngày nào cũng ăn ngoài, uống cà phê và cắt tóc, **lạm phát cá nhân** có thể cao hơn đáng kể. Bài học được lặp lại gần đây: Croatia vào khu vực đồng euro năm 2023, Bulgaria ngày 1 tháng 1 năm 2026, và ở Bulgaria nỗi lo tăng giá là chủ đề nóng ngay ngày đầu. Thú vị là tỷ giá quy đổi lev cũng là 1,95583, vì lev từng được neo vào đồng mark."
+      ],
+      "example": {
+        "title": "Hiệu ứng “teuro” ở quán phở quen",
+        "text": "Giả sử giỏ chi tiêu của bạn 10 triệu đồng mỗi tháng, trong đó 1,5 triệu là cà phê và ăn sáng (ước tính). Nếu quán quen làm tròn giá từ 45.000 lên 50.000 đồng, nhóm này tăng 11%, nhưng cả giỏ chỉ tăng chừng 1,7%. Bạn thấy rõ 5.000 đồng mỗi sáng, còn tiền điện thoại rẻ đi thì không ai để ý."
+      },
+      "takeaway": "Trước khi kết luận “cái gì cũng tăng giá”, hãy cộng cả giỏ chi tiêu lại. Cảm giác của bạn đo những gì bạn mua hàng ngày, không đo những gì bạn chi nhiều nhất.",
+      "link": "Cũng như Y2K ở bài số 1, đây là chuyện về một ngày 1 tháng 1 mà cảm nhận của công chúng lệch xa con số thật.",
+      "sources": [
+        {
+          "name": "ECB Monthly Bulletin (2005) — Perceived and actual inflation after the euro cash changeover",
+          "url": "https://www.ecb.europa.eu/pub/pdf/other/mb200504_focus03.en.pdf"
+        },
+        {
+          "name": "EUR-Lex — The introduction of euro banknotes and coins one year on",
+          "url": "https://eur-lex.europa.eu/EN/legal-content/summary/the-introduction-of-euro-banknotes-and-coins-one-year-on.html"
+        },
+        {
+          "name": "The Irish Times — Euro changeover created higher prices than thought",
+          "url": "https://www.irishtimes.com/business/euro-changeover-created-higher-prices-than-thought-1.363116"
+        },
+        {
+          "name": "Al Jazeera — Bulgaria adopts euro amid celebration and anxiety over inflation",
+          "url": "https://www.aljazeera.com/economy/2026/1/1/bulgaria-adopts-euro-amid-celebration-and-anxiety-over-inflation"
+        }
+      ]
+    },
+    {
+      "id": "goal-gradient-hypothesis-illusionary-progress",
+      "category": "psych",
+      "kind": "theory",
+      "subcategory": "Động lực & thói quen",
+      "title": "Giả thuyết độ dốc mục tiêu: vì sao càng gần đích bạn càng chạy nhanh",
+      "hook": "Tấm thẻ tích điểm quán cà phê của bạn đã có 8 trên 10 dấu. Bỗng dưng tuần này bạn ghé quán ba lần, dù chẳng thèm cà phê hơn mọi tuần. Đến khi nhận ly miễn phí, bạn lại biến mất cả tuần. Hành vi đó có tên, và nó được phát hiện đầu tiên ở chuột.",
+      "body": [
+        "**Giả thuyết độ dốc mục tiêu** (goal-gradient hypothesis) nói rằng nỗ lực tăng dần khi ta tiến gần phần thưởng. Nhà tâm lý học Clark Hull đề xuất nó những năm 1930 sau khi thấy chuột trong mê cung chạy nhanh dần khi tới gần miếng mồi. Cơ chế dễ hiểu: mỗi bước gần đích làm phần việc còn lại trông nhỏ đi một tỷ lệ lớn hơn, nên giá trị cảm nhận của một bước tăng lên. Đi từ 8 lên 9 dấu là xử lý một nửa phần còn lại, còn từ 1 lên 2 chỉ là một phần chín.",
+        "Năm 2006, Ran Kivetz, Oleg Urminsky và Yuhuang Zheng kiểm chứng nó ở người, trên Journal of Marketing Research. Ở một quán cà phê đại học, khoảng cách giữa hai lần mua giảm trung bình 20%, tức khoảng 0,7 ngày, khi khách tiến gần ly miễn phí. Thí nghiệm hay nhất là **tiến độ ảo** (illusionary progress): khách nhận thẻ 12 ô đã đóng sẵn 2 dấu tặng hoàn thành 10 lần mua nhanh hơn khách nhận thẻ 10 ô trống, dù số lần phải mua như nhau. Sau khi nhận thưởng, khách chậm lại rõ rệt, như thể đồng hồ động lực được đặt lại.",
+        "Giới hạn cũng quan trọng. Hiệu ứng mạnh nhất khi đích đến rõ ràng và gần; với mục tiêu mơ hồ kiểu “sống lành mạnh hơn” thì không có vạch đích nào để tăng tốc. Nghiên cứu sau của Nunes và Drèze cho thấy sự đặt lại sau thưởng không trọn vẹn, nên chương trình nhiều chặng vẫn giữ được khách. Mặt trái là cùng cơ chế ấy khiến bạn mua thêm thứ không cần chỉ để đủ điểm, và dễ bỏ cuộc ở quãng giữa, khi điểm xuất phát đã xa mà đích vẫn chưa thấy."
+      ],
+      "example": {
+        "title": "Biến quyết tâm năm mới thành tấm thẻ tích điểm",
+        "text": "Thay vì “đọc 24 cuốn sách năm 2027”, hãy chia thành 12 chặng mỗi tháng 2 cuốn, và đánh dấu từng chặng trên một tờ giấy dán tủ lạnh. Mỗi tháng bạn có một vạch đích gần, đủ để kích hoạt độ dốc mục tiêu 12 lần thay vì một lần vào tháng 12. Bắt đầu bằng một cuốn bạn đã đọc dở cũng là cách tặng mình “2 dấu sẵn”."
+      },
+      "takeaway": "Mục tiêu xa làm bạn nản ở quãng giữa. Hãy cắt nó thành nhiều vạch đích ngắn, và đừng ngại tự tặng mình vài dấu đầu tiên.",
+      "link": "Muốn có thời gian cho những chặng đó, có khi bạn nên mua thời gian bằng tiền, xem bài số 4.",
+      "sources": [
+        {
+          "name": "Columbia Business School — The Goal-Gradient Hypothesis Resurrected (Kivetz, Urminsky, Zheng, 2006)",
+          "url": "https://business.columbia.edu/faculty/research/goal-gradient-hypothesis-resurrected-purchase-acceleration-illusionary-goal"
+        },
+        {
+          "name": "Kivetz, Urminsky & Zheng — Journal of Marketing Research, bản PDF",
+          "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1200/goalgradient.pdf"
+        },
+        {
+          "name": "Scientific American — Why feeling close to the finish line makes you push harder",
+          "url": "https://www.scientificamerican.com/article/why-feeling-close-to-the-finish-line-makes-you-push-harder/"
+        },
+        {
+          "name": "Chicago Booth Review — Going for the goal",
+          "url": "https://www.chicagobooth.edu/review/going-goal"
+        }
+      ]
+    },
+    {
+      "id": "becker-allocation-of-time-household-production",
+      "category": "econ",
+      "kind": "theory",
+      "subcategory": "Lý thuyết nền",
+      "title": "Lý thuyết phân bổ thời gian của Gary Becker: vì sao càng kiếm nhiều càng hay gọi đồ ăn giao tận nhà",
+      "hook": "Bạn có thể nấu bữa tối hết 60.000 đồng tiền chợ và một tiếng rưỡi đứng bếp, hoặc gọi giao hàng hết 120.000 đồng. Bà nội bạn sẽ nói gọi đồ ăn là phí tiền. Một nhà kinh tế đoạt giải Nobel sẽ hỏi lại: một tiếng rưỡi của bạn đáng giá bao nhiêu?",
+      "body": [
+        "Năm 1965, Gary Becker công bố “A Theory of the Allocation of Time” trên tạp chí Economic Journal. Ý tưởng chính: mỗi gia đình là một xưởng sản xuất nhỏ, kết hợp hàng hóa mua về với thời gian của chính mình để tạo ra thứ họ thật sự muốn, như bữa ăn, nhà sạch hay giấc ngủ ngon. Vì vậy giá thật của một bữa tối gồm tiền nguyên liệu cộng với thời gian bỏ ra, quy theo mức thu nhập bạn có thể kiếm trong khoảng ấy. Becker gọi đó là **chi phí đầy đủ** (full price). Khi thu nhập mỗi giờ tăng, các hoạt động tốn nhiều thời gian trở nên đắt hơn.",
+        "Hệ quả là người có thu nhập cao chuyển dần sang hoạt động tốn tiền nhưng tiết kiệm giờ: ăn ngoài, thuê dọn nhà, đi taxi thay xe buýt. Becker nhận giải Nobel năm 1992, một phần nhờ đưa kinh tế học vào những quyết định gia đình như vậy. Bằng chứng gần đây đến từ một nghiên cứu năm 2017 trên PNAS của Ashley Whillans và cộng sự: khảo sát hơn 6.000 người ở Mỹ, Canada, Đan Mạch và Hà Lan cho thấy người chi tiền mua thời gian hài lòng với cuộc sống hơn. Trong thí nghiệm với 60 người đi làm ở Vancouver, tiêu 40 đô cho dịch vụ tiết kiệm thời gian mang lại tâm trạng tốt hơn so với mua đồ vật.",
+        "Nhưng lý thuyết có điều kiện. Nó giả định bạn có thể đổi thời gian rảnh thành tiền, trong khi nhân viên làm giờ cố định không thể làm thêm chỉ vì vừa tiết kiệm được 90 phút nấu ăn. Nó cũng bỏ qua việc nhiều người thích nấu ăn, nên giờ đứng bếp là niềm vui chứ không phải chi phí. Whillans cũng lưu ý mua thời gian lặp đi lặp lại có thể thành thói quen và hết tạo cảm giác dễ chịu. Thời gian chỉ đáng mua khi bạn dùng nó cho thứ có giá trị hơn."
+      ],
+      "example": {
+        "title": "Tính “giá đầy đủ” của một buổi dọn nhà",
+        "text": "Lương 25 triệu đồng mỗi tháng cho khoảng 176 giờ làm tương đương chừng 140.000 đồng mỗi giờ. Tự dọn nhà mất 3 tiếng, tức khoảng 420.000 đồng thời gian; thuê người giúp việc theo giờ khoảng 300.000 đồng cho cùng việc (ước tính). Nếu 3 tiếng đó bạn dùng để nghỉ ngơi hay học thêm, thuê là hợp lý; nếu chỉ lướt điện thoại, thì không."
+      },
+      "takeaway": "Trước khi tiếc tiền thuê dịch vụ, hãy nhân số giờ với giá trị một giờ của bạn. Rồi tự hỏi thật lòng: giờ tiết kiệm được sẽ đi đâu?",
+      "link": "Thời gian mua được rất hợp để dồn vào các chặng quyết tâm nhỏ ở bài số 3.",
+      "sources": [
+        {
+          "name": "Econlib, Concise Encyclopedia of Economics — Gary S. Becker",
+          "url": "https://www.econlib.org/library/Enc/bios/Becker.html"
+        },
+        {
+          "name": "Whillans et al. (2017) — Buying time promotes happiness, PNAS",
+          "url": "https://ui.adsabs.harvard.edu/abs/2017PNAS..114.8523W"
+        },
+        {
+          "name": "Harvard Business School Working Knowledge — Want to be happier? Spend some money on avoiding household chores",
+          "url": "https://www.library.hbs.edu/working-knowledge/want-to-be-happier-spend-some-money-on-avoiding-household-chores"
+        },
+        {
+          "name": "ScienceDaily — Money can buy happiness if spent on time-saving (UBC, 2017)",
+          "url": "https://www.sciencedaily.com/releases/2017/07/170724161258.htm"
+        }
+      ]
+    },
+    {
+      "id": "constitutional-ai-written-principles-rlaif",
+      "category": "ai",
+      "kind": "concept",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Constitutional AI: dạy AI cư xử bằng một bản hiến pháp viết ra thay vì hàng nghìn lượt chấm điểm",
+      "hook": "Muốn dạy một đứa trẻ lễ phép, bạn có thể đứng cạnh khen chê từng câu nó nói suốt mười năm. Hoặc bạn đưa cho nó vài nguyên tắc rõ ràng, rồi dạy nó tự hỏi: câu mình vừa nói có hợp với nguyên tắc không. Các phòng thí nghiệm AI đang thử cách thứ hai, và kết quả khá bất ngờ.",
+      "body": [
+        "Cách phổ biến để dạy mô hình ngôn ngữ cư xử tốt là học tăng cường từ phản hồi của con người (RLHF): người thật đọc hai câu trả lời và chọn câu tốt hơn, lặp lại hàng chục nghìn lần. **Constitutional AI** thay phần lớn công việc đó bằng một danh sách nguyên tắc viết ra, gọi là “hiến pháp”. Trong bài báo tháng 12 năm 2022 của Anthropic, quy trình có hai pha. Pha một, mô hình tự phê bình và tự sửa câu trả lời theo một nguyên tắc được chọn ngẫu nhiên, rồi được huấn luyện trên bản đã sửa. Pha hai, chính AI so sánh hai câu trả lời theo nguyên tắc, và các so sánh đó dùng để huấn luyện tiếp, gọi là **RLAIF** (học tăng cường từ phản hồi của AI).",
+        "Theo bài báo, mô hình huấn luyện theo cách này ít gây hại hơn ở cùng mức hữu ích so với mô hình chỉ dùng phản hồi của người, và thay vì né tránh, nó giải thích vì sao từ chối một yêu cầu nguy hại. Tháng 5 năm 2023, Anthropic công bố bản hiến pháp của Claude, lấy cảm hứng từ Tuyên ngôn Quốc tế Nhân quyền của Liên Hợp Quốc, điều khoản dịch vụ của Apple về quyền riêng tư và bộ quy tắc Sparrow của DeepMind. Một phiên bản mới được công bố ngày 21 tháng 1 năm 2026.",
+        "Chính Anthropic nêu giới hạn: các nguyên tắc phản ánh lựa chọn của nhóm thiết kế, chưa phải bản cuối cùng, và hiến pháp không giải quyết hết các câu hỏi khó. Họ cũng thấy nguyên tắc dài, quá cụ thể khiến mô hình khái quát kém hơn, và có giai đoạn mô hình trở nên hay lên lớp nên phải thêm nguyên tắc yêu cầu phản hồi chừng mực. Nói gọn, viết ra nguyên tắc giúp hành vi minh bạch hơn, nhưng ai được viết, và viết gì, vẫn là câu hỏi của con người."
+      ],
+      "example": {
+        "title": "Viết “hiến pháp mini” cho trợ lý AI của bạn",
+        "text": "Hầu hết chatbot cho phép đặt chỉ dẫn cố định. Hãy viết 4 đến 5 nguyên tắc ngắn, ví dụ: “Nói rõ khi không chắc”, “Trả lời bằng tiếng Việt, tối đa 200 từ trừ khi tôi yêu cầu”, “Nêu một phản biện cho mọi lời khuyên tài chính”. Đúng như phát hiện của Anthropic, vài nguyên tắc ngắn và tổng quát thường hiệu quả hơn một trang luật chi tiết."
+      },
+      "takeaway": "Nguyên tắc ngắn, viết ra giấy, tự đối chiếu thường xuyên: công thức này dạy được cả AI. Bản ấn phẩm bạn đang đọc cũng do một agent soạn theo một bản hiến pháp như thế.",
+      "link": "Danh sách quyết tâm năm mới cũng là một bản hiến pháp cá nhân; bài số 3 chỉ cách giữ nó qua quãng giữa năm.",
+      "sources": [
+        {
+          "name": "arXiv — Bai et al. (2022), Constitutional AI: Harmlessness from AI Feedback",
+          "url": "https://arxiv.org/abs/2212.08073"
+        },
+        {
+          "name": "Anthropic — Constitutional AI: Harmlessness from AI Feedback",
+          "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+        },
+        {
+          "name": "Anthropic — Claude's Constitution",
+          "url": "https://www.anthropic.com/news/claudes-constitution"
+        }
+      ]
+    }
+  ]
+}

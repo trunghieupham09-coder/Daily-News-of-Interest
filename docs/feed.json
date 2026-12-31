@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2026-12-31",
+      "number": 51,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "y2k-preparedness-paradox-two-digit-year",
+          "title": "Tại sao Y2K không thành thảm họa, và vì sao chính điều đó khiến nhiều người tưởng mình bị lừa?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "euro-changeover-perceived-inflation-gap",
+          "title": "Đổi sang euro chỉ đẩy lạm phát thêm chưa tới 0,3 điểm, nhưng người châu Âu tin mọi thứ đắt gấp đôi",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "goal-gradient-hypothesis-illusionary-progress",
+          "title": "Giả thuyết độ dốc mục tiêu: vì sao càng gần đích bạn càng chạy nhanh",
+          "category": "psych",
+          "kind": "theory"
+        },
+        {
+          "id": "becker-allocation-of-time-household-production",
+          "title": "Lý thuyết phân bổ thời gian của Gary Becker: vì sao càng kiếm nhiều càng hay gọi đồ ăn giao tận nhà",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "constitutional-ai-written-principles-rlaif",
+          "title": "Constitutional AI: dạy AI cư xử bằng một bản hiến pháp viết ra thay vì hàng nghìn lượt chấm điểm",
+          "category": "ai",
+          "kind": "concept"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "number": 50,
       "readMinutes": 8,

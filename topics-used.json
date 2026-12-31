@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-31",
+    "id": "constitutional-ai-written-principles-rlaif",
+    "category": "ai",
+    "kind": "concept",
+    "title": "Constitutional AI: dạy AI cư xử bằng một bản hiến pháp viết ra thay vì hàng nghìn lượt chấm điểm"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "becker-allocation-of-time-household-production",
+    "category": "econ",
+    "kind": "theory",
+    "title": "Lý thuyết phân bổ thời gian của Gary Becker: vì sao càng kiếm nhiều càng hay gọi đồ ăn giao tận nhà"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "goal-gradient-hypothesis-illusionary-progress",
+    "category": "psych",
+    "kind": "theory",
+    "title": "Giả thuyết độ dốc mục tiêu: vì sao càng gần đích bạn càng chạy nhanh"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "euro-changeover-perceived-inflation-gap",
+    "category": "econ",
+    "kind": "fact",
+    "title": "Đổi sang euro chỉ đẩy lạm phát thêm chưa tới 0,3 điểm, nhưng người châu Âu tin mọi thứ đắt gấp đôi"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "y2k-preparedness-paradox-two-digit-year",
+    "category": "society",
+    "kind": "why",
+    "title": "Tại sao Y2K không thành thảm họa, và vì sao chính điều đó khiến nhiều người tưởng mình bị lừa?"
+  },
+  {
     "date": "2026-12-30",
     "id": "laffer-curve-revenue-maximizing-tax-rate",
     "category": "econ",
