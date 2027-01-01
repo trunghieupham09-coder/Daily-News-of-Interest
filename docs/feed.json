@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2027-01-01",
+      "number": 52,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "habit-formation-automaticity-66-days-lally",
+          "title": "Tại sao lời hứa “21 ngày là thành thói quen” thường khiến bạn bỏ cuộc vào tuần thứ tư?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "keynesian-beauty-contest-level-k-reasoning",
+          "title": "Cuộc thi sắc đẹp của Keynes: thị trường thưởng cho người đoán đúng đám đông, không phải người đoán đúng giá trị",
+          "category": "econ",
+          "kind": "theory"
+        },
+        {
+          "id": "hangover-mechanism-acetaldehyde-immune-not-dehydration",
+          "title": "Tại sao sáng đầu năm đầu vẫn đau như búa bổ dù đêm qua bạn đã uống rất nhiều nước?",
+          "category": "society",
+          "kind": "why"
+        },
+        {
+          "id": "pacioli-double-entry-bookkeeping-1494",
+          "title": "Năm 1494, một thầy tu toán học in cách ghi mỗi giao dịch hai lần, và kinh doanh đổi khác mãi mãi",
+          "category": "econ",
+          "kind": "fact"
+        },
+        {
+          "id": "llm-inference-price-decline-per-capability",
+          "title": "Giá chạy một AI ngang tầm GPT-3.5 đã giảm hơn 280 lần chỉ trong khoảng hai năm",
+          "category": "ai",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "number": 51,
       "readMinutes": 8,
