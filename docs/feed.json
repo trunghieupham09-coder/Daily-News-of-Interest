@@ -3,6 +3,43 @@
   "tagline": "Năm chuyện đáng biết, mỗi sáng 10 giờ",
   "editions": [
     {
+      "date": "2027-01-02",
+      "number": 53,
+      "readMinutes": 8,
+      "topics": [
+        {
+          "id": "what-the-hell-effect-counterregulation-dieting",
+          "title": "Tại sao ăn lỡ một miếng bánh lại khiến bạn ăn luôn cả hộp?",
+          "category": "psych",
+          "kind": "why"
+        },
+        {
+          "id": "tragedy-of-the-anticommons-too-many-vetoes",
+          "title": "Bi kịch của phản cải chung: khi quá nhiều người có quyền nói “không”",
+          "category": "econ",
+          "kind": "concept"
+        },
+        {
+          "id": "vision-transformer-image-patches-as-tokens",
+          "title": "Vision Transformer: AI đọc một bức ảnh như đọc một câu văn gồm 196 chữ",
+          "category": "ai",
+          "kind": "concept"
+        },
+        {
+          "id": "save-more-tomorrow-precommit-future-raises",
+          "title": "Cách tiết kiệm nhiều hơn mà không thấy đau: cam kết trước phần lương sắp tăng",
+          "category": "econ",
+          "kind": "tip"
+        },
+        {
+          "id": "blind-spot-optic-disc-perceptual-filling-in",
+          "title": "Mỗi mắt bạn có một điểm mù lớn, và não bạn lấp nó suốt cả ngày",
+          "category": "society",
+          "kind": "fact"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "number": 52,
       "readMinutes": 8,

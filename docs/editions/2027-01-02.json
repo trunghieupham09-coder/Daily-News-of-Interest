@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-02",
+  "number": 53,
+  "intro": "Chào buổi sáng ngày thứ hai của năm. Nếu hôm qua bạn lỡ phá một lời hứa đầu năm, số 53 có tin vui: vấn đề không nằm ở miếng bánh. Hôm nay là năm chuyện về những khoảng trống: trong ý chí, trong quyền sở hữu, trong cách AI nhìn ảnh, và ngay giữa võng mạc của bạn.",
+  "topics": [
+    {
+      "id": "what-the-hell-effect-counterregulation-dieting",
+      "category": "psych",
+      "kind": "why",
+      "subcategory": "Tự chủ & ra quyết định",
+      "title": "Tại sao ăn lỡ một miếng bánh lại khiến bạn ăn luôn cả hộp?",
+      "hook": "Ngày 1 tháng 1, bạn thề bỏ đồ ngọt. Ngày 2, đồng nghiệp mang bánh bông lan trứng muối vào văn phòng, bạn cắn một miếng cho phải phép. Mười phút sau, nửa hộp đã biến mất. Điều lạ là một miếng thì vô hại, nhưng chính miếng đầu tiên lại mở cửa cho cả hộp.",
+      "body": [
+        "Các nhà tâm lý gọi hiện tượng này là **hiệu ứng “kệ nó luôn”** (what-the-hell effect). Cơ chế nằm ở cách ta đặt luật cho mình. Người ăn kiêng thường dùng luật dạng tất cả hoặc không có gì: hôm nay “sạch” hoặc hôm nay “hỏng”. Khi một miếng bánh vượt qua vạch, bộ não không tính là vượt 200 calo, mà xếp cả ngày vào ô “đã hỏng”. Một khi ngày đã hỏng, ăn thêm không còn chi phí tâm lý nào nữa, nên phanh nhả hẳn.",
+        "Năm 1975, C. Peter Herman và Deborah Mack mời người tham gia uống 0, 1 hoặc 2 ly sữa lắc, rồi cho “nếm thử” kem thoải mái. Người không ăn kiêng ăn ít kem hơn khi đã uống sữa lắc, đúng như cơ thể no thì ăn ít. Nhưng nhóm **ăn kiêng có kiểm soát** (restrained eaters) lại ăn nhiều kem hơn sau khi uống sữa lắc. Các tác giả gọi đó là điều chỉnh ngược. Một nghiên cứu năm 2008 cho thấy sữa lắc được giới thiệu là ít calo hay nhiều calo đều gây ra hiệu ứng, tức là thứ kích hoạt nằm trong niềm tin, không nằm trong dạ dày.",
+        "Cơ chế này có họ hàng ở ngoài chuyện ăn uống. Trong nghiên cứu cai nghiện, G. Alan Marlatt mô tả **hiệu ứng vi phạm kiêng khem** (abstinence violation effect): người coi một lần tái phạm là bằng chứng mình không thay đổi được thì dễ tái phạm tiếp. Giới hạn cần nói rõ: phần lớn bằng chứng đến từ phòng thí nghiệm, trong một buổi ngắn. Một số nghiên cứu theo dõi những ngày sau đó không thấy người tham gia ăn bù nhiều hơn, nên chưa thể khẳng định một lần lỡ làm hỏng cả kế hoạch dài hạn."
+      ],
+      "example": {
+        "title": "Ngân sách cà phê tháng Giêng",
+        "text": "Bạn đặt luật “tháng này không mua cà phê ngoài”. Ngày 5, trời lạnh, bạn mua một ly 45.000 đồng và nghĩ “hỏng rồi, thôi cứ uống”. Cuối tháng tiêu 900.000 đồng (ước tính 20 ly). Nếu luật là “tối đa 8 ly một tháng”, ly ngày 5 chỉ là ly số 1, và bạn vẫn còn một lý do để dừng."
+      },
+      "takeaway": "Đặt luật có biên độ thay vì luật tuyệt đối. Một miếng bánh là một miếng bánh, không phải bản án cho cả ngày, càng không phải cho cả năm.",
+      "link": "Muốn thiết kế một kế hoạch không sụp đổ vì một lần lỡ, hãy xem cách tiết kiệm không thấy đau ở bài số 4.",
+      "sources": [
+        {
+          "name": "Herman & Mack (1975), Restrained and unrestrained eating — Journal of Personality (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1206453/"
+        },
+        {
+          "name": "Perceived caloric content of a preload and disinhibition among restrained eaters (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17888542/"
+        },
+        {
+          "name": "Springer Encyclopedia of Behavioral Medicine — Abstinence Violation Effect",
+          "url": "https://link.springer.com/referenceworkentry/10.1007%2F978-1-4419-1005-9_623"
+        }
+      ]
+    },
+    {
+      "id": "tragedy-of-the-anticommons-too-many-vetoes",
+      "category": "econ",
+      "kind": "concept",
+      "subcategory": "Lý thuyết nền",
+      "title": "Bi kịch của phản cải chung: khi quá nhiều người có quyền nói “không”",
+      "hook": "Ở đầu hẻm nhà bạn có căn nhà mặt tiền đẹp nhất phố, bỏ hoang đã tám năm. Không phải vì không ai muốn thuê. Chủ nhà có năm anh chị em cùng đứng tên, và mỗi lần có người hỏi, luôn có một người không đồng ý. Căn nhà không thiếu chủ. Nó thừa chủ.",
+      "body": [
+        "**Bi kịch của phản cải chung** (tragedy of the anticommons) là hình ảnh soi gương của bi kịch của cải chung. Ở bãi cỏ chung, không ai có quyền ngăn ai, nên cỏ bị dùng quá mức. Ở phản cải chung, quá nhiều người cùng có **quyền loại trừ** (right to exclude), tức quyền ngăn người khác sử dụng, nên tài nguyên bị bỏ phí. Cơ chế là chi phí thương lượng: muốn dùng, bạn cần cái gật đầu của tất cả, và mỗi người giữ quyền phủ quyết có động cơ đòi giá cao hoặc chỉ đơn giản là lười ký.",
+        "Khái niệm được luật gia Michael Heller đặt tên năm 1998 trên Harvard Law Review, xuất phát từ một câu hỏi ở Moscow thập niên 1990: tại sao nhiều cửa hàng mặt phố bỏ trống trong khi các ki-ốt tạm bợ ngay trước cửa lại đầy hàng? Câu trả lời của ông: sau khi Liên Xô tan rã, quyền với mỗi cửa hàng bị chia cho nhiều cơ quan khác nhau, người thì quyền bán, người quyền cho thuê, người quyền cấp phép, nên không ai có trọn bộ quyền để mở cửa. Cùng năm, Heller và Rebecca Eisenberg viết trên Science rằng quá nhiều bằng sáng chế ở khâu nghiên cứu gốc có thể dựng lên những “trạm thu phí” làm chậm việc phát triển thuốc.",
+        "Nhưng khái niệm này dễ bị dùng quá tay. Một báo cáo năm 2003 của Hội đồng Nghiên cứu Quốc gia Mỹ nhận thấy phản cải chung trong nghiên cứu y sinh chưa xuất hiện ở mức đáng kể, một phần vì nhà khoa học thường bỏ qua bằng sáng chế hoặc tìm đường vòng. Luật gia Brian Sawers cũng phản biện rằng nhiều cửa hàng ở Moscow trống vì lý do khác, như quy định và thuế. Phản cải chung mạnh nhất khi số người giữ quyền phủ quyết lớn, và khi không có cơ chế gom quyền như bán đấu giá hay biểu quyết theo đa số."
+      ],
+      "example": {
+        "title": "Căn nhà thừa kế chung sổ đỏ",
+        "text": "Một căn nhà 60 m² ở quận trung tâm có thể cho thuê 25 triệu đồng mỗi tháng (ước tính). Năm người đồng thừa kế, một người muốn bán, một người muốn giữ làm nhà thờ họ, ba người muốn cho thuê nhưng không thống nhất giá. Sau ba năm bế tắc, gia đình mất khoảng 900 triệu đồng tiền thuê chưa kể nhà xuống cấp. Giải pháp thường là một thỏa thuận viết từ trước: quyết theo đa số, hoặc ai muốn giữ thì mua lại phần của người khác."
+      },
+      "takeaway": "Trước khi góp vốn chung, mua đất chung hay mở quán với bạn thân, hãy viết sẵn luật khi không đồng ý. Tình thân bền hơn khi quyền phủ quyết có giới hạn.",
+      "sources": [
+        {
+          "name": "Heller (1998), The Tragedy of the Anticommons — Harvard Law Review (Columbia Law Scholarship Archive)",
+          "url": "https://scholarship.law.columbia.edu/faculty_scholarship/1153"
+        },
+        {
+          "name": "Heller & Eisenberg (1998), Can Patents Deter Innovation? The Anticommons in Biomedical Research — Science",
+          "url": "https://www.science.org/doi/10.1126/science.280.5364.698"
+        },
+        {
+          "name": "National Academies — Patents in the Knowledge-Based Economy (2003)",
+          "url": "https://www.nationalacademies.org/read/10770/chapter/11"
+        },
+        {
+          "name": "Brian Sawers — Reevaluating the Evidence for Anticommons in Transition Russia",
+          "url": "https://apps.law.asu.edu/files/Administration/Communication/Faculty_Notes/2010/Sawers_Russia.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vision-transformer-image-patches-as-tokens",
+      "category": "ai",
+      "kind": "concept",
+      "subcategory": "Cách mô hình hoạt động",
+      "title": "Vision Transformer: AI đọc một bức ảnh như đọc một câu văn gồm 196 chữ",
+      "hook": "Bạn chụp tờ hóa đơn điện gửi cho chatbot, hỏi số tiền phải trả. Nó đọc đúng tên công ty nhưng nhầm con số nhỏ ở góc dưới. Bạn chụp lại, lần này cắt sát dòng tổng tiền, và nó trả lời chính xác. Chatbot không bỗng dưng thông minh hơn. Nó chỉ được đưa cho những “chữ” rõ hơn.",
+      "body": [
+        "Mô hình ngôn ngữ xử lý văn bản bằng cách chia câu thành token. **Vision Transformer** (ViT) áp dụng đúng ý đó cho ảnh. Ảnh được cắt thành một lưới các ô vuông nhỏ gọi là **mảnh ảnh** (patch), mỗi ô 16 x 16 điểm ảnh. Mỗi mảnh được duỗi thẳng thành một dãy số, nén thành một vectơ, gắn thêm thông tin vị trí, rồi đưa vào cùng kiến trúc Transformer dùng cho chữ. Một ảnh 224 x 224 điểm ảnh vì thế thành 14 x 14, tức 196 “chữ”. Cơ chế chú ý cho phép mỗi mảnh nhìn sang mọi mảnh khác để hiểu bối cảnh.",
+        "Ý tưởng được nhóm Google Research công bố năm 2020 trong bài báo có tên “Một bức ảnh đáng giá 16x16 chữ”. Kết quả phụ thuộc mạnh vào lượng dữ liệu. Huấn luyện trên ImageNet khoảng 1 triệu ảnh, ViT kém hơn mạng tích chập cùng cỡ. Với ImageNet-21k khoảng 14 triệu ảnh, hai bên ngang nhau. Với bộ JFT nội bộ khoảng 300 triệu ảnh, ViT vượt lên. Lý do: mạng tích chập có sẵn giả định rằng điểm ảnh gần nhau thì liên quan nhau, còn ViT phải tự học điều đó từ dữ liệu.",
+        "Cách chia mảnh giải thích vài điểm yếu bạn gặp hằng ngày. Nhiều ứng dụng thu nhỏ ảnh trước khi đưa vào mô hình, nên chữ nhỏ có thể bị nén vào một hai mảnh và mất nét. Cắt sát vùng cần hỏi giúp mỗi chữ chiếm nhiều mảnh hơn. Giới hạn của cách nhìn này: số mảnh tăng theo bình phương độ phân giải, nên ảnh lớn rất tốn tính toán, và các hệ thống hiện đại dùng nhiều biến thể khác nhau. Không phải chatbot nào cũng dùng đúng ô 16 x 16 như bài gốc."
+      ],
+      "example": {
+        "title": "Hỏi AI về bảng lương dạng ảnh",
+        "text": "Bạn có ảnh chụp màn hình bảng lương 30 dòng và muốn hỏi khoản khấu trừ bảo hiểm. Gửi cả màn hình, các số có thể bị thu nhỏ đến mức khó đọc. Cắt riêng năm dòng liên quan rồi gửi, mỗi con số chiếm nhiều mảnh hơn. Thêm một câu mô tả như “đây là phần khấu trừ, cột phải là số tiền” để mô hình biết nhìn vào đâu."
+      },
+      "takeaway": "Muốn AI đọc ảnh chuẩn, hãy cắt ảnh như cắt một câu trích dẫn: chỉ giữ phần cần hỏi, càng to càng rõ càng tốt.",
+      "link": "ViT ghép ảnh từ những mảnh rời rạc. Não bạn cũng vậy, thậm chí còn tự vẽ thêm phần bị thiếu, như bài số 5 sẽ cho thấy.",
+      "sources": [
+        {
+          "name": "Dosovitskiy et al. (2020), An Image is Worth 16x16 Words — arXiv",
+          "url": "https://arxiv.org/abs/2010.11929"
+        },
+        {
+          "name": "Google Research Blog — Transformers for Image Recognition at Scale",
+          "url": "https://research.google/blog/transformers-for-image-recognition-at-scale/"
+        }
+      ]
+    },
+    {
+      "id": "save-more-tomorrow-precommit-future-raises",
+      "category": "econ",
+      "kind": "tip",
+      "subcategory": "Tài chính cá nhân",
+      "title": "Cách tiết kiệm nhiều hơn mà không thấy đau: cam kết trước phần lương sắp tăng",
+      "hook": "Mỗi năm, bạn hứa sẽ tiết kiệm 20% lương. Rồi tháng Giêng đến, lương về, và 20% ấy bỗng trông như một phần thân thể. Nhưng nếu có cách tiết kiệm bằng tiền bạn chưa từng cầm trong tay thì sao?",
+      "body": [
+        "Mẹo này dựa trên chương trình **Save More Tomorrow** (Tiết kiệm nhiều hơn vào ngày mai) của Richard Thaler và Shlomo Benartzi. Nó hiệu quả vì né được ba điểm yếu cùng lúc. Thứ nhất là thiên lệch hiện tại: cam kết cho tương lai dễ hơn hy sinh ngay hôm nay. Thứ hai là **ngại mất mát**: vì chỉ trích phần lương tăng thêm, số tiền về tay không bao giờ giảm, nên bạn không cảm thấy bị lấy đi cái gì. Thứ ba là quán tính: một khi đã cài đặt, giữ nguyên là lựa chọn dễ nhất.",
+        "Các bước: (1) Chọn mức tiết kiệm hiện tại, dù chỉ 5%. (2) Cam kết ngay từ bây giờ rằng mỗi lần tăng lương hoặc nhận thưởng, một nửa phần tăng đi vào tiết kiệm. (3) Tự động hóa bằng lệnh chuyển tiền định kỳ sang tài khoản riêng vào đúng ngày lương về. (4) Đặt trần, ví dụ dừng tăng khi tới 20%. Trong lần áp dụng đầu tiên ở một công ty Mỹ, công bố năm 2004, 78% người được mời đã tham gia, và tỷ lệ tiết kiệm trung bình của họ tăng từ 3,5% lên 13,6% trong khoảng 40 tháng.",
+        "Lỗi thường gặp thứ nhất là chờ tăng lương mới bắt đầu, trong khi bước quan trọng nhất là ký cam kết từ trước, lúc tiền còn trừu tượng. Lỗi thứ hai là để việc chuyển tiền phụ thuộc vào trí nhớ, tức quay lại đúng điểm yếu cần né. Cũng cần tỉnh táo với giới hạn: người chọn tham gia có thể vốn đã khác người từ chối, như bản đánh giá của Bộ Lao động Mỹ lưu ý. Và mẹo này chỉ chạy khi thu nhập có tăng; nếu lương đứng yên, bạn vẫn phải quyết định cắt ở đâu."
+      ],
+      "example": {
+        "title": "Lương tăng 2 triệu từ tháng Ba",
+        "text": "Lương bạn 15 triệu đồng, đang để dành 750.000 đồng (5%). Ngay hôm nay, bạn cài sẵn trong ghi chú và lệnh chuyển tiền: khi lương lên 17 triệu, chuyển thêm 1 triệu mỗi tháng. Tiền về tay vẫn tăng 1 triệu, nên bạn không thấy thiếu. Sau hai lần tăng lương tương tự (ước tính), bạn để dành khoảng 2,75 triệu mỗi tháng, gần 15% thu nhập, mà chưa từng phải thắt lưng."
+      },
+      "takeaway": "Đừng hứa tiết kiệm từ tiền hôm nay. Hãy hứa từ tiền của ngày mai, và ký cam kết khi nó còn chưa về tài khoản.",
+      "link": "Luật tiết kiệm này không bắt bạn hoàn hảo, nên một tháng lỡ tay không làm nó sụp như luật tuyệt đối ở bài số 1.",
+      "sources": [
+        {
+          "name": "Thaler & Benartzi (2004), Save More Tomorrow — Journal of Political Economy (EconPapers)",
+          "url": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:112:y:2004:i:s1:p:s164-s187"
+        },
+        {
+          "name": "Chicago Booth Review — Behavioral Economics and the Retirement Savings Crisis",
+          "url": "https://www.chicagobooth.edu/review/2013/september/retirement-savings"
+        },
+        {
+          "name": "U.S. Department of Labor CLEAR — Study review of Save More Tomorrow",
+          "url": "https://clear.dol.gov/study/save-more-tomorrow%E2%84%A2-using-behavioral-economics-increase-employee-saving-thaler-benartzi-2004"
+        }
+      ]
+    },
+    {
+      "id": "blind-spot-optic-disc-perceptual-filling-in",
+      "category": "society",
+      "kind": "fact",
+      "subcategory": "Khoa học",
+      "title": "Mỗi mắt bạn có một điểm mù lớn, và não bạn lấp nó suốt cả ngày",
+      "hook": "Bạn nghĩ mình đang thấy trọn vẹn trang này. Thực ra, ở mỗi mắt, có một vùng không nhận được chút ánh sáng nào, và bạn chưa bao giờ thấy một lỗ đen giữa tầm nhìn. Không phải vì vùng đó nhỏ. Mà vì có kẻ đang vẽ đè lên nó.",
+      "body": [
+        "Võng mạc được phủ tế bào cảm quang, nhưng có một chỗ không có tế bào nào: **đĩa thị** (optic disc), nơi các sợi thần kinh gom lại thành dây thần kinh thị giác để đi ra khỏi nhãn cầu và về não. Ở mắt người, các sợi thần kinh chạy trên bề mặt võng mạc, nên phải xuyên qua lớp cảm quang để thoát ra. Mắt bạch tuộc không có điểm mù này vì dây thần kinh đi từ phía sau. Điểm mù của người nằm cách tâm nhìn khoảng 12 đến 15 độ về phía thái dương, cao khoảng 7,5 độ và rộng khoảng 5,5 độ.",
+        "Nhà vật lý Pháp Edme Mariotte là người đầu tiên mô tả điểm mù vào thập niên 1660. Vậy tại sao ta không thấy nó? Thứ nhất, hai điểm mù của hai mắt không trùng nhau, nên mắt này che lỗ cho mắt kia. Thứ hai, ngay cả khi nhắm một mắt, não vẫn **lấp đầy tri giác** (perceptual filling-in): nó tô vùng trống bằng màu sắc và hoa văn xung quanh. Nhà thần kinh học V.S. Ramachandran chỉ ra rằng nếu đặt điểm mù vào giữa một vòng tròn vàng rỗng ruột, nhiều người sẽ thấy một đĩa vàng đặc.",
+        "Các nhà khoa học vẫn tranh luận não thật sự tô vẽ vùng trống hay chỉ đơn giản là bỏ qua nó. Điều chắc chắn hơn là tầm nhìn của bạn là một bản dựng, không phải một bức ảnh chụp. Có một giới hạn quan trọng về mặt sức khỏe: điểm mù tự nhiên là bình thường, nhưng nếu bạn nhận thấy vùng mất nhìn to ra hoặc xuất hiện vùng mới, đó có thể là dấu hiệu tổn thương võng mạc hay dây thần kinh thị giác và cần đi khám mắt."
+      ],
+      "example": {
+        "title": "Tự tìm điểm mù của mình trong 30 giây",
+        "text": "Lấy một tờ giấy, vẽ chữ X bên trái và một chấm tròn bên phải, cách nhau khoảng 7 cm. Nhắm mắt trái, dùng mắt phải nhìn chằm chằm vào chữ X, rồi từ từ đưa tờ giấy lại gần mặt. Ở khoảng 25 đến 35 cm (ước tính, tùy người), chấm tròn biến mất, và chỗ đó không thành lỗ đen mà thành màu giấy trắng."
+      },
+      "takeaway": "Lần tới cãi nhau về việc ai nhìn thấy gì, hãy nhớ: mỗi người đang xem một bản dựng của não mình, kèm một lỗ được vá khéo đến mức không ai nhận ra.",
+      "link": "Cả não bạn lẫn AI đều không nhìn một bức ảnh liền mạch, mà ghép nó từ những mảnh rời. Xem AI cắt ảnh thành 196 mảnh thế nào ở bài số 3.",
+      "sources": [
+        {
+          "name": "Scientific American — Mind the Gap (V.S. Ramachandran)",
+          "url": "https://www.scientificamerican.com/article/mind-the-gap-2008-05/"
+        },
+        {
+          "name": "Ramachandran (1992), Filling in the blind spot — Nature",
+          "url": "https://www.nature.com/articles/356115a0"
+        },
+        {
+          "name": "Wikipedia — Blind spot (vision)",
+          "url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
+        }
+      ]
+    }
+  ]
+}
